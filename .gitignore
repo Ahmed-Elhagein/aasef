@@ -1,0 +1,13 @@
+data/*.parquet
+data/aasef.db
+backend/ml/artifacts/
+__pycache__/
+.pytest_cache/
+frontend/node_modules/
+frontend/dist/
+data/imports/
+data/exports/
+var/
+input/*
+!input/README.txt
+.env

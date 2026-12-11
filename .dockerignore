@@ -1,0 +1,11 @@
+.git
+**/__pycache__
+**/.pytest_cache
+frontend/node_modules
+frontend/dist
+data/*.parquet
+data/*.db
+data/imports
+data/exports
+backend/ml/artifacts
+.env

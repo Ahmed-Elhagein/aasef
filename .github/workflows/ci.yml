@@ -1,0 +1,29 @@
+name: CI
+on: [push, pull_request]
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    env:
+      ADMIN_PASSWORD: TestPass123!
+      AASEF_SECRET: ci-only-secret-0123456789abcdef0123456789
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
+        with: { python-version: "3.12", cache: pip }
+      - uses: actions/setup-node@v5
+        with: { node-version: "22", cache: npm, cache-dependency-path: frontend/package-lock.json }
+      - run: pip install -r requirements.txt
+      # CI has no access to the DkIT file: the development generator exercises the full pipeline.
+      - run: python -m backend.ml.demo_data && python -m backend.ml.train
+      - run: pytest backend/tests -q
+      - run: cd frontend && npm ci && npm run build
+      - name: Frontend integration test against a running API
+        run: |
+          AASEF_VAR_DIR=/tmp/aasef-ci uvicorn backend.app.main:app --port 8001 &
+          for i in $(seq 1 30); do curl -sf localhost:8001/api/health && break; sleep 1; done
+          cd frontend && VITE_API_URL=http://127.0.0.1:8001 npm test
+  docker:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+      - run: docker build -t aasef:ci .

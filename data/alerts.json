@@ -1,0 +1,5178 @@
+[
+ {
+  "id": "ALR-0001",
+  "start": "2006-01-30T21:20:00",
+  "end": "2006-01-31T04:30:00",
+  "span_hours": 7.2,
+  "primary_channel": "Power",
+  "channels": {
+   "Power": {
+    "peak_z": 5.04,
+    "peak_time": "2006-01-30T21:20:00"
+   }
+  },
+  "severity": "medium",
+  "evidence": {
+   "actual": 497.9,
+   "expected": 463.57,
+   "residual": 34.33,
+   "unit": "kW"
+  },
+  "status": "open"
+ },
+ {
+  "id": "ALR-0002",
+  "start": "2006-03-13T15:40:00",
+  "end": "2006-03-15T21:00:00",
+  "span_hours": 53.3,
+  "primary_channel": "Power",
+  "channels": {
+   "Power": {
+    "peak_z": -3.55,
+    "peak_time": "2006-03-13T21:20:00"
+   }
+  },
+  "severity": "medium",
+  "evidence": {
+   "actual": 557.8,
+   "expected": 562.31,
+   "residual": -4.51,
+   "unit": "kW"
+  },
+  "status": "open"
+ },
+ {
+  "id": "ALR-0003",
+  "start": "2006-03-28T17:50:00",
+  "end": "2006-03-28T21:30:00",
+  "span_hours": 3.7,
+  "primary_channel": "GearOilTemp",
+  "channels": {
+   "GearOilTemp": {
+    "peak_z": -9.66,
+    "peak_time": "2006-03-28T18:00:00"
+   }
+  },
+  "severity": "high",
+  "evidence": {
+   "actual": 40.0,
+   "expected": 54.36,
+   "residual": -14.36,
+   "unit": "degC"
+  },
+  "status": "open"
+ },
+ {
+  "id": "ALR-0004",
+  "start": "2006-04-17T08:50:00",
+  "end": "2006-04-19T17:40:00",
+  "span_hours": 56.8,
+  "primary_channel": "Power",
+  "channels": {
+   "Power": {
+    "peak_z": 3.09,
+    "peak_time": "2006-04-19T13:00:00"
+   }
+  },
+  "severity": "medium",
+  "evidence": {
+   "actual": 52.5,
+   "expected": 50.6,
+   "residual": 1.9,
+   "unit": "kW"
+  },
+  "status": "open"
+ },
+ {
+  "id": "ALR-0005",
+  "start": "2006-04-26T03:50:00",
+  "end": "2006-04-27T05:40:00",
+  "span_hours": 25.8,
+  "primary_channel": "Power",
+  "channels": {
+   "Power": {
+    "peak_z": 2.88,
+    "peak_time": "2006-04-26T11:30:00"
+   }
+  },
+  "severity": "medium",
+  "evidence": {
+   "actual": 167.5,
+   "expected": 144.86,
+   "residual": 22.64,
+   "unit": "kW"
+  },
+  "status": "open"
+ },
+ {
+  "id": "ALR-0006",
+  "start": "2006-05-01T07:20:00",
+  "end": "2006-05-02T10:30:00",
+  "span_hours": 27.2,
+  "primary_channel": "Power",
+  "channels": {
+   "Power": {
+    "peak_z": 2.89,
+    "peak_time": "2006-05-01T16:50:00"
+   }
+  },
+  "severity": "medium",
+  "evidence": {
+   "actual": 271.2,
+   "expected": 243.65,
+   "residual": 27.55,
+   "unit": "kW"
+  },
+  "status": "open"
+ },
+ {
+  "id": "ALR-0007",
+  "start": "2006-05-06T16:40:00",
+  "end": "2006-05-08T21:20:00",
+  "span_hours": 52.7,
+  "primary_channel": "Power",
+  "channels": {
+   "Power": {
+    "peak_z": 3.05,
+    "peak_time": "2006-05-08T10:50:00"
+   }
+  },
+  "severity": "medium",
+  "evidence": {
+   "actual": 272.1,
+   "expected": 228.63,
+   "residual": 43.47,
+   "unit": "kW"
+  },
+  "status": "open"
+ },
+ {
+  "id": "ALR-0008",
+  "start": "2006-05-13T16:10:00",
+  "end": "2006-05-13T21:50:00",
+  "span_hours": 5.7,
+  "primary_channel": "GearBearTemp",
+  "channels": {
+   "GearOilTemp": {
+    "peak_z": -14.03,
+    "peak_time": "2006-05-13T16:10:00"
+   },
+   "GearBearTemp": {
+    "peak_z": -11.06,
+    "peak_time": "2006-05-13T16:10:00"
+   }
+  },
+  "severity": "high",
+  "evidence": {
+   "actual": 50.0,
+   "expected": 59.12,
+   "residual": -9.12,
+   "unit": "degC"
+  },
+  "status": "open"
+ },
+ {
+  "id": "ALR-0009",
+  "start": "2006-05-31T13:20:00",
+  "end": "2006-05-31T18:40:00",
+  "span_hours": 5.3,
+  "primary_channel": "GearBearTemp",
+  "channels": {
+   "GearOilTemp": {
+    "peak_z": -10.53,
+    "peak_time": "2006-05-31T13:20:00"
+   },
+   "GearBearTemp": {
+    "peak_z": -9.15,
+    "peak_time": "2006-05-31T13:20:00"
+   }
+  },
+  "severity": "high",
+  "evidence": {
+   "actual": 51.0,
+   "expected": 59.3,
+   "residual": -8.3,
+   "unit": "degC"
+  },
+  "status": "open"
+ },
+ {
+  "id": "ALR-0010",
+  "start": "2006-06-19T10:10:00",
+  "end": "2006-06-19T15:20:00",
+  "span_hours": 5.2,
+  "primary_channel": "GearBearTemp",
+  "channels": {
+   "GearOilTemp": {
+    "peak_z": -11.35,
+    "peak_time": "2006-06-19T10:10:00"
+   },
+   "GearBearTemp": {
+    "peak_z": -9.48,
+    "peak_time": "2006-06-19T10:10:00"
+   }
+  },
+  "severity": "high",
+  "evidence": {
+   "actual": 53.0,
+   "expected": 60.15,
+   "residual": -7.15,
+   "unit": "degC"
+  },
+  "status": "open"
+ },
+ {
+  "id": "ALR-0011",
+  "start": "2006-07-03T10:50:00",
+  "end": "2006-07-06T05:00:00",
+  "span_hours": 66.2,
+  "primary_channel": "Power",
+  "channels": {
+   "Power": {
+    "peak_z": 3.44,
+    "peak_time": "2006-07-05T14:20:00"
+   }
+  },
+  "severity": "medium",
+  "evidence": {
+   "actual": 44.5,
+   "expected": 37.79,
+   "residual": 6.71,
+   "unit": "kW"
+  },
+  "status": "open"
+ },
+ {
+  "id": "ALR-0012",
+  "start": "2006-09-10T14:10:00",
+  "end": "2006-09-10T19:20:00",
+  "span_hours": 5.2,
+  "primary_channel": "GearBearTemp",
+  "channels": {
+   "GearOilTemp": {
+    "peak_z": -14.36,
+    "peak_time": "2006-09-10T14:10:00"
+   },
+   "GearBearTemp": {
+    "peak_z": -11.24,
+    "peak_time": "2006-09-10T14:10:00"
+   }
+  },
+  "severity": "high",
+  "evidence": {
+   "actual": 55.0,
+   "expected": 63.02,
+   "residual": -8.02,
+   "unit": "degC"
+  },
+  "status": "open"
+ },
+ {
+  "id": "ALR-0013",
+  "start": "2006-11-04T22:50:00",
+  "end": "2006-11-05T19:30:00",
+  "span_hours": 20.7,
+  "primary_channel": "Power",
+  "channels": {
+   "Power": {
+    "peak_z": 3.04,
+    "peak_time": "2006-11-05T10:00:00"
+   }
+  },
+  "severity": "low",
+  "evidence": {
+   "actual": 152.9,
+   "expected": 127.78,
+   "residual": 25.12,
+   "unit": "kW"
+  },
+  "status": "open"
+ },
+ {
+  "id": "ALR-0014",
+  "start": "2006-11-20T14:20:00",
+  "end": "2006-11-20T17:40:00",
+  "span_hours": 3.3,
+  "primary_channel": "GearOilTemp",
+  "channels": {
+   "GearOilTemp": {
+    "peak_z": -16.52,
+    "peak_time": "2006-11-20T14:20:00"
+   }
+  },
+  "severity": "high",
+  "evidence": {
+   "actual": 39.0,
+   "expected": 56.05,
+   "residual": -17.05,
+   "unit": "degC"
+  },
+  "status": "open"
+ },
+ {
+  "id": "ALR-0015",
+  "start": "2006-12-27T13:40:00",
+  "end": "2006-12-27T19:00:00",
+  "span_hours": 5.3,
+  "primary_channel": "GearOilTemp",
+  "channels": {
+   "GearOilTemp": {
+    "peak_z": -19.04,
+    "peak_time": "2006-12-27T13:40:00"
+   },
+   "GearBearTemp": {
+    "peak_z": -11.97,
+    "peak_time": "2006-12-27T13:40:00"
+   }
+  },
+  "severity": "high",
+  "evidence": {
+   "actual": 38.0,
+   "expected": 56.0,
+   "residual": -18.0,
+   "unit": "degC"
+  },
+  "status": "open"
+ },
+ {
+  "id": "ALR-0016",
+  "start": "2007-01-26T10:40:00",
+  "end": "2007-01-26T14:00:00",
+  "span_hours": 3.3,
+  "primary_channel": "GearOilTemp",
+  "channels": {
+   "GearOilTemp": {
+    "peak_z": -13.58,
+    "peak_time": "2007-01-26T10:40:00"
+   }
+  },
+  "severity": "high",
+  "evidence": {
+   "actual": 43.0,
+   "expected": 56.29,
+   "residual": -13.29,
+   "unit": "degC"
+  },
+  "status": "open"
+ },
+ {
+  "id": "ALR-0017",
+  "start": "2007-02-09T18:30:00",
+  "end": "2007-02-10T14:50:00",
+  "span_hours": 20.3,
+  "primary_channel": "GearOilTemp",
+  "channels": {
+   "GearOilTemp": {
+    "peak_z": -17.57,
+    "peak_time": "2007-02-09T18:30:00"
+   },
+   "GearBearTemp": {
+    "peak_z": -11.42,
+    "peak_time": "2007-02-09T18:30:00"
+   },
+   "Power": {
+    "peak_z": -6.42,
+    "peak_time": "2007-02-10T02:40:00"
+   }
+  },
+  "severity": "high",
+  "evidence": {
+   "actual": 37.0,
+   "expected": 56.44,
+   "residual": -19.44,
+   "unit": "degC"
+  },
+  "status": "open"
+ },
+ {
+  "id": "ALR-0018",
+  "start": "2007-03-10T02:00:00",
+  "end": "2007-03-14T05:40:00",
+  "span_hours": 99.7,
+  "primary_channel": "Power",
+  "channels": {
+   "Power": {
+    "peak_z": 3.78,
+    "peak_time": "2007-03-11T13:40:00"
+   }
+  },
+  "severity": "high",
+  "evidence": {
+   "actual": 231.1,
+   "expected": 198.87,
+   "residual": 32.23,
+   "unit": "kW"
+  },
+  "status": "open"
+ },
+ {
+  "id": "ALR-0019",
+  "start": "2007-03-16T19:20:00",
+  "end": "2007-03-17T08:20:00",
+  "span_hours": 13.0,
+  "primary_channel": "Power",
+  "channels": {
+   "Power": {
+    "peak_z": 2.96,
+    "peak_time": "2007-03-16T23:30:00"
+   }
+  },
+  "severity": "low",
+  "evidence": {
+   "actual": 537.4,
+   "expected": 504.13,
+   "residual": 33.27,
+   "unit": "kW"
+  },
+  "status": "open"
+ },
+ {
+  "id": "ALR-0020",
+  "start": "2007-03-26T06:40:00",
+  "end": "2007-03-28T16:50:00",
+  "span_hours": 58.2,
+  "primary_channel": "Power",
+  "channels": {
+   "Power": {
+    "peak_z": 2.98,
+    "peak_time": "2007-03-28T01:10:00"
+   }
+  },
+  "severity": "medium",
+  "evidence": {
+   "actual": 62.1,
+   "expected": 53.75,
+   "residual": 8.35,
+   "unit": "kW"
+  },
+  "status": "open"
+ },
+ {
+  "id": "ALR-0021",
+  "start": "2007-04-02T17:30:00",
+  "end": "2007-04-04T17:10:00",
+  "span_hours": 47.7,
+  "primary_channel": "GearOilTemp",
+  "channels": {
+   "GearOilTemp": {
+    "peak_z": -14.69,
+    "peak_time": "2007-04-02T17:30:00"
+   },
+   "GearBearTemp": {
+    "peak_z": -10.99,
+    "peak_time": "2007-04-02T17:30:00"
+   },
+   "Power": {
+    "peak_z": 3.18,
+    "peak_time": "2007-04-03T16:10:00"
+   }
+  },
+  "severity": "high",
+  "evidence": {
+   "actual": 37.0,
+   "expected": 47.37,
+   "residual": -10.37,
+   "unit": "degC"
+  },
+  "status": "open"
+ },
+ {
+  "id": "ALR-0022",
+  "start": "2007-04-28T11:30:00",
+  "end": "2007-04-28T23:10:00",
+  "span_hours": 11.7,
+  "primary_channel": "Power",
+  "channels": {
+   "Power": {
+    "peak_z": 3.94,
+    "peak_time": "2007-04-28T18:30:00"
+   }
+  },
+  "severity": "medium",
+  "evidence": {
+   "actual": 635.9,
+   "expected": 621.93,
+   "residual": 13.97,
+   "unit": "kW"
+  },
+  "status": "open"
+ },
+ {
+  "id": "ALR-0023",
+  "start": "2007-05-06T11:20:00",
+  "end": "2007-05-07T15:00:00",
+  "span_hours": 27.7,
+  "primary_channel": "Power",
+  "channels": {
+   "Power": {
+    "peak_z": 2.96,
+    "peak_time": "2007-05-06T21:50:00"
+   }
+  },
+  "severity": "medium",
+  "evidence": {
+   "actual": 159.6,
+   "expected": 138.6,
+   "residual": 21.0,
+   "unit": "kW"
+  },
+  "status": "open"
+ },
+ {
+  "id": "ALR-0024",
+  "start": "2007-05-13T19:40:00",
+  "end": "2007-05-16T10:00:00",
+  "span_hours": 62.3,
+  "primary_channel": "Power",
+  "channels": {
+   "Power": {
+    "peak_z": 2.87,
+    "peak_time": "2007-05-15T16:30:00"
+   }
+  },
+  "severity": "medium",
+  "evidence": {
+   "actual": 52.1,
+   "expected": 44.15,
+   "residual": 7.95,
+   "unit": "kW"
+  },
+  "status": "open"
+ },
+ {
+  "id": "ALR-0025",
+  "start": "2007-05-23T12:20:00",
+  "end": "2007-05-23T20:30:00",
+  "span_hours": 8.2,
+  "primary_channel": "Power",
+  "channels": {
+   "Power": {
+    "peak_z": 2.83,
+    "peak_time": "2007-05-23T15:20:00"
+   }
+  },
+  "severity": "low",
+  "evidence": {
+   "actual": 249.2,
+   "expected": 226.45,
+   "residual": 22.75,
+   "unit": "kW"
+  },
+  "status": "open"
+ },
+ {
+  "id": "ALR-0026",
+  "start": "2007-06-01T20:40:00",
+  "end": "2007-06-06T17:30:00",
+  "span_hours": 116.8,
+  "primary_channel": "Power",
+  "channels": {
+   "Power": {
+    "peak_z": 2.94,
+    "peak_time": "2007-06-06T11:30:00"
+   }
+  },
+  "severity": "high",
+  "evidence": {
+   "actual": 41.4,
+   "expected": 38.48,
+   "residual": 2.92,
+   "unit": "kW"
+  },
+  "status": "open"
+ },
+ {
+  "id": "ALR-0027",
+  "start": "2007-06-14T13:00:00",
+  "end": "2007-06-17T05:40:00",
+  "span_hours": 64.7,
+  "primary_channel": "Power",
+  "channels": {
+   "Power": {
+    "peak_z": 4.31,
+    "peak_time": "2007-06-15T16:10:00"
+   }
+  },
+  "severity": "medium",
+  "evidence": {
+   "actual": 630.0,
+   "expected": 599.84,
+   "residual": 30.16,
+   "unit": "kW"
+  },
+  "status": "open"
+ },
+ {
+  "id": "ALR-0028",
+  "start": "2007-06-21T11:30:00",
+  "end": "2007-06-21T17:20:00",
+  "span_hours": 5.8,
+  "primary_channel": "GearOilTemp",
+  "channels": {
+   "Power": {
+    "peak_z": 3.14,
+    "peak_time": "2007-06-21T11:40:00"
+   },
+   "GearOilTemp": {
+    "peak_z": -14.81,
+    "peak_time": "2007-06-21T12:20:00"
+   },
+   "GearBearTemp": {
+    "peak_z": -10.92,
+    "peak_time": "2007-06-21T12:20:00"
+   }
+  },
+  "severity": "high",
+  "evidence": {
+   "actual": 39.0,
+   "expected": 54.79,
+   "residual": -15.79,
+   "unit": "degC"
+  },
+  "status": "open"
+ },
+ {
+  "id": "ALR-0029",
+  "start": "2007-06-25T16:10:00",
+  "end": "2007-07-01T16:40:00",
+  "span_hours": 144.5,
+  "primary_channel": "Power",
+  "channels": {
+   "Power": {
+    "peak_z": 3.09,
+    "peak_time": "2007-07-01T08:00:00"
+   }
+  },
+  "severity": "high",
+  "evidence": {
+   "actual": 358.6,
+   "expected": 340.2,
+   "residual": 18.4,
+   "unit": "kW"
+  },
+  "status": "open"
+ },
+ {
+  "id": "ALR-0030",
+  "start": "2007-07-06T02:00:00",
+  "end": "2007-07-08T23:10:00",
+  "span_hours": 69.2,
+  "primary_channel": "Power",
+  "channels": {
+   "Power": {
+    "peak_z": 3.12,
+    "peak_time": "2007-07-08T14:00:00"
+   }
+  },
+  "severity": "medium",
+  "evidence": {
+   "actual": 95.9,
+   "expected": 80.98,
+   "residual": 14.92,
+   "unit": "kW"
+  },
+  "status": "open"
+ },
+ {
+  "id": "ALR-0031",
+  "start": "2007-08-20T20:40:00",
+  "end": "2007-08-22T01:30:00",
+  "span_hours": 28.8,
+  "primary_channel": "Power",
+  "channels": {
+   "Power": {
+    "peak_z": 3.24,
+    "peak_time": "2007-08-21T04:40:00"
+   }
+  },
+  "severity": "medium",
+  "evidence": {
+   "actual": 236.1,
+   "expected": 206.4,
+   "residual": 29.7,
+   "unit": "kW"
+  },
+  "status": "open"
+ },
+ {
+  "id": "ALR-0032",
+  "start": "2007-09-16T10:10:00",
+  "end": "2007-09-20T10:20:00",
+  "span_hours": 96.2,
+  "primary_channel": "Power",
+  "channels": {
+   "Power": {
+    "peak_z": 3.48,
+    "peak_time": "2007-09-18T21:20:00"
+   }
+  },
+  "severity": "high",
+  "evidence": {
+   "actual": 278.0,
+   "expected": 251.05,
+   "residual": 26.95,
+   "unit": "kW"
+  },
+  "status": "open"
+ },
+ {
+  "id": "ALR-0033",
+  "start": "2007-09-26T00:10:00",
+  "end": "2007-09-29T02:40:00",
+  "span_hours": 74.5,
+  "primary_channel": "Power",
+  "channels": {
+   "Power": {
+    "peak_z": 3.61,
+    "peak_time": "2007-09-28T11:20:00"
+   }
+  },
+  "severity": "high",
+  "evidence": {
+   "actual": 72.4,
+   "expected": 59.6,
+   "residual": 12.8,
+   "unit": "kW"
+  },
+  "status": "open"
+ },
+ {
+  "id": "ALR-0034",
+  "start": "2007-11-30T15:00:00",
+  "end": "2007-11-30T20:20:00",
+  "span_hours": 5.3,
+  "primary_channel": "GearBearTemp",
+  "channels": {
+   "GearOilTemp": {
+    "peak_z": -8.1,
+    "peak_time": "2007-11-30T15:10:00"
+   },
+   "GearBearTemp": {
+    "peak_z": -6.89,
+    "peak_time": "2007-11-30T15:00:00"
+   }
+  },
+  "severity": "high",
+  "evidence": {
+   "actual": 51.0,
+   "expected": 56.8,
+   "residual": -5.8,
+   "unit": "degC"
+  },
+  "status": "open"
+ },
+ {
+  "id": "ALR-0035",
+  "start": "2008-01-26T12:30:00",
+  "end": "2008-01-28T06:00:00",
+  "span_hours": 41.5,
+  "primary_channel": "Power",
+  "channels": {
+   "Power": {
+    "peak_z": 3.19,
+    "peak_time": "2008-01-27T10:50:00"
+   }
+  },
+  "severity": "medium",
+  "evidence": {
+   "actual": 82.7,
+   "expected": 86.27,
+   "residual": -3.57,
+   "unit": "kW"
+  },
+  "status": "open"
+ },
+ {
+  "id": "ALR-0036",
+  "start": "2008-02-15T21:00:00",
+  "end": "2008-02-16T00:30:00",
+  "span_hours": 3.5,
+  "primary_channel": "Power",
+  "channels": {
+   "Power": {
+    "peak_z": 2.79,
+    "peak_time": "2008-02-15T22:50:00"
+   }
+  },
+  "severity": "low",
+  "evidence": {
+   "actual": 311.0,
+   "expected": 296.5,
+   "residual": 14.5,
+   "unit": "kW"
+  },
+  "status": "open"
+ },
+ {
+  "id": "ALR-0037",
+  "start": "2008-02-22T12:50:00",
+  "end": "2008-02-23T04:40:00",
+  "span_hours": 15.8,
+  "primary_channel": "Power",
+  "channels": {
+   "Power": {
+    "peak_z": 3.1,
+    "peak_time": "2008-02-22T18:40:00"
+   }
+  },
+  "severity": "low",
+  "evidence": {
+   "actual": 653.0,
+   "expected": 639.47,
+   "residual": 13.53,
+   "unit": "kW"
+  },
+  "status": "open"
+ },
+ {
+  "id": "ALR-0038",
+  "start": "2008-04-18T13:50:00",
+  "end": "2008-04-20T07:10:00",
+  "span_hours": 41.3,
+  "primary_channel": "Power",
+  "channels": {
+   "Power": {
+    "peak_z": 3.26,
+    "peak_time": "2008-04-19T08:10:00"
+   }
+  },
+  "severity": "medium",
+  "evidence": {
+   "actual": 751.9,
+   "expected": 739.32,
+   "residual": 12.58,
+   "unit": "kW"
+  },
+  "status": "open"
+ },
+ {
+  "id": "ALR-0039",
+  "start": "2008-04-28T10:30:00",
+  "end": "2008-04-28T14:40:00",
+  "span_hours": 4.2,
+  "primary_channel": "GearOilTemp",
+  "channels": {
+   "GearOilTemp": {
+    "peak_z": -9.43,
+    "peak_time": "2008-04-28T10:30:00"
+   },
+   "GearBearTemp": {
+    "peak_z": -7.05,
+    "peak_time": "2008-04-28T10:30:00"
+   }
+  },
+  "severity": "high",
+  "evidence": {
+   "actual": 43.0,
+   "expected": 51.4,
+   "residual": -8.4,
+   "unit": "degC"
+  },
+  "status": "open"
+ },
+ {
+  "id": "ALR-0040",
+  "start": "2008-05-06T10:00:00",
+  "end": "2008-05-06T15:00:00",
+  "span_hours": 5.0,
+  "primary_channel": "GearOilTemp",
+  "channels": {
+   "GearOilTemp": {
+    "peak_z": -14.58,
+    "peak_time": "2008-05-06T10:00:00"
+   },
+   "GearBearTemp": {
+    "peak_z": -10.22,
+    "peak_time": "2008-05-06T10:00:00"
+   }
+  },
+  "severity": "high",
+  "evidence": {
+   "actual": 38.0,
+   "expected": 54.87,
+   "residual": -16.87,
+   "unit": "degC"
+  },
+  "status": "open"
+ },
+ {
+  "id": "ALR-0041",
+  "start": "2009-04-12T22:30:00",
+  "end": "2009-04-13T03:30:00",
+  "span_hours": 5.0,
+  "primary_channel": "GearOilTemp",
+  "channels": {
+   "GearOilTemp": {
+    "peak_z": -13.51,
+    "peak_time": "2009-04-12T22:30:00"
+   },
+   "GearBearTemp": {
+    "peak_z": -9.25,
+    "peak_time": "2009-04-12T22:30:00"
+   }
+  },
+  "severity": "high",
+  "evidence": {
+   "actual": 39.0,
+   "expected": 54.09,
+   "residual": -15.09,
+   "unit": "degC"
+  },
+  "status": "open"
+ },
+ {
+  "id": "ALR-0042",
+  "start": "2009-09-03T11:10:00",
+  "end": "2009-09-03T14:20:00",
+  "span_hours": 3.2,
+  "primary_channel": "GearOilTemp",
+  "channels": {
+   "GearOilTemp": {
+    "peak_z": -13.66,
+    "peak_time": "2009-09-03T11:10:00"
+   }
+  },
+  "severity": "high",
+  "evidence": {
+   "actual": 43.0,
+   "expected": 58.17,
+   "residual": -15.17,
+   "unit": "degC"
+  },
+  "status": "open"
+ },
+ {
+  "id": "ALR-0043",
+  "start": "2009-12-17T18:00:00",
+  "end": "2009-12-17T21:00:00",
+  "span_hours": 3.0,
+  "primary_channel": "GearOilTemp",
+  "channels": {
+   "GearOilTemp": {
+    "peak_z": -8.37,
+    "peak_time": "2009-12-17T18:10:00"
+   }
+  },
+  "severity": "high",
+  "evidence": {
+   "actual": 40.0,
+   "expected": 51.96,
+   "residual": -11.96,
+   "unit": "degC"
+  },
+  "status": "open"
+ },
+ {
+  "id": "ALR-0044",
+  "start": "2010-01-02T17:50:00",
+  "end": "2010-01-02T23:50:00",
+  "span_hours": 6.0,
+  "primary_channel": "GearOilTemp",
+  "channels": {
+   "GearOilTemp": {
+    "peak_z": -11.76,
+    "peak_time": "2010-01-02T17:50:00"
+   },
+   "GearBearTemp": {
+    "peak_z": -7.39,
+    "peak_time": "2010-01-02T17:50:00"
+   }
+  },
+  "severity": "high",
+  "evidence": {
+   "actual": 35.0,
+   "expected": 48.42,
+   "residual": -13.42,
+   "unit": "degC"
+  },
+  "status": "open"
+ },
+ {
+  "id": "ALR-0045",
+  "start": "2010-01-10T18:30:00",
+  "end": "2010-01-11T18:00:00",
+  "span_hours": 23.5,
+  "primary_channel": "GearOilTemp",
+  "channels": {
+   "GearOilTemp": {
+    "peak_z": -18.34,
+    "peak_time": "2010-01-10T18:30:00"
+   },
+   "Power": {
+    "peak_z": 4.0,
+    "peak_time": "2010-01-11T09:40:00"
+   }
+  },
+  "severity": "high",
+  "evidence": {
+   "actual": 39.0,
+   "expected": 56.14,
+   "residual": -17.14,
+   "unit": "degC"
+  },
+  "status": "open"
+ },
+ {
+  "id": "ALR-0046",
+  "start": "2010-01-12T19:30:00",
+  "end": "2010-01-13T07:00:00",
+  "span_hours": 11.5,
+  "primary_channel": "Power",
+  "channels": {
+   "Power": {
+    "peak_z": 2.9,
+    "peak_time": "2010-01-13T02:10:00"
+   }
+  },
+  "severity": "low",
+  "evidence": {
+   "actual": 709.1,
+   "expected": 666.38,
+   "residual": 42.72,
+   "unit": "kW"
+  },
+  "status": "open"
+ },
+ {
+  "id": "ALR-0047",
+  "start": "2011-04-06T13:20:00",
+  "end": "2011-04-15T14:00:00",
+  "span_hours": 216.7,
+  "primary_channel": "Power",
+  "channels": {
+   "Power": {
+    "peak_z": -3.18,
+    "peak_time": "2011-04-15T00:50:00"
+   }
+  },
+  "severity": "high",
+  "evidence": {
+   "actual": 35.2,
+   "expected": 52.11,
+   "residual": -16.91,
+   "unit": "kW"
+  },
+  "status": "open"
+ },
+ {
+  "id": "ALR-0048",
+  "start": "2011-04-18T10:50:00",
+  "end": "2011-04-23T10:30:00",
+  "span_hours": 119.7,
+  "primary_channel": "Power",
+  "channels": {
+   "Power": {
+    "peak_z": -3.57,
+    "peak_time": "2011-04-22T18:10:00"
+   }
+  },
+  "severity": "high",
+  "evidence": {
+   "actual": 244.4,
+   "expected": 291.88,
+   "residual": -47.48,
+   "unit": "kW"
+  },
+  "status": "open"
+ },
+ {
+  "id": "ALR-0049",
+  "start": "2011-04-26T11:00:00",
+  "end": "2011-04-27T11:30:00",
+  "span_hours": 24.5,
+  "primary_channel": "Power",
+  "channels": {
+   "Power": {
+    "peak_z": -5.1,
+    "peak_time": "2011-04-26T12:10:00"
+   }
+  },
+  "severity": "medium",
+  "evidence": {
+   "actual": 227.5,
+   "expected": 291.53,
+   "residual": -64.03,
+   "unit": "kW"
+  },
+  "status": "open"
+ },
+ {
+  "id": "ALR-0050",
+  "start": "2011-04-28T13:20:00",
+  "end": "2011-04-30T01:30:00",
+  "span_hours": 36.2,
+  "primary_channel": "GearBearTemp",
+  "channels": {
+   "Power": {
+    "peak_z": -3.98,
+    "peak_time": "2011-04-28T14:00:00"
+   },
+   "GearOilTemp": {
+    "peak_z": -7.09,
+    "peak_time": "2011-04-28T14:40:00"
+   },
+   "GearBearTemp": {
+    "peak_z": -6.05,
+    "peak_time": "2011-04-28T14:20:00"
+   }
+  },
+  "severity": "high",
+  "evidence": {
+   "actual": 51.0,
+   "expected": 60.13,
+   "residual": -9.13,
+   "unit": "degC"
+  },
+  "status": "open"
+ },
+ {
+  "id": "ALR-0051",
+  "start": "2011-05-20T14:10:00",
+  "end": "2011-05-22T12:40:00",
+  "span_hours": 46.5,
+  "primary_channel": "Power",
+  "channels": {
+   "Power": {
+    "peak_z": -3.55,
+    "peak_time": "2011-05-21T11:00:00"
+   }
+  },
+  "severity": "medium",
+  "evidence": {
+   "actual": 609.6,
+   "expected": 680.6,
+   "residual": -71.0,
+   "unit": "kW"
+  },
+  "status": "open"
+ },
+ {
+  "id": "ALR-0052",
+  "start": "2011-10-28T20:30:00",
+  "end": "2011-11-01T13:50:00",
+  "span_hours": 89.3,
+  "primary_channel": "Power",
+  "channels": {
+   "Power": {
+    "peak_z": -4.0,
+    "peak_time": "2011-10-31T11:10:00"
+   }
+  },
+  "severity": "high",
+  "evidence": {
+   "actual": 686.5,
+   "expected": 730.04,
+   "residual": -43.54,
+   "unit": "kW"
+  },
+  "status": "open"
+ },
+ {
+  "id": "ALR-0053",
+  "start": "2011-11-13T08:00:00",
+  "end": "2011-11-16T03:50:00",
+  "span_hours": 67.8,
+  "primary_channel": "Power",
+  "channels": {
+   "Power": {
+    "peak_z": 3.74,
+    "peak_time": "2011-11-14T01:30:00"
+   }
+  },
+  "severity": "medium",
+  "evidence": {
+   "actual": 660.5,
+   "expected": 649.68,
+   "residual": 10.82,
+   "unit": "kW"
+  },
+  "status": "open"
+ },
+ {
+  "id": "ALR-0054",
+  "start": "2011-12-16T16:40:00",
+  "end": "2011-12-17T01:20:00",
+  "span_hours": 8.7,
+  "primary_channel": "Power",
+  "channels": {
+   "Power": {
+    "peak_z": -13.25,
+    "peak_time": "2011-12-16T16:40:00"
+   },
+   "GearOilTemp": {
+    "peak_z": -14.05,
+    "peak_time": "2011-12-16T18:00:00"
+   },
+   "GearBearTemp": {
+    "peak_z": -13.05,
+    "peak_time": "2011-12-16T18:00:00"
+   }
+  },
+  "severity": "high",
+  "evidence": {
+   "actual": 57.7,
+   "expected": 190.95,
+   "residual": -133.25,
+   "unit": "kW"
+  },
+  "status": "open"
+ },
+ {
+  "id": "ALR-0055",
+  "start": "2011-12-26T10:10:00",
+  "end": "2012-01-01T00:20:00",
+  "span_hours": 134.2,
+  "primary_channel": "Power",
+  "channels": {
+   "Power": {
+    "peak_z": 4.42,
+    "peak_time": "2011-12-27T10:40:00"
+   }
+  },
+  "severity": "high",
+  "evidence": {
+   "actual": 84.6,
+   "expected": 79.79,
+   "residual": 4.81,
+   "unit": "kW"
+  },
+  "status": "open"
+ },
+ {
+  "id": "ALR-0056",
+  "start": "2012-01-05T12:20:00",
+  "end": "2012-01-07T16:20:00",
+  "span_hours": 52.0,
+  "primary_channel": "Power",
+  "channels": {
+   "Power": {
+    "peak_z": 3.26,
+    "peak_time": "2012-01-06T09:30:00"
+   }
+  },
+  "severity": "medium",
+  "evidence": {
+   "actual": 27.5,
+   "expected": 38.05,
+   "residual": -10.55,
+   "unit": "kW"
+  },
+  "status": "open"
+ },
+ {
+  "id": "ALR-0057",
+  "start": "2012-02-01T16:30:00",
+  "end": "2012-02-05T00:50:00",
+  "span_hours": 80.3,
+  "primary_channel": "GearOilTemp",
+  "channels": {
+   "GearOilTemp": {
+    "peak_z": -17.73,
+    "peak_time": "2012-02-01T16:30:00"
+   },
+   "GearBearTemp": {
+    "peak_z": -12.3,
+    "peak_time": "2012-02-01T16:30:00"
+   },
+   "GenBearTemp": {
+    "peak_z": 2.7,
+    "peak_time": "2012-02-01T18:10:00"
+   }
+  },
+  "severity": "high",
+  "evidence": {
+   "actual": 30.0,
+   "expected": 49.42,
+   "residual": -19.42,
+   "unit": "degC"
+  },
+  "status": "open"
+ },
+ {
+  "id": "ALR-0058",
+  "start": "2012-05-08T09:20:00",
+  "end": "2012-05-08T13:10:00",
+  "span_hours": 3.8,
+  "primary_channel": "GearOilTemp",
+  "channels": {
+   "GearOilTemp": {
+    "peak_z": -7.38,
+    "peak_time": "2012-05-08T09:20:00"
+   },
+   "GearBearTemp": {
+    "peak_z": -4.86,
+    "peak_time": "2012-05-08T09:20:00"
+   }
+  },
+  "severity": "medium",
+  "evidence": {
+   "actual": 43.0,
+   "expected": 52.09,
+   "residual": -9.09,
+   "unit": "degC"
+  },
+  "status": "open"
+ },
+ {
+  "id": "ALR-0059",
+  "start": "2012-05-23T12:50:00",
+  "end": "2012-05-23T17:00:00",
+  "span_hours": 4.2,
+  "primary_channel": "GearOilTemp",
+  "channels": {
+   "GearOilTemp": {
+    "peak_z": -7.46,
+    "peak_time": "2012-05-23T12:50:00"
+   },
+   "GearBearTemp": {
+    "peak_z": -4.76,
+    "peak_time": "2012-05-23T12:50:00"
+   }
+  },
+  "severity": "medium",
+  "evidence": {
+   "actual": 43.0,
+   "expected": 51.47,
+   "residual": -8.47,
+   "unit": "degC"
+  },
+  "status": "open"
+ },
+ {
+  "id": "ALR-0060",
+  "start": "2012-05-25T21:20:00",
+  "end": "2012-05-28T21:00:00",
+  "span_hours": 71.7,
+  "primary_channel": "Power",
+  "channels": {
+   "GenWindingTemp": {
+    "peak_z": 3.93,
+    "peak_time": "2012-05-27T00:30:00"
+   },
+   "Power": {
+    "peak_z": 4.39,
+    "peak_time": "2012-05-26T22:00:00"
+   }
+  },
+  "severity": "medium",
+  "evidence": {
+   "actual": 673.8,
+   "expected": 628.72,
+   "residual": 45.08,
+   "unit": "kW"
+  },
+  "status": "open"
+ },
+ {
+  "id": "ALR-0061",
+  "start": "2012-06-05T11:00:00",
+  "end": "2012-06-05T15:30:00",
+  "span_hours": 4.5,
+  "primary_channel": "GearOilTemp",
+  "channels": {
+   "GearOilTemp": {
+    "peak_z": -10.76,
+    "peak_time": "2012-06-05T11:00:00"
+   },
+   "GearBearTemp": {
+    "peak_z": -6.78,
+    "peak_time": "2012-06-05T11:00:00"
+   }
+  },
+  "severity": "high",
+  "evidence": {
+   "actual": 37.0,
+   "expected": 49.56,
+   "residual": -12.56,
+   "unit": "degC"
+  },
+  "status": "open"
+ },
+ {
+  "id": "ALR-0062",
+  "start": "2012-06-15T03:10:00",
+  "end": "2012-06-15T12:30:00",
+  "span_hours": 9.3,
+  "primary_channel": "GenWindingTemp",
+  "channels": {
+   "GenWindingTemp": {
+    "peak_z": 3.2,
+    "peak_time": "2012-06-15T08:40:00"
+   }
+  },
+  "severity": "low",
+  "evidence": {
+   "actual": 122.67,
+   "expected": 110.98,
+   "residual": 11.69,
+   "unit": "degC"
+  },
+  "status": "open"
+ },
+ {
+  "id": "ALR-0063",
+  "start": "2012-06-24T21:50:00",
+  "end": "2012-06-25T02:10:00",
+  "span_hours": 4.3,
+  "primary_channel": "GearOilTemp",
+  "channels": {
+   "GearOilTemp": {
+    "peak_z": -11.71,
+    "peak_time": "2012-06-24T21:50:00"
+   },
+   "GearBearTemp": {
+    "peak_z": -8.15,
+    "peak_time": "2012-06-24T21:50:00"
+   }
+  },
+  "severity": "high",
+  "evidence": {
+   "actual": 40.0,
+   "expected": 52.2,
+   "residual": -12.2,
+   "unit": "degC"
+  },
+  "status": "open"
+ },
+ {
+  "id": "ALR-0064",
+  "start": "2012-07-06T03:50:00",
+  "end": "2012-07-06T12:50:00",
+  "span_hours": 9.0,
+  "primary_channel": "GenBearTemp",
+  "channels": {
+   "GenBearTemp": {
+    "peak_z": 2.02,
+    "peak_time": "2012-07-06T06:00:00"
+   }
+  },
+  "severity": "low",
+  "evidence": {
+   "actual": 60.0,
+   "expected": 46.14,
+   "residual": 13.86,
+   "unit": "degC"
+  },
+  "status": "open"
+ },
+ {
+  "id": "ALR-0065",
+  "start": "2012-08-15T15:00:00",
+  "end": "2012-08-16T07:20:00",
+  "span_hours": 16.3,
+  "primary_channel": "GenWindingTemp",
+  "channels": {
+   "Power": {
+    "peak_z": 3.05,
+    "peak_time": "2012-08-16T01:30:00"
+   },
+   "GenWindingTemp": {
+    "peak_z": 3.06,
+    "peak_time": "2012-08-15T21:40:00"
+   }
+  },
+  "severity": "low",
+  "evidence": {
+   "actual": 121.33,
+   "expected": 110.09,
+   "residual": 11.24,
+   "unit": "degC"
+  },
+  "status": "open"
+ },
+ {
+  "id": "ALR-0066",
+  "start": "2012-09-25T18:30:00",
+  "end": "2012-09-26T00:30:00",
+  "span_hours": 6.0,
+  "primary_channel": "GenWindingTemp",
+  "channels": {
+   "GenWindingTemp": {
+    "peak_z": 3.52,
+    "peak_time": "2012-09-25T22:30:00"
+   }
+  },
+  "severity": "low",
+  "evidence": {
+   "actual": 92.67,
+   "expected": 83.32,
+   "residual": 9.35,
+   "unit": "degC"
+  },
+  "status": "open"
+ },
+ {
+  "id": "ALR-0067",
+  "start": "2012-10-27T10:40:00",
+  "end": "2012-10-27T14:10:00",
+  "span_hours": 3.5,
+  "primary_channel": "GenWindingTemp",
+  "channels": {
+   "GenWindingTemp": {
+    "peak_z": -3.59,
+    "peak_time": "2012-10-27T11:50:00"
+   }
+  },
+  "severity": "low",
+  "evidence": {
+   "actual": 33.67,
+   "expected": 41.44,
+   "residual": -7.77,
+   "unit": "degC"
+  },
+  "status": "open"
+ },
+ {
+  "id": "ALR-0068",
+  "start": "2012-11-03T10:00:00",
+  "end": "2012-11-03T19:20:00",
+  "span_hours": 9.3,
+  "primary_channel": "GenBearTemp",
+  "channels": {
+   "GenBearTemp": {
+    "peak_z": -1.94,
+    "peak_time": "2012-11-03T15:00:00"
+   }
+  },
+  "severity": "low",
+  "evidence": {
+   "actual": 42.0,
+   "expected": 47.54,
+   "residual": -5.54,
+   "unit": "degC"
+  },
+  "status": "open"
+ },
+ {
+  "id": "ALR-0069",
+  "start": "2012-11-14T10:20:00",
+  "end": "2012-11-14T14:20:00",
+  "span_hours": 4.0,
+  "primary_channel": "GearOilTemp",
+  "channels": {
+   "GearOilTemp": {
+    "peak_z": -6.58,
+    "peak_time": "2012-11-14T10:20:00"
+   },
+   "GearBearTemp": {
+    "peak_z": -4.53,
+    "peak_time": "2012-11-14T10:50:00"
+   }
+  },
+  "severity": "medium",
+  "evidence": {
+   "actual": 40.0,
+   "expected": 48.8,
+   "residual": -8.8,
+   "unit": "degC"
+  },
+  "status": "open"
+ },
+ {
+  "id": "ALR-0070",
+  "start": "2012-11-19T07:50:00",
+  "end": "2012-11-19T11:40:00",
+  "span_hours": 3.8,
+  "primary_channel": "GenWindingTemp",
+  "channels": {
+   "GenWindingTemp": {
+    "peak_z": 3.05,
+    "peak_time": "2012-11-19T09:50:00"
+   }
+  },
+  "severity": "low",
+  "evidence": {
+   "actual": 93.0,
+   "expected": 82.92,
+   "residual": 10.08,
+   "unit": "degC"
+  },
+  "status": "open"
+ },
+ {
+  "id": "ALR-0071",
+  "start": "2012-11-28T12:00:00",
+  "end": "2012-11-29T09:30:00",
+  "span_hours": 21.5,
+  "primary_channel": "GenBearTemp",
+  "channels": {
+   "GenWindingTemp": {
+    "peak_z": -3.5,
+    "peak_time": "2012-11-29T00:50:00"
+   },
+   "GenBearTemp": {
+    "peak_z": -2.81,
+    "peak_time": "2012-11-29T04:30:00"
+   }
+  },
+  "severity": "medium",
+  "evidence": {
+   "actual": 24.0,
+   "expected": 43.91,
+   "residual": -19.91,
+   "unit": "degC"
+  },
+  "status": "open"
+ },
+ {
+  "id": "ALR-0072",
+  "start": "2012-12-18T20:10:00",
+  "end": "2012-12-19T18:10:00",
+  "span_hours": 22.0,
+  "primary_channel": "GenBearTemp",
+  "channels": {
+   "GenBearTemp": {
+    "peak_z": -2.26,
+    "peak_time": "2012-12-18T20:10:00"
+   }
+  },
+  "severity": "low",
+  "evidence": {
+   "actual": 13.0,
+   "expected": 7.43,
+   "residual": 5.57,
+   "unit": "degC"
+  },
+  "status": "open"
+ },
+ {
+  "id": "ALR-0073",
+  "start": "2012-12-29T00:40:00",
+  "end": "2012-12-29T07:10:00",
+  "span_hours": 6.5,
+  "primary_channel": "GenBearTemp",
+  "channels": {
+   "GenBearTemp": {
+    "peak_z": 1.87,
+    "peak_time": "2012-12-29T04:40:00"
+   }
+  },
+  "severity": "low",
+  "evidence": {
+   "actual": 50.0,
+   "expected": 46.05,
+   "residual": 3.95,
+   "unit": "degC"
+  },
+  "status": "open"
+ },
+ {
+  "id": "ALR-0074",
+  "start": "2012-12-31T10:40:00",
+  "end": "2012-12-31T13:40:00",
+  "span_hours": 3.0,
+  "primary_channel": "GenBearTemp",
+  "channels": {
+   "GenBearTemp": {
+    "peak_z": 1.83,
+    "peak_time": "2012-12-31T12:20:00"
+   }
+  },
+  "severity": "low",
+  "evidence": {
+   "actual": 54.0,
+   "expected": 45.62,
+   "residual": 8.38,
+   "unit": "degC"
+  },
+  "status": "open"
+ },
+ {
+  "id": "ALR-0075",
+  "start": "2013-01-03T13:40:00",
+  "end": "2013-01-03T17:40:00",
+  "span_hours": 4.0,
+  "primary_channel": "GearOilTemp",
+  "channels": {
+   "GearOilTemp": {
+    "peak_z": -12.67,
+    "peak_time": "2013-01-03T13:40:00"
+   },
+   "GearBearTemp": {
+    "peak_z": -8.15,
+    "peak_time": "2013-01-03T13:40:00"
+   }
+  },
+  "severity": "high",
+  "evidence": {
+   "actual": 43.0,
+   "expected": 55.34,
+   "residual": -12.34,
+   "unit": "degC"
+  },
+  "status": "open"
+ },
+ {
+  "id": "ALR-0076",
+  "start": "2013-01-20T17:10:00",
+  "end": "2013-01-21T04:10:00",
+  "span_hours": 11.0,
+  "primary_channel": "GearOilTemp",
+  "channels": {
+   "Power": {
+    "peak_z": 3.86,
+    "peak_time": "2013-01-20T17:10:00"
+   },
+   "GearOilTemp": {
+    "peak_z": -16.9,
+    "peak_time": "2013-01-20T18:00:00"
+   }
+  },
+  "severity": "high",
+  "evidence": {
+   "actual": 37.0,
+   "expected": 55.76,
+   "residual": -18.76,
+   "unit": "degC"
+  },
+  "status": "open"
+ },
+ {
+  "id": "ALR-0077",
+  "start": "2013-02-23T05:30:00",
+  "end": "2013-02-23T10:00:00",
+  "span_hours": 4.5,
+  "primary_channel": "GenWindingTemp",
+  "channels": {
+   "GenWindingTemp": {
+    "peak_z": -2.97,
+    "peak_time": "2013-02-23T09:00:00"
+   }
+  },
+  "severity": "low",
+  "evidence": {
+   "actual": 35.33,
+   "expected": 42.26,
+   "residual": -6.92,
+   "unit": "degC"
+  },
+  "status": "open"
+ },
+ {
+  "id": "ALR-0078",
+  "start": "2013-03-08T15:00:00",
+  "end": "2013-03-12T05:10:00",
+  "span_hours": 86.2,
+  "primary_channel": "Power",
+  "channels": {
+   "GenWindingTemp": {
+    "peak_z": 3.78,
+    "peak_time": "2013-03-08T17:50:00"
+   },
+   "Power": {
+    "peak_z": -6.6,
+    "peak_time": "2013-03-11T11:10:00"
+   },
+   "GenBearTemp": {
+    "peak_z": -2.63,
+    "peak_time": "2013-03-12T04:30:00"
+   }
+  },
+  "severity": "high",
+  "evidence": {
+   "actual": 618.5,
+   "expected": 615.64,
+   "residual": 2.86,
+   "unit": "kW"
+  },
+  "status": "open"
+ },
+ {
+  "id": "ALR-0079",
+  "start": "2013-03-20T16:10:00",
+  "end": "2013-03-20T19:10:00",
+  "span_hours": 3.0,
+  "primary_channel": "GearOilTemp",
+  "channels": {
+   "GearOilTemp": {
+    "peak_z": -11.57,
+    "peak_time": "2013-03-20T16:20:00"
+   }
+  },
+  "severity": "high",
+  "evidence": {
+   "actual": 39.0,
+   "expected": 56.29,
+   "residual": -17.29,
+   "unit": "degC"
+  },
+  "status": "open"
+ },
+ {
+  "id": "ALR-0080",
+  "start": "2013-03-25T10:00:00",
+  "end": "2013-03-26T16:10:00",
+  "span_hours": 30.2,
+  "primary_channel": "GearOilTemp",
+  "channels": {
+   "Power": {
+    "peak_z": -7.59,
+    "peak_time": "2013-03-25T10:10:00"
+   },
+   "GearOilTemp": {
+    "peak_z": -18.63,
+    "peak_time": "2013-03-25T10:50:00"
+   },
+   "GearBearTemp": {
+    "peak_z": -10.39,
+    "peak_time": "2013-03-25T10:50:00"
+   },
+   "GenWindingTemp": {
+    "peak_z": -6.18,
+    "peak_time": "2013-03-25T11:10:00"
+   }
+  },
+  "severity": "high",
+  "evidence": {
+   "actual": 40.0,
+   "expected": 58.29,
+   "residual": -18.29,
+   "unit": "degC"
+  },
+  "status": "open"
+ },
+ {
+  "id": "ALR-0081",
+  "start": "2013-04-18T13:50:00",
+  "end": "2013-04-18T22:30:00",
+  "span_hours": 8.7,
+  "primary_channel": "Power",
+  "channels": {
+   "Power": {
+    "peak_z": 2.87,
+    "peak_time": "2013-04-18T17:50:00"
+   }
+  },
+  "severity": "low",
+  "evidence": {
+   "actual": 361.2,
+   "expected": 372.33,
+   "residual": -11.13,
+   "unit": "kW"
+  },
+  "status": "open"
+ },
+ {
+  "id": "ALR-0082",
+  "start": "2013-07-09T22:00:00",
+  "end": "2013-07-10T02:50:00",
+  "span_hours": 4.8,
+  "primary_channel": "GenBearTemp",
+  "channels": {
+   "GenBearTemp": {
+    "peak_z": -2.06,
+    "peak_time": "2013-07-09T23:10:00"
+   }
+  },
+  "severity": "low",
+  "evidence": {
+   "actual": 39.0,
+   "expected": 56.76,
+   "residual": -17.76,
+   "unit": "degC"
+  },
+  "status": "open"
+ },
+ {
+  "id": "ALR-0083",
+  "start": "2013-07-15T01:20:00",
+  "end": "2013-07-16T13:30:00",
+  "span_hours": 36.2,
+  "primary_channel": "GenBearTemp",
+  "channels": {
+   "GenBearTemp": {
+    "peak_z": 2.38,
+    "peak_time": "2013-07-16T04:10:00"
+   }
+  },
+  "severity": "medium",
+  "evidence": {
+   "actual": 55.0,
+   "expected": 43.88,
+   "residual": 11.12,
+   "unit": "degC"
+  },
+  "status": "open"
+ },
+ {
+  "id": "ALR-0084",
+  "start": "2013-10-04T06:30:00",
+  "end": "2013-10-04T12:40:00",
+  "span_hours": 6.2,
+  "primary_channel": "GearOilTemp",
+  "channels": {
+   "GearOilTemp": {
+    "peak_z": -8.58,
+    "peak_time": "2013-10-04T06:30:00"
+   },
+   "GearBearTemp": {
+    "peak_z": -6.36,
+    "peak_time": "2013-10-04T06:30:00"
+   }
+  },
+  "severity": "high",
+  "evidence": {
+   "actual": 42.0,
+   "expected": 51.86,
+   "residual": -9.86,
+   "unit": "degC"
+  },
+  "status": "open"
+ },
+ {
+  "id": "ALR-0085",
+  "start": "2013-10-29T04:50:00",
+  "end": "2013-10-29T23:40:00",
+  "span_hours": 18.8,
+  "primary_channel": "GenBearTemp",
+  "channels": {
+   "GenBearTemp": {
+    "peak_z": 2.04,
+    "peak_time": "2013-10-29T17:40:00"
+   }
+  },
+  "severity": "low",
+  "evidence": {
+   "actual": 49.0,
+   "expected": 36.89,
+   "residual": 12.11,
+   "unit": "degC"
+  },
+  "status": "open"
+ },
+ {
+  "id": "ALR-0086",
+  "start": "2013-11-02T16:50:00",
+  "end": "2013-11-03T22:30:00",
+  "span_hours": 29.7,
+  "primary_channel": "GenBearTemp",
+  "channels": {
+   "GenBearTemp": {
+    "peak_z": 2.08,
+    "peak_time": "2013-11-03T08:10:00"
+   }
+  },
+  "severity": "medium",
+  "evidence": {
+   "actual": 56.0,
+   "expected": 44.63,
+   "residual": 11.37,
+   "unit": "degC"
+  },
+  "status": "open"
+ },
+ {
+  "id": "ALR-0087",
+  "start": "2013-12-03T02:20:00",
+  "end": "2013-12-03T06:40:00",
+  "span_hours": 4.3,
+  "primary_channel": "GearBearTemp",
+  "channels": {
+   "GearBearTemp": {
+    "peak_z": 5.82,
+    "peak_time": "2013-12-03T02:20:00"
+   }
+  },
+  "severity": "medium",
+  "evidence": {
+   "actual": 62.0,
+   "expected": 57.73,
+   "residual": 4.27,
+   "unit": "degC"
+  },
+  "status": "open"
+ },
+ {
+  "id": "ALR-0088",
+  "start": "2013-12-27T16:20:00",
+  "end": "2013-12-27T22:00:00",
+  "span_hours": 5.7,
+  "primary_channel": "GearOilTemp",
+  "channels": {
+   "GearOilTemp": {
+    "peak_z": -13.26,
+    "peak_time": "2013-12-27T16:20:00"
+   },
+   "GenWindingTemp": {
+    "peak_z": -7.6,
+    "peak_time": "2013-12-27T16:20:00"
+   }
+  },
+  "severity": "high",
+  "evidence": {
+   "actual": 54.0,
+   "expected": 58.92,
+   "residual": -4.92,
+   "unit": "degC"
+  },
+  "status": "open"
+ },
+ {
+  "id": "ALR-0089",
+  "start": "2014-01-04T23:40:00",
+  "end": "2014-01-05T11:40:00",
+  "span_hours": 12.0,
+  "primary_channel": "GenBearTemp",
+  "channels": {
+   "GenBearTemp": {
+    "peak_z": -2.35,
+    "peak_time": "2014-01-05T06:00:00"
+   }
+  },
+  "severity": "low",
+  "evidence": {
+   "actual": 34.0,
+   "expected": 34.13,
+   "residual": -0.13,
+   "unit": "degC"
+  },
+  "status": "open"
+ },
+ {
+  "id": "ALR-0090",
+  "start": "2014-02-05T18:10:00",
+  "end": "2014-02-05T23:40:00",
+  "span_hours": 5.5,
+  "primary_channel": "GearOilTemp",
+  "channels": {
+   "GearOilTemp": {
+    "peak_z": -7.68,
+    "peak_time": "2014-02-05T19:20:00"
+   },
+   "GearBearTemp": {
+    "peak_z": -4.1,
+    "peak_time": "2014-02-05T18:20:00"
+   }
+  },
+  "severity": "medium",
+  "evidence": {
+   "actual": 40.0,
+   "expected": 50.46,
+   "residual": -10.46,
+   "unit": "degC"
+  },
+  "status": "open"
+ },
+ {
+  "id": "ALR-0091",
+  "start": "2014-02-16T14:40:00",
+  "end": "2014-02-16T20:30:00",
+  "span_hours": 5.8,
+  "primary_channel": "GearOilTemp",
+  "channels": {
+   "GearOilTemp": {
+    "peak_z": -13.17,
+    "peak_time": "2014-02-16T14:40:00"
+   },
+   "GearBearTemp": {
+    "peak_z": -8.49,
+    "peak_time": "2014-02-16T14:40:00"
+   }
+  },
+  "severity": "high",
+  "evidence": {
+   "actual": 31.0,
+   "expected": 46.93,
+   "residual": -15.93,
+   "unit": "degC"
+  },
+  "status": "open"
+ },
+ {
+  "id": "ALR-0092",
+  "start": "2014-03-09T17:10:00",
+  "end": "2014-03-09T20:50:00",
+  "span_hours": 3.7,
+  "primary_channel": "GearOilTemp",
+  "channels": {
+   "GearOilTemp": {
+    "peak_z": -5.55,
+    "peak_time": "2014-03-09T17:50:00"
+   }
+  },
+  "severity": "low",
+  "evidence": {
+   "actual": 43.0,
+   "expected": 50.64,
+   "residual": -7.64,
+   "unit": "degC"
+  },
+  "status": "open"
+ },
+ {
+  "id": "ALR-0093",
+  "start": "2014-05-02T12:00:00",
+  "end": "2014-05-02T18:00:00",
+  "span_hours": 6.0,
+  "primary_channel": "GearBearTemp",
+  "channels": {
+   "GearOilTemp": {
+    "peak_z": -8.57,
+    "peak_time": "2014-05-02T12:10:00"
+   },
+   "GearBearTemp": {
+    "peak_z": -6.76,
+    "peak_time": "2014-05-02T12:00:00"
+   }
+  },
+  "severity": "high",
+  "evidence": {
+   "actual": 53.0,
+   "expected": 59.23,
+   "residual": -6.23,
+   "unit": "degC"
+  },
+  "status": "open"
+ },
+ {
+  "id": "ALR-0094",
+  "start": "2014-08-25T11:00:00",
+  "end": "2014-08-25T14:40:00",
+  "span_hours": 3.7,
+  "primary_channel": "GenWindingTemp",
+  "channels": {
+   "GenWindingTemp": {
+    "peak_z": -5.99,
+    "peak_time": "2014-08-25T11:00:00"
+   }
+  },
+  "severity": "high",
+  "evidence": {
+   "actual": 78.0,
+   "expected": 91.05,
+   "residual": -13.05,
+   "unit": "degC"
+  },
+  "status": "open"
+ },
+ {
+  "id": "ALR-0095",
+  "start": "2014-11-16T02:30:00",
+  "end": "2014-11-17T06:20:00",
+  "span_hours": 27.8,
+  "primary_channel": "GenBearTemp",
+  "channels": {
+   "GenBearTemp": {
+    "peak_z": -2.38,
+    "peak_time": "2014-11-16T15:00:00"
+   }
+  },
+  "severity": "medium",
+  "evidence": {
+   "actual": 29.0,
+   "expected": 39.63,
+   "residual": -10.63,
+   "unit": "degC"
+  },
+  "status": "open"
+ },
+ {
+  "id": "ALR-0096",
+  "start": "2014-12-03T01:00:00",
+  "end": "2014-12-03T06:00:00",
+  "span_hours": 5.0,
+  "primary_channel": "GearBearTemp",
+  "channels": {
+   "GearBearTemp": {
+    "peak_z": 4.12,
+    "peak_time": "2014-12-03T01:00:00"
+   }
+  },
+  "severity": "low",
+  "evidence": {
+   "actual": 65.0,
+   "expected": 61.63,
+   "residual": 3.37,
+   "unit": "degC"
+  },
+  "status": "open"
+ },
+ {
+  "id": "ALR-0097",
+  "start": "2015-01-11T17:10:00",
+  "end": "2015-01-12T15:30:00",
+  "span_hours": 22.3,
+  "primary_channel": "Power",
+  "channels": {
+   "Power": {
+    "peak_z": 2.95,
+    "peak_time": "2015-01-12T13:50:00"
+   }
+  },
+  "severity": "low",
+  "evidence": {
+   "actual": 630.7,
+   "expected": 644.98,
+   "residual": -14.28,
+   "unit": "kW"
+  },
+  "status": "open"
+ },
+ {
+  "id": "ALR-0098",
+  "start": "2015-01-13T16:30:00",
+  "end": "2015-01-18T14:00:00",
+  "span_hours": 117.5,
+  "primary_channel": "GenWindingTemp",
+  "channels": {
+   "GenBearTemp": {
+    "peak_z": -2.5,
+    "peak_time": "2015-01-17T08:40:00"
+   },
+   "GenWindingTemp": {
+    "peak_z": -4.39,
+    "peak_time": "2015-01-15T20:00:00"
+   }
+  },
+  "severity": "high",
+  "evidence": {
+   "actual": 73.33,
+   "expected": 88.28,
+   "residual": -14.95,
+   "unit": "degC"
+  },
+  "status": "open"
+ },
+ {
+  "id": "ALR-0099",
+  "start": "2015-01-24T23:40:00",
+  "end": "2015-01-25T11:10:00",
+  "span_hours": 11.5,
+  "primary_channel": "GenBearTemp",
+  "channels": {
+   "GenBearTemp": {
+    "peak_z": -1.93,
+    "peak_time": "2015-01-25T03:10:00"
+   }
+  },
+  "severity": "low",
+  "evidence": {
+   "actual": 34.0,
+   "expected": 44.01,
+   "residual": -10.01,
+   "unit": "degC"
+  },
+  "status": "open"
+ },
+ {
+  "id": "ALR-0100",
+  "start": "2015-01-29T12:00:00",
+  "end": "2015-01-29T23:20:00",
+  "span_hours": 11.3,
+  "primary_channel": "GenBearTemp",
+  "channels": {
+   "GenBearTemp": {
+    "peak_z": -1.9,
+    "peak_time": "2015-01-29T18:20:00"
+   }
+  },
+  "severity": "low",
+  "evidence": {
+   "actual": 33.0,
+   "expected": 47.36,
+   "residual": -14.36,
+   "unit": "degC"
+  },
+  "status": "open"
+ },
+ {
+  "id": "ALR-0101",
+  "start": "2015-02-04T00:20:00",
+  "end": "2015-02-04T22:20:00",
+  "span_hours": 22.0,
+  "primary_channel": "GenBearTemp",
+  "channels": {
+   "GenBearTemp": {
+    "peak_z": -1.89,
+    "peak_time": "2015-02-04T19:30:00"
+   }
+  },
+  "severity": "low",
+  "evidence": {
+   "actual": 34.0,
+   "expected": 44.59,
+   "residual": -10.59,
+   "unit": "degC"
+  },
+  "status": "open"
+ },
+ {
+  "id": "ALR-0102",
+  "start": "2015-02-06T18:00:00",
+  "end": "2015-02-06T22:50:00",
+  "span_hours": 4.8,
+  "primary_channel": "GearBearTemp",
+  "channels": {
+   "GearOilTemp": {
+    "peak_z": 7.65,
+    "peak_time": "2015-02-06T19:40:00"
+   },
+   "GearBearTemp": {
+    "peak_z": 7.02,
+    "peak_time": "2015-02-06T19:40:00"
+   }
+  },
+  "severity": "high",
+  "evidence": {
+   "actual": 63.0,
+   "expected": 48.59,
+   "residual": 14.41,
+   "unit": "degC"
+  },
+  "status": "open"
+ },
+ {
+  "id": "ALR-0103",
+  "start": "2015-02-26T04:00:00",
+  "end": "2015-02-26T22:00:00",
+  "span_hours": 18.0,
+  "primary_channel": "GenBearTemp",
+  "channels": {
+   "GenBearTemp": {
+    "peak_z": 2.38,
+    "peak_time": "2015-02-26T06:00:00"
+   }
+  },
+  "severity": "low",
+  "evidence": {
+   "actual": 55.0,
+   "expected": 48.52,
+   "residual": 6.48,
+   "unit": "degC"
+  },
+  "status": "open"
+ },
+ {
+  "id": "ALR-0104",
+  "start": "2015-03-01T05:10:00",
+  "end": "2015-03-01T19:10:00",
+  "span_hours": 14.0,
+  "primary_channel": "GenBearTemp",
+  "channels": {
+   "GenBearTemp": {
+    "peak_z": 1.94,
+    "peak_time": "2015-03-01T12:00:00"
+   }
+  },
+  "severity": "low",
+  "evidence": {
+   "actual": 49.0,
+   "expected": 43.12,
+   "residual": 5.88,
+   "unit": "degC"
+  },
+  "status": "open"
+ },
+ {
+  "id": "ALR-0105",
+  "start": "2015-03-26T11:00:00",
+  "end": "2015-03-27T11:50:00",
+  "span_hours": 24.8,
+  "primary_channel": "GenBearTemp",
+  "channels": {
+   "GenBearTemp": {
+    "peak_z": 1.98,
+    "peak_time": "2015-03-26T20:50:00"
+   }
+  },
+  "severity": "medium",
+  "evidence": {
+   "actual": 48.0,
+   "expected": 39.98,
+   "residual": 8.02,
+   "unit": "degC"
+  },
+  "status": "open"
+ },
+ {
+  "id": "ALR-0106",
+  "start": "2015-03-28T19:00:00",
+  "end": "2015-03-30T02:10:00",
+  "span_hours": 31.2,
+  "primary_channel": "GenBearTemp",
+  "channels": {
+   "GenBearTemp": {
+    "peak_z": 2.1,
+    "peak_time": "2015-03-29T03:10:00"
+   }
+  },
+  "severity": "medium",
+  "evidence": {
+   "actual": 69.0,
+   "expected": 58.34,
+   "residual": 10.66,
+   "unit": "degC"
+  },
+  "status": "open"
+ },
+ {
+  "id": "ALR-0107",
+  "start": "2015-03-31T04:50:00",
+  "end": "2015-03-31T22:40:00",
+  "span_hours": 17.8,
+  "primary_channel": "GenBearTemp",
+  "channels": {
+   "GenBearTemp": {
+    "peak_z": 2.04,
+    "peak_time": "2015-03-31T10:00:00"
+   }
+  },
+  "severity": "low",
+  "evidence": {
+   "actual": 59.0,
+   "expected": 50.31,
+   "residual": 8.69,
+   "unit": "degC"
+  },
+  "status": "open"
+ },
+ {
+  "id": "ALR-0108",
+  "start": "2015-04-08T01:30:00",
+  "end": "2015-04-10T11:30:00",
+  "span_hours": 58.0,
+  "primary_channel": "GenBearTemp",
+  "channels": {
+   "GenBearTemp": {
+    "peak_z": 2.14,
+    "peak_time": "2015-04-09T17:00:00"
+   }
+  },
+  "severity": "medium",
+  "evidence": {
+   "actual": 49.0,
+   "expected": 40.85,
+   "residual": 8.15,
+   "unit": "degC"
+  },
+  "status": "open"
+ },
+ {
+  "id": "ALR-0109",
+  "start": "2015-04-18T11:40:00",
+  "end": "2015-04-18T22:30:00",
+  "span_hours": 10.8,
+  "primary_channel": "GenBearTemp",
+  "channels": {
+   "GenBearTemp": {
+    "peak_z": 1.87,
+    "peak_time": "2015-04-18T16:50:00"
+   }
+  },
+  "severity": "low",
+  "evidence": {
+   "actual": 56.0,
+   "expected": 46.61,
+   "residual": 9.39,
+   "unit": "degC"
+  },
+  "status": "open"
+ },
+ {
+  "id": "ALR-0110",
+  "start": "2015-05-14T13:40:00",
+  "end": "2015-05-15T00:40:00",
+  "span_hours": 11.0,
+  "primary_channel": "GenBearTemp",
+  "channels": {
+   "GenBearTemp": {
+    "peak_z": 1.98,
+    "peak_time": "2015-05-14T17:40:00"
+   }
+  },
+  "severity": "low",
+  "evidence": {
+   "actual": 48.0,
+   "expected": 46.41,
+   "residual": 1.59,
+   "unit": "degC"
+  },
+  "status": "open"
+ },
+ {
+  "id": "ALR-0111",
+  "start": "2015-09-29T17:20:00",
+  "end": "2015-09-29T22:00:00",
+  "span_hours": 4.7,
+  "primary_channel": "GearOilTemp",
+  "channels": {
+   "GearOilTemp": {
+    "peak_z": -7.73,
+    "peak_time": "2015-09-29T17:20:00"
+   }
+  },
+  "severity": "medium",
+  "evidence": {
+   "actual": 44.0,
+   "expected": 52.83,
+   "residual": -8.83,
+   "unit": "degC"
+  },
+  "status": "open"
+ },
+ {
+  "id": "ALR-0112",
+  "start": "2015-10-05T11:20:00",
+  "end": "2015-10-05T17:30:00",
+  "span_hours": 6.2,
+  "primary_channel": "GenBearTemp",
+  "channels": {
+   "GenBearTemp": {
+    "peak_z": 2.06,
+    "peak_time": "2015-10-05T13:40:00"
+   }
+  },
+  "severity": "low",
+  "evidence": {
+   "actual": 56.0,
+   "expected": 44.57,
+   "residual": 11.43,
+   "unit": "degC"
+  },
+  "status": "open"
+ },
+ {
+  "id": "ALR-0113",
+  "start": "2015-10-26T07:10:00",
+  "end": "2015-10-27T17:40:00",
+  "span_hours": 34.5,
+  "primary_channel": "GenBearTemp",
+  "channels": {
+   "GenBearTemp": {
+    "peak_z": 2.27,
+    "peak_time": "2015-10-26T20:20:00"
+   }
+  },
+  "severity": "medium",
+  "evidence": {
+   "actual": 57.0,
+   "expected": 46.61,
+   "residual": 10.39,
+   "unit": "degC"
+  },
+  "status": "open"
+ },
+ {
+  "id": "ALR-0114",
+  "start": "2015-11-09T00:50:00",
+  "end": "2015-11-09T23:30:00",
+  "span_hours": 22.7,
+  "primary_channel": "GenBearTemp",
+  "channels": {
+   "GenBearTemp": {
+    "peak_z": 2.15,
+    "peak_time": "2015-11-09T09:30:00"
+   }
+  },
+  "severity": "low",
+  "evidence": {
+   "actual": 70.0,
+   "expected": 55.36,
+   "residual": 14.64,
+   "unit": "degC"
+  },
+  "status": "open"
+ },
+ {
+  "id": "ALR-0115",
+  "start": "2015-11-12T14:20:00",
+  "end": "2015-11-13T10:00:00",
+  "span_hours": 19.7,
+  "primary_channel": "GenBearTemp",
+  "channels": {
+   "GenBearTemp": {
+    "peak_z": 1.89,
+    "peak_time": "2015-11-13T07:20:00"
+   }
+  },
+  "severity": "low",
+  "evidence": {
+   "actual": 51.0,
+   "expected": 42.5,
+   "residual": 8.5,
+   "unit": "degC"
+  },
+  "status": "open"
+ },
+ {
+  "id": "ALR-0116",
+  "start": "2015-12-01T02:40:00",
+  "end": "2015-12-01T08:00:00",
+  "span_hours": 5.3,
+  "primary_channel": "GearOilTemp",
+  "channels": {
+   "GearOilTemp": {
+    "peak_z": -12.35,
+    "peak_time": "2015-12-01T02:40:00"
+   },
+   "GearBearTemp": {
+    "peak_z": -7.22,
+    "peak_time": "2015-12-01T02:40:00"
+   }
+  },
+  "severity": "high",
+  "evidence": {
+   "actual": 35.0,
+   "expected": 47.76,
+   "residual": -12.76,
+   "unit": "degC"
+  },
+  "status": "open"
+ },
+ {
+  "id": "ALR-0117",
+  "start": "2015-12-21T23:20:00",
+  "end": "2015-12-22T15:20:00",
+  "span_hours": 16.0,
+  "primary_channel": "GenBearTemp",
+  "channels": {
+   "GenBearTemp": {
+    "peak_z": 1.91,
+    "peak_time": "2015-12-22T03:50:00"
+   }
+  },
+  "severity": "low",
+  "evidence": {
+   "actual": 63.0,
+   "expected": 52.46,
+   "residual": 10.54,
+   "unit": "degC"
+  },
+  "status": "open"
+ },
+ {
+  "id": "ALR-0118",
+  "start": "2016-01-02T22:50:00",
+  "end": "2016-01-03T12:20:00",
+  "span_hours": 13.5,
+  "primary_channel": "GearOilTemp",
+  "channels": {
+   "GearOilTemp": {
+    "peak_z": -6.46,
+    "peak_time": "2016-01-02T23:30:00"
+   },
+   "GenBearTemp": {
+    "peak_z": 1.82,
+    "peak_time": "2016-01-03T10:50:00"
+   }
+  },
+  "severity": "medium",
+  "evidence": {
+   "actual": 43.0,
+   "expected": 52.18,
+   "residual": -9.18,
+   "unit": "degC"
+  },
+  "status": "open"
+ },
+ {
+  "id": "ALR-0119",
+  "start": "2016-01-07T03:40:00",
+  "end": "2016-01-07T20:40:00",
+  "span_hours": 17.0,
+  "primary_channel": "GenBearTemp",
+  "channels": {
+   "GenBearTemp": {
+    "peak_z": 1.93,
+    "peak_time": "2016-01-07T05:50:00"
+   }
+  },
+  "severity": "low",
+  "evidence": {
+   "actual": 57.0,
+   "expected": 44.58,
+   "residual": 12.42,
+   "unit": "degC"
+  },
+  "status": "open"
+ },
+ {
+  "id": "ALR-0120",
+  "start": "2016-01-22T03:30:00",
+  "end": "2016-01-22T22:10:00",
+  "span_hours": 18.7,
+  "primary_channel": "GenBearTemp",
+  "channels": {
+   "GenBearTemp": {
+    "peak_z": 1.9,
+    "peak_time": "2016-01-22T15:20:00"
+   }
+  },
+  "severity": "low",
+  "evidence": {
+   "actual": 64.0,
+   "expected": 57.55,
+   "residual": 6.45,
+   "unit": "degC"
+  },
+  "status": "open"
+ },
+ {
+  "id": "ALR-0121",
+  "start": "2016-01-29T14:00:00",
+  "end": "2016-01-30T08:30:00",
+  "span_hours": 18.5,
+  "primary_channel": "Power",
+  "channels": {
+   "Power": {
+    "peak_z": -3.31,
+    "peak_time": "2016-01-29T14:20:00"
+   }
+  },
+  "severity": "low",
+  "evidence": {
+   "actual": 565.0,
+   "expected": 620.81,
+   "residual": -55.81,
+   "unit": "kW"
+  },
+  "status": "open"
+ },
+ {
+  "id": "ALR-0122",
+  "start": "2016-02-04T12:10:00",
+  "end": "2016-02-13T02:40:00",
+  "span_hours": 206.5,
+  "primary_channel": "GearOilTemp",
+  "channels": {
+   "Power": {
+    "peak_z": -4.34,
+    "peak_time": "2016-02-12T00:30:00"
+   },
+   "GearOilTemp": {
+    "peak_z": -9.43,
+    "peak_time": "2016-02-04T12:20:00"
+   },
+   "GenBearTemp": {
+    "peak_z": -2.17,
+    "peak_time": "2016-02-11T20:50:00"
+   },
+   "GearBearTemp": {
+    "peak_z": 5.9,
+    "peak_time": "2016-02-12T03:50:00"
+   }
+  },
+  "severity": "high",
+  "evidence": {
+   "actual": 40.0,
+   "expected": 53.63,
+   "residual": -13.63,
+   "unit": "degC"
+  },
+  "status": "open"
+ },
+ {
+  "id": "ALR-0123",
+  "start": "2016-02-16T03:30:00",
+  "end": "2016-03-12T09:30:00",
+  "span_hours": 606.0,
+  "primary_channel": "GearOilTemp",
+  "channels": {
+   "Power": {
+    "peak_z": -4.55,
+    "peak_time": "2016-03-07T15:20:00"
+   },
+   "GearBearTemp": {
+    "peak_z": 3.65,
+    "peak_time": "2016-03-12T07:20:00"
+   },
+   "GearOilTemp": {
+    "peak_z": 8.94,
+    "peak_time": "2016-02-25T22:00:00"
+   },
+   "GenBearTemp": {
+    "peak_z": -2.46,
+    "peak_time": "2016-03-07T03:20:00"
+   }
+  },
+  "severity": "high",
+  "evidence": {
+   "actual": 53.0,
+   "expected": 46.04,
+   "residual": 6.96,
+   "unit": "degC"
+  },
+  "status": "open"
+ },
+ {
+  "id": "ALR-0124",
+  "start": "2016-03-14T15:10:00",
+  "end": "2016-03-14T23:00:00",
+  "span_hours": 7.8,
+  "primary_channel": "Power",
+  "channels": {
+   "Power": {
+    "peak_z": -2.95,
+    "peak_time": "2016-03-14T18:20:00"
+   }
+  },
+  "severity": "low",
+  "evidence": {
+   "actual": 749.1,
+   "expected": 778.41,
+   "residual": -29.31,
+   "unit": "kW"
+  },
+  "status": "open"
+ },
+ {
+  "id": "ALR-0125",
+  "start": "2016-03-17T05:40:00",
+  "end": "2016-03-20T01:10:00",
+  "span_hours": 67.5,
+  "primary_channel": "GearBearTemp",
+  "channels": {
+   "Power": {
+    "peak_z": -3.29,
+    "peak_time": "2016-03-18T07:00:00"
+   },
+   "GearBearTemp": {
+    "peak_z": 3.88,
+    "peak_time": "2016-03-18T07:20:00"
+   }
+  },
+  "severity": "medium",
+  "evidence": {
+   "actual": 62.0,
+   "expected": 59.16,
+   "residual": 2.84,
+   "unit": "degC"
+  },
+  "status": "open"
+ },
+ {
+  "id": "ALR-0126",
+  "start": "2016-03-23T12:10:00",
+  "end": "2016-04-10T10:40:00",
+  "span_hours": 430.5,
+  "primary_channel": "GearOilTemp",
+  "channels": {
+   "GearBearTemp": {
+    "peak_z": 5.69,
+    "peak_time": "2016-04-09T15:10:00"
+   },
+   "Power": {
+    "peak_z": -3.59,
+    "peak_time": "2016-04-06T07:20:00"
+   },
+   "GearOilTemp": {
+    "peak_z": 9.12,
+    "peak_time": "2016-03-31T11:10:00"
+   },
+   "GenBearTemp": {
+    "peak_z": -2.1,
+    "peak_time": "2016-04-09T20:30:00"
+   }
+  },
+  "severity": "high",
+  "evidence": {
+   "actual": 54.0,
+   "expected": 49.08,
+   "residual": 4.92,
+   "unit": "degC"
+  },
+  "status": "open"
+ },
+ {
+  "id": "ALR-0127",
+  "start": "2016-04-14T23:50:00",
+  "end": "2016-04-20T20:10:00",
+  "span_hours": 140.3,
+  "primary_channel": "GearBearTemp",
+  "channels": {
+   "GearBearTemp": {
+    "peak_z": 4.53,
+    "peak_time": "2016-04-15T00:00:00"
+   },
+   "Power": {
+    "peak_z": -3.94,
+    "peak_time": "2016-04-18T17:10:00"
+   }
+  },
+  "severity": "high",
+  "evidence": {
+   "actual": 65.0,
+   "expected": 60.62,
+   "residual": 4.38,
+   "unit": "degC"
+  },
+  "status": "open"
+ },
+ {
+  "id": "ALR-0128",
+  "start": "2016-04-22T20:00:00",
+  "end": "2016-05-16T00:50:00",
+  "span_hours": 556.8,
+  "primary_channel": "Power",
+  "channels": {
+   "Power": {
+    "peak_z": -4.18,
+    "peak_time": "2016-05-09T06:20:00"
+   },
+   "GenBearTemp": {
+    "peak_z": -2.25,
+    "peak_time": "2016-05-10T04:00:00"
+   }
+  },
+  "severity": "high",
+  "evidence": {
+   "actual": 498.1,
+   "expected": 534.37,
+   "residual": -36.27,
+   "unit": "kW"
+  },
+  "status": "open"
+ },
+ {
+  "id": "ALR-0129",
+  "start": "2016-05-18T14:20:00",
+  "end": "2016-05-27T15:10:00",
+  "span_hours": 216.8,
+  "primary_channel": "Power",
+  "channels": {
+   "Power": {
+    "peak_z": -3.12,
+    "peak_time": "2016-05-27T11:50:00"
+   },
+   "GenBearTemp": {
+    "peak_z": -1.81,
+    "peak_time": "2016-05-22T12:20:00"
+   }
+  },
+  "severity": "high",
+  "evidence": {
+   "actual": 170.4,
+   "expected": 220.49,
+   "residual": -50.09,
+   "unit": "kW"
+  },
+  "status": "open"
+ },
+ {
+  "id": "ALR-0130",
+  "start": "2016-05-30T19:20:00",
+  "end": "2016-06-03T17:50:00",
+  "span_hours": 94.5,
+  "primary_channel": "Power",
+  "channels": {
+   "Power": {
+    "peak_z": -3.39,
+    "peak_time": "2016-06-02T13:40:00"
+   }
+  },
+  "severity": "high",
+  "evidence": {
+   "actual": 21.6,
+   "expected": 44.77,
+   "residual": -23.17,
+   "unit": "kW"
+  },
+  "status": "open"
+ },
+ {
+  "id": "ALR-0131",
+  "start": "2016-06-06T08:50:00",
+  "end": "2016-06-06T12:20:00",
+  "span_hours": 3.5,
+  "primary_channel": "Power",
+  "channels": {
+   "Power": {
+    "peak_z": -2.86,
+    "peak_time": "2016-06-06T11:30:00"
+   }
+  },
+  "severity": "low",
+  "evidence": {
+   "actual": 61.6,
+   "expected": 82.13,
+   "residual": -20.53,
+   "unit": "kW"
+  },
+  "status": "open"
+ },
+ {
+  "id": "ALR-0132",
+  "start": "2016-06-09T07:50:00",
+  "end": "2016-06-09T15:20:00",
+  "span_hours": 7.5,
+  "primary_channel": "GearBearTemp",
+  "channels": {
+   "GearBearTemp": {
+    "peak_z": 6.35,
+    "peak_time": "2016-06-09T07:50:00"
+   }
+  },
+  "severity": "high",
+  "evidence": {
+   "actual": 64.0,
+   "expected": 60.37,
+   "residual": 3.63,
+   "unit": "degC"
+  },
+  "status": "open"
+ },
+ {
+  "id": "ALR-0133",
+  "start": "2016-06-11T19:20:00",
+  "end": "2016-06-15T08:50:00",
+  "span_hours": 85.5,
+  "primary_channel": "GearBearTemp",
+  "channels": {
+   "Power": {
+    "peak_z": -3.08,
+    "peak_time": "2016-06-12T23:00:00"
+   },
+   "GearBearTemp": {
+    "peak_z": 4.16,
+    "peak_time": "2016-06-15T03:20:00"
+   }
+  },
+  "severity": "high",
+  "evidence": {
+   "actual": 62.0,
+   "expected": 55.8,
+   "residual": 6.2,
+   "unit": "degC"
+  },
+  "status": "open"
+ },
+ {
+  "id": "ALR-0134",
+  "start": "2016-06-16T11:20:00",
+  "end": "2016-07-23T15:10:00",
+  "span_hours": 891.8,
+  "primary_channel": "GearBearTemp",
+  "channels": {
+   "Power": {
+    "peak_z": -3.24,
+    "peak_time": "2016-07-23T09:20:00"
+   },
+   "GearBearTemp": {
+    "peak_z": 4.68,
+    "peak_time": "2016-06-25T05:00:00"
+   },
+   "GenBearTemp": {
+    "peak_z": -1.85,
+    "peak_time": "2016-07-15T23:30:00"
+   }
+  },
+  "severity": "high",
+  "evidence": {
+   "actual": 63.0,
+   "expected": 59.3,
+   "residual": 3.7,
+   "unit": "degC"
+  },
+  "status": "open"
+ },
+ {
+  "id": "ALR-0135",
+  "start": "2016-07-24T23:30:00",
+  "end": "2016-08-14T22:30:00",
+  "span_hours": 503.0,
+  "primary_channel": "GearOilTemp",
+  "channels": {
+   "Power": {
+    "peak_z": -3.84,
+    "peak_time": "2016-08-12T07:40:00"
+   },
+   "GearOilTemp": {
+    "peak_z": 8.12,
+    "peak_time": "2016-07-28T08:20:00"
+   },
+   "GearBearTemp": {
+    "peak_z": 4.61,
+    "peak_time": "2016-08-14T17:10:00"
+   },
+   "GenBearTemp": {
+    "peak_z": -1.97,
+    "peak_time": "2016-08-07T04:00:00"
+   }
+  },
+  "severity": "high",
+  "evidence": {
+   "actual": 55.0,
+   "expected": 45.95,
+   "residual": 9.05,
+   "unit": "degC"
+  },
+  "status": "open"
+ },
+ {
+  "id": "ALR-0136",
+  "start": "2016-08-16T12:40:00",
+  "end": "2016-08-23T15:30:00",
+  "span_hours": 170.8,
+  "primary_channel": "Power",
+  "channels": {
+   "Power": {
+    "peak_z": -4.31,
+    "peak_time": "2016-08-22T21:50:00"
+   },
+   "GearBearTemp": {
+    "peak_z": 3.89,
+    "peak_time": "2016-08-22T22:10:00"
+   }
+  },
+  "severity": "high",
+  "evidence": {
+   "actual": 74.9,
+   "expected": 116.38,
+   "residual": -41.48,
+   "unit": "kW"
+  },
+  "status": "open"
+ },
+ {
+  "id": "ALR-0137",
+  "start": "2016-08-26T09:30:00",
+  "end": "2016-09-03T18:40:00",
+  "span_hours": 201.2,
+  "primary_channel": "Power",
+  "channels": {
+   "Power": {
+    "peak_z": -3.59,
+    "peak_time": "2016-08-26T17:40:00"
+   },
+   "GenBearTemp": {
+    "peak_z": -1.93,
+    "peak_time": "2016-09-01T08:50:00"
+   }
+  },
+  "severity": "high",
+  "evidence": {
+   "actual": 185.9,
+   "expected": 239.56,
+   "residual": -53.66,
+   "unit": "kW"
+  },
+  "status": "open"
+ },
+ {
+  "id": "ALR-0138",
+  "start": "2016-09-05T11:40:00",
+  "end": "2016-09-19T10:00:00",
+  "span_hours": 334.3,
+  "primary_channel": "GearOilTemp",
+  "channels": {
+   "Power": {
+    "peak_z": -3.8,
+    "peak_time": "2016-09-16T14:20:00"
+   },
+   "GearOilTemp": {
+    "peak_z": -15.32,
+    "peak_time": "2016-09-05T12:30:00"
+   },
+   "GenWindingTemp": {
+    "peak_z": -5.72,
+    "peak_time": "2016-09-05T12:30:00"
+   },
+   "GenBearTemp": {
+    "peak_z": -1.79,
+    "peak_time": "2016-09-16T00:30:00"
+   }
+  },
+  "severity": "high",
+  "evidence": {
+   "actual": 41.0,
+   "expected": 56.4,
+   "residual": -15.4,
+   "unit": "degC"
+  },
+  "status": "open"
+ },
+ {
+  "id": "ALR-0139",
+  "start": "2016-09-21T09:40:00",
+  "end": "2016-10-01T16:30:00",
+  "span_hours": 246.8,
+  "primary_channel": "Power",
+  "channels": {
+   "Power": {
+    "peak_z": -3.64,
+    "peak_time": "2016-09-27T23:10:00"
+   },
+   "GenBearTemp": {
+    "peak_z": -2.09,
+    "peak_time": "2016-09-28T23:50:00"
+   }
+  },
+  "severity": "high",
+  "evidence": {
+   "actual": 619.3,
+   "expected": 674.19,
+   "residual": -54.89,
+   "unit": "kW"
+  },
+  "status": "open"
+ },
+ {
+  "id": "ALR-0140",
+  "start": "2016-10-03T05:50:00",
+  "end": "2016-10-05T21:20:00",
+  "span_hours": 63.5,
+  "primary_channel": "Power",
+  "channels": {
+   "Power": {
+    "peak_z": -3.51,
+    "peak_time": "2016-10-05T05:30:00"
+   }
+  },
+  "severity": "medium",
+  "evidence": {
+   "actual": 177.1,
+   "expected": 254.69,
+   "residual": -77.59,
+   "unit": "kW"
+  },
+  "status": "open"
+ },
+ {
+  "id": "ALR-0141",
+  "start": "2016-10-08T21:40:00",
+  "end": "2016-10-09T12:20:00",
+  "span_hours": 14.7,
+  "primary_channel": "Power",
+  "channels": {
+   "Power": {
+    "peak_z": -3.05,
+    "peak_time": "2016-10-09T02:40:00"
+   }
+  },
+  "severity": "low",
+  "evidence": {
+   "actual": 41.8,
+   "expected": 64.44,
+   "residual": -22.64,
+   "unit": "kW"
+  },
+  "status": "open"
+ },
+ {
+  "id": "ALR-0142",
+  "start": "2016-10-11T03:10:00",
+  "end": "2016-10-20T09:30:00",
+  "span_hours": 222.3,
+  "primary_channel": "Power",
+  "channels": {
+   "Power": {
+    "peak_z": -3.49,
+    "peak_time": "2016-10-19T08:50:00"
+   }
+  },
+  "severity": "high",
+  "evidence": {
+   "actual": 33.8,
+   "expected": 49.19,
+   "residual": -15.39,
+   "unit": "kW"
+  },
+  "status": "open"
+ },
+ {
+  "id": "ALR-0143",
+  "start": "2016-10-22T14:50:00",
+  "end": "2016-10-24T21:50:00",
+  "span_hours": 55.0,
+  "primary_channel": "Power",
+  "channels": {
+   "Power": {
+    "peak_z": -3.63,
+    "peak_time": "2016-10-23T02:50:00"
+   }
+  },
+  "severity": "medium",
+  "evidence": {
+   "actual": 106.5,
+   "expected": 149.23,
+   "residual": -42.73,
+   "unit": "kW"
+  },
+  "status": "open"
+ },
+ {
+  "id": "ALR-0144",
+  "start": "2016-10-27T16:20:00",
+  "end": "2016-10-30T09:10:00",
+  "span_hours": 64.8,
+  "primary_channel": "Power",
+  "channels": {
+   "Power": {
+    "peak_z": -3.22,
+    "peak_time": "2016-10-29T10:30:00"
+   }
+  },
+  "severity": "medium",
+  "evidence": {
+   "actual": 17.6,
+   "expected": 36.84,
+   "residual": -19.24,
+   "unit": "kW"
+  },
+  "status": "open"
+ },
+ {
+  "id": "ALR-0145",
+  "start": "2016-11-01T10:50:00",
+  "end": "2016-11-25T01:30:00",
+  "span_hours": 566.7,
+  "primary_channel": "GearOilTemp",
+  "channels": {
+   "GearOilTemp": {
+    "peak_z": 10.94,
+    "peak_time": "2016-11-03T03:20:00"
+   },
+   "GearBearTemp": {
+    "peak_z": 4.42,
+    "peak_time": "2016-11-06T06:30:00"
+   },
+   "Power": {
+    "peak_z": -5.13,
+    "peak_time": "2016-11-19T04:30:00"
+   },
+   "GenBearTemp": {
+    "peak_z": -2.01,
+    "peak_time": "2016-11-22T05:20:00"
+   }
+  },
+  "severity": "high",
+  "evidence": {
+   "actual": 54.0,
+   "expected": 46.09,
+   "residual": 7.91,
+   "unit": "degC"
+  },
+  "status": "open"
+ },
+ {
+  "id": "ALR-0146",
+  "start": "2016-11-27T23:00:00",
+  "end": "2016-11-28T23:20:00",
+  "span_hours": 24.3,
+  "primary_channel": "Power",
+  "channels": {
+   "Power": {
+    "peak_z": -3.69,
+    "peak_time": "2016-11-28T20:50:00"
+   }
+  },
+  "severity": "medium",
+  "evidence": {
+   "actual": 20.6,
+   "expected": 45.35,
+   "residual": -24.75,
+   "unit": "kW"
+  },
+  "status": "open"
+ },
+ {
+  "id": "ALR-0147",
+  "start": "2016-12-01T02:00:00",
+  "end": "2016-12-01T06:10:00",
+  "span_hours": 4.2,
+  "primary_channel": "GearOilTemp",
+  "channels": {
+   "Power": {
+    "peak_z": -3.69,
+    "peak_time": "2016-12-01T02:00:00"
+   },
+   "GearOilTemp": {
+    "peak_z": 10.39,
+    "peak_time": "2016-12-01T02:50:00"
+   }
+  },
+  "severity": "high",
+  "evidence": {
+   "actual": 55.0,
+   "expected": 41.94,
+   "residual": 13.06,
+   "unit": "degC"
+  },
+  "status": "open"
+ },
+ {
+  "id": "ALR-0148",
+  "start": "2016-12-03T00:40:00",
+  "end": "2016-12-11T11:20:00",
+  "span_hours": 202.7,
+  "primary_channel": "GearBearTemp",
+  "channels": {
+   "GearOilTemp": {
+    "peak_z": -6.24,
+    "peak_time": "2016-12-08T18:20:00"
+   },
+   "GearBearTemp": {
+    "peak_z": 9.24,
+    "peak_time": "2016-12-03T03:50:00"
+   },
+   "Power": {
+    "peak_z": -3.71,
+    "peak_time": "2016-12-05T01:40:00"
+   }
+  },
+  "severity": "high",
+  "evidence": {
+   "actual": 60.0,
+   "expected": 48.56,
+   "residual": 11.44,
+   "unit": "degC"
+  },
+  "status": "open"
+ },
+ {
+  "id": "ALR-0149",
+  "start": "2016-12-13T01:40:00",
+  "end": "2016-12-16T05:30:00",
+  "span_hours": 75.8,
+  "primary_channel": "Power",
+  "channels": {
+   "Power": {
+    "peak_z": -2.99,
+    "peak_time": "2016-12-15T04:50:00"
+   }
+  },
+  "severity": "high",
+  "evidence": {
+   "actual": 30.8,
+   "expected": 50.14,
+   "residual": -19.34,
+   "unit": "kW"
+  },
+  "status": "open"
+ },
+ {
+  "id": "ALR-0150",
+  "start": "2016-12-20T19:50:00",
+  "end": "2016-12-22T10:00:00",
+  "span_hours": 38.2,
+  "primary_channel": "Power",
+  "channels": {
+   "Power": {
+    "peak_z": -3.84,
+    "peak_time": "2016-12-22T02:30:00"
+   }
+  },
+  "severity": "medium",
+  "evidence": {
+   "actual": 554.7,
+   "expected": 600.18,
+   "residual": -45.48,
+   "unit": "kW"
+  },
+  "status": "open"
+ },
+ {
+  "id": "ALR-0151",
+  "start": "2016-12-27T17:10:00",
+  "end": "2016-12-27T20:40:00",
+  "span_hours": 3.5,
+  "primary_channel": "GearOilTemp",
+  "channels": {
+   "GearOilTemp": {
+    "peak_z": -4.84,
+    "peak_time": "2016-12-27T18:50:00"
+   }
+  },
+  "severity": "low",
+  "evidence": {
+   "actual": 46.0,
+   "expected": 53.1,
+   "residual": -7.1,
+   "unit": "degC"
+  },
+  "status": "open"
+ },
+ {
+  "id": "ALR-0152",
+  "start": "2016-12-31T20:20:00",
+  "end": "2017-01-05T08:20:00",
+  "span_hours": 108.0,
+  "primary_channel": "GearBearTemp",
+  "channels": {
+   "Power": {
+    "peak_z": -3.25,
+    "peak_time": "2017-01-02T18:20:00"
+   },
+   "GearBearTemp": {
+    "peak_z": 7.74,
+    "peak_time": "2017-01-05T04:50:00"
+   }
+  },
+  "severity": "high",
+  "evidence": {
+   "actual": 62.0,
+   "expected": 49.73,
+   "residual": 12.27,
+   "unit": "degC"
+  },
+  "status": "open"
+ },
+ {
+  "id": "ALR-0153",
+  "start": "2017-01-09T12:50:00",
+  "end": "2017-01-13T04:10:00",
+  "span_hours": 87.3,
+  "primary_channel": "Power",
+  "channels": {
+   "Power": {
+    "peak_z": -3.01,
+    "peak_time": "2017-01-12T08:50:00"
+   }
+  },
+  "severity": "high",
+  "evidence": {
+   "actual": 155.8,
+   "expected": 211.51,
+   "residual": -55.71,
+   "unit": "kW"
+  },
+  "status": "open"
+ },
+ {
+  "id": "ALR-0154",
+  "start": "2017-02-03T22:00:00",
+  "end": "2017-02-04T03:00:00",
+  "span_hours": 5.0,
+  "primary_channel": "GearOilTemp",
+  "channels": {
+   "GearOilTemp": {
+    "peak_z": -8.89,
+    "peak_time": "2017-02-03T22:00:00"
+   },
+   "GearBearTemp": {
+    "peak_z": -6.62,
+    "peak_time": "2017-02-03T22:00:00"
+   }
+  },
+  "severity": "high",
+  "evidence": {
+   "actual": 36.0,
+   "expected": 47.03,
+   "residual": -11.03,
+   "unit": "degC"
+  },
+  "status": "open"
+ },
+ {
+  "id": "ALR-0155",
+  "start": "2017-04-18T11:40:00",
+  "end": "2017-04-18T18:10:00",
+  "span_hours": 6.5,
+  "primary_channel": "GearOilTemp",
+  "channels": {
+   "GearOilTemp": {
+    "peak_z": -20.74,
+    "peak_time": "2017-04-18T11:40:00"
+   },
+   "GearBearTemp": {
+    "peak_z": -13.74,
+    "peak_time": "2017-04-18T11:40:00"
+   },
+   "GenWindingTemp": {
+    "peak_z": -5.58,
+    "peak_time": "2017-04-18T11:40:00"
+   }
+  },
+  "severity": "high",
+  "evidence": {
+   "actual": 32.0,
+   "expected": 52.57,
+   "residual": -20.57,
+   "unit": "degC"
+  },
+  "status": "open"
+ },
+ {
+  "id": "ALR-0156",
+  "start": "2017-05-12T09:10:00",
+  "end": "2017-05-12T12:50:00",
+  "span_hours": 3.7,
+  "primary_channel": "GearOilTemp",
+  "channels": {
+   "GearOilTemp": {
+    "peak_z": -12.56,
+    "peak_time": "2017-05-12T09:10:00"
+   }
+  },
+  "severity": "high",
+  "evidence": {
+   "actual": 44.0,
+   "expected": 55.46,
+   "residual": -11.46,
+   "unit": "degC"
+  },
+  "status": "open"
+ },
+ {
+  "id": "ALR-0157",
+  "start": "2017-06-09T09:20:00",
+  "end": "2017-06-09T15:10:00",
+  "span_hours": 5.8,
+  "primary_channel": "GearOilTemp",
+  "channels": {
+   "GearOilTemp": {
+    "peak_z": -11.63,
+    "peak_time": "2017-06-09T09:20:00"
+   },
+   "GearBearTemp": {
+    "peak_z": -8.47,
+    "peak_time": "2017-06-09T09:20:00"
+   }
+  },
+  "severity": "high",
+  "evidence": {
+   "actual": 40.0,
+   "expected": 52.88,
+   "residual": -12.88,
+   "unit": "degC"
+  },
+  "status": "open"
+ },
+ {
+  "id": "ALR-0158",
+  "start": "2017-06-16T21:40:00",
+  "end": "2017-06-17T06:50:00",
+  "span_hours": 9.2,
+  "primary_channel": "GenBearTemp",
+  "channels": {
+   "GenBearTemp": {
+    "peak_z": -1.92,
+    "peak_time": "2017-06-17T01:40:00"
+   }
+  },
+  "severity": "low",
+  "evidence": {
+   "actual": 42.0,
+   "expected": 46.5,
+   "residual": -4.5,
+   "unit": "degC"
+  },
+  "status": "open"
+ },
+ {
+  "id": "ALR-0159",
+  "start": "2017-07-10T03:10:00",
+  "end": "2017-07-10T06:20:00",
+  "span_hours": 3.2,
+  "primary_channel": "GearBearTemp",
+  "channels": {
+   "GearBearTemp": {
+    "peak_z": 4.94,
+    "peak_time": "2017-07-10T03:50:00"
+   }
+  },
+  "severity": "medium",
+  "evidence": {
+   "actual": 63.0,
+   "expected": 60.49,
+   "residual": 2.51,
+   "unit": "degC"
+  },
+  "status": "open"
+ },
+ {
+  "id": "ALR-0160",
+  "start": "2017-07-15T14:00:00",
+  "end": "2017-07-16T11:40:00",
+  "span_hours": 21.7,
+  "primary_channel": "GenBearTemp",
+  "channels": {
+   "GenBearTemp": {
+    "peak_z": -2.05,
+    "peak_time": "2017-07-15T20:40:00"
+   }
+  },
+  "severity": "low",
+  "evidence": {
+   "actual": 37.0,
+   "expected": 53.7,
+   "residual": -16.7,
+   "unit": "degC"
+  },
+  "status": "open"
+ },
+ {
+  "id": "ALR-0161",
+  "start": "2017-07-18T16:30:00",
+  "end": "2017-07-19T22:40:00",
+  "span_hours": 30.2,
+  "primary_channel": "GenBearTemp",
+  "channels": {
+   "GenBearTemp": {
+    "peak_z": -2.43,
+    "peak_time": "2017-07-19T11:00:00"
+   }
+  },
+  "severity": "medium",
+  "evidence": {
+   "actual": 39.0,
+   "expected": 52.8,
+   "residual": -13.8,
+   "unit": "degC"
+  },
+  "status": "open"
+ },
+ {
+  "id": "ALR-0162",
+  "start": "2017-07-21T16:40:00",
+  "end": "2017-07-22T06:40:00",
+  "span_hours": 14.0,
+  "primary_channel": "GenBearTemp",
+  "channels": {
+   "GenBearTemp": {
+    "peak_z": -1.99,
+    "peak_time": "2017-07-21T22:10:00"
+   }
+  },
+  "severity": "low",
+  "evidence": {
+   "actual": 42.0,
+   "expected": 51.92,
+   "residual": -9.92,
+   "unit": "degC"
+  },
+  "status": "open"
+ },
+ {
+  "id": "ALR-0163",
+  "start": "2017-07-26T13:40:00",
+  "end": "2017-07-27T05:20:00",
+  "span_hours": 15.7,
+  "primary_channel": "GenBearTemp",
+  "channels": {
+   "GenBearTemp": {
+    "peak_z": -1.96,
+    "peak_time": "2017-07-26T18:30:00"
+   }
+  },
+  "severity": "low",
+  "evidence": {
+   "actual": 36.0,
+   "expected": 50.9,
+   "residual": -14.9,
+   "unit": "degC"
+  },
+  "status": "open"
+ },
+ {
+  "id": "ALR-0164",
+  "start": "2017-08-23T09:50:00",
+  "end": "2017-08-23T14:00:00",
+  "span_hours": 4.2,
+  "primary_channel": "GearOilTemp",
+  "channels": {
+   "GearOilTemp": {
+    "peak_z": -9.91,
+    "peak_time": "2017-08-23T09:50:00"
+   }
+  },
+  "severity": "high",
+  "evidence": {
+   "actual": 40.0,
+   "expected": 53.38,
+   "residual": -13.38,
+   "unit": "degC"
+  },
+  "status": "open"
+ },
+ {
+  "id": "ALR-0165",
+  "start": "2017-09-01T00:50:00",
+  "end": "2017-09-01T04:50:00",
+  "span_hours": 4.0,
+  "primary_channel": "GearBearTemp",
+  "channels": {
+   "GearBearTemp": {
+    "peak_z": 4.07,
+    "peak_time": "2017-09-01T00:50:00"
+   }
+  },
+  "severity": "low",
+  "evidence": {
+   "actual": 63.0,
+   "expected": 58.49,
+   "residual": 4.51,
+   "unit": "degC"
+  },
+  "status": "open"
+ },
+ {
+  "id": "ALR-0166",
+  "start": "2017-09-12T09:40:00",
+  "end": "2017-09-12T13:10:00",
+  "span_hours": 3.5,
+  "primary_channel": "GearOilTemp",
+  "channels": {
+   "GearOilTemp": {
+    "peak_z": -8.03,
+    "peak_time": "2017-09-12T09:40:00"
+   }
+  },
+  "severity": "high",
+  "evidence": {
+   "actual": 45.0,
+   "expected": 53.22,
+   "residual": -8.22,
+   "unit": "degC"
+  },
+  "status": "open"
+ },
+ {
+  "id": "ALR-0167",
+  "start": "2017-10-22T15:20:00",
+  "end": "2017-10-22T22:20:00",
+  "span_hours": 7.0,
+  "primary_channel": "GearOilTemp",
+  "channels": {
+   "GearOilTemp": {
+    "peak_z": -8.68,
+    "peak_time": "2017-10-22T16:10:00"
+   },
+   "GearBearTemp": {
+    "peak_z": -5.42,
+    "peak_time": "2017-10-22T15:50:00"
+   }
+  },
+  "severity": "high",
+  "evidence": {
+   "actual": 40.0,
+   "expected": 52.31,
+   "residual": -12.31,
+   "unit": "degC"
+  },
+  "status": "open"
+ },
+ {
+  "id": "ALR-0168",
+  "start": "2017-10-27T02:50:00",
+  "end": "2017-10-27T08:20:00",
+  "span_hours": 5.5,
+  "primary_channel": "GearBearTemp",
+  "channels": {
+   "GearOilTemp": {
+    "peak_z": 8.52,
+    "peak_time": "2017-10-27T02:50:00"
+   },
+   "GearBearTemp": {
+    "peak_z": 6.86,
+    "peak_time": "2017-10-27T02:50:00"
+   }
+  },
+  "severity": "high",
+  "evidence": {
+   "actual": 62.0,
+   "expected": 56.98,
+   "residual": 5.02,
+   "unit": "degC"
+  },
+  "status": "open"
+ },
+ {
+  "id": "ALR-0169",
+  "start": "2017-11-11T13:40:00",
+  "end": "2017-11-11T22:10:00",
+  "span_hours": 8.5,
+  "primary_channel": "GearBearTemp",
+  "channels": {
+   "GearOilTemp": {
+    "peak_z": 4.8,
+    "peak_time": "2017-11-11T21:00:00"
+   },
+   "GearBearTemp": {
+    "peak_z": 4.89,
+    "peak_time": "2017-11-11T14:10:00"
+   }
+  },
+  "severity": "medium",
+  "evidence": {
+   "actual": 62.0,
+   "expected": 59.14,
+   "residual": 2.86,
+   "unit": "degC"
+  },
+  "status": "open"
+ },
+ {
+  "id": "ALR-0170",
+  "start": "2017-11-19T19:50:00",
+  "end": "2017-11-19T23:00:00",
+  "span_hours": 3.2,
+  "primary_channel": "GearBearTemp",
+  "channels": {
+   "GearBearTemp": {
+    "peak_z": 5.79,
+    "peak_time": "2017-11-19T19:50:00"
+   }
+  },
+  "severity": "medium",
+  "evidence": {
+   "actual": 62.0,
+   "expected": 59.62,
+   "residual": 2.38,
+   "unit": "degC"
+  },
+  "status": "open"
+ },
+ {
+  "id": "ALR-0171",
+  "start": "2017-11-25T08:40:00",
+  "end": "2017-11-26T06:10:00",
+  "span_hours": 21.5,
+  "primary_channel": "GenBearTemp",
+  "channels": {
+   "GenBearTemp": {
+    "peak_z": -1.81,
+    "peak_time": "2017-11-25T14:40:00"
+   }
+  },
+  "severity": "low",
+  "evidence": {
+   "actual": 37.0,
+   "expected": 46.76,
+   "residual": -9.76,
+   "unit": "degC"
+  },
+  "status": "open"
+ },
+ {
+  "id": "ALR-0172",
+  "start": "2017-12-08T06:30:00",
+  "end": "2017-12-09T00:10:00",
+  "span_hours": 17.7,
+  "primary_channel": "GenBearTemp",
+  "channels": {
+   "GenBearTemp": {
+    "peak_z": -2.1,
+    "peak_time": "2017-12-08T13:00:00"
+   }
+  },
+  "severity": "low",
+  "evidence": {
+   "actual": 37.0,
+   "expected": 46.0,
+   "residual": -9.0,
+   "unit": "degC"
+  },
+  "status": "open"
+ },
+ {
+  "id": "ALR-0173",
+  "start": "2017-12-11T13:40:00",
+  "end": "2017-12-11T19:50:00",
+  "span_hours": 6.2,
+  "primary_channel": "GearOilTemp",
+  "channels": {
+   "GearOilTemp": {
+    "peak_z": -14.28,
+    "peak_time": "2017-12-11T13:40:00"
+   },
+   "GearBearTemp": {
+    "peak_z": -7.56,
+    "peak_time": "2017-12-11T13:40:00"
+   }
+  },
+  "severity": "high",
+  "evidence": {
+   "actual": 35.0,
+   "expected": 51.84,
+   "residual": -16.84,
+   "unit": "degC"
+  },
+  "status": "open"
+ },
+ {
+  "id": "ALR-0174",
+  "start": "2017-12-13T02:10:00",
+  "end": "2017-12-14T06:50:00",
+  "span_hours": 28.7,
+  "primary_channel": "GenBearTemp",
+  "channels": {
+   "GenBearTemp": {
+    "peak_z": 1.88,
+    "peak_time": "2017-12-13T14:40:00"
+   }
+  },
+  "severity": "medium",
+  "evidence": {
+   "actual": 24.0,
+   "expected": 6.92,
+   "residual": 17.08,
+   "unit": "degC"
+  },
+  "status": "open"
+ },
+ {
+  "id": "ALR-0175",
+  "start": "2018-01-03T11:20:00",
+  "end": "2018-01-03T16:10:00",
+  "span_hours": 4.8,
+  "primary_channel": "GearOilTemp",
+  "channels": {
+   "GearOilTemp": {
+    "peak_z": -12.32,
+    "peak_time": "2018-01-03T11:30:00"
+   },
+   "GenWindingTemp": {
+    "peak_z": -3.73,
+    "peak_time": "2018-01-03T12:20:00"
+   }
+  },
+  "severity": "high",
+  "evidence": {
+   "actual": 40.0,
+   "expected": 58.14,
+   "residual": -18.14,
+   "unit": "degC"
+  },
+  "status": "open"
+ },
+ {
+  "id": "ALR-0176",
+  "start": "2018-01-23T17:30:00",
+  "end": "2018-01-24T13:40:00",
+  "span_hours": 20.2,
+  "primary_channel": "GenBearTemp",
+  "channels": {
+   "GenBearTemp": {
+    "peak_z": 2.12,
+    "peak_time": "2018-01-24T06:00:00"
+   }
+  },
+  "severity": "low",
+  "evidence": {
+   "actual": 68.0,
+   "expected": 55.99,
+   "residual": 12.01,
+   "unit": "degC"
+  },
+  "status": "open"
+ },
+ {
+  "id": "ALR-0177",
+  "start": "2018-01-30T10:40:00",
+  "end": "2018-01-30T16:20:00",
+  "span_hours": 5.7,
+  "primary_channel": "GearOilTemp",
+  "channels": {
+   "GearOilTemp": {
+    "peak_z": -18.3,
+    "peak_time": "2018-01-30T10:40:00"
+   },
+   "GearBearTemp": {
+    "peak_z": -10.3,
+    "peak_time": "2018-01-30T10:40:00"
+   }
+  },
+  "severity": "high",
+  "evidence": {
+   "actual": 34.0,
+   "expected": 52.57,
+   "residual": -18.57,
+   "unit": "degC"
+  },
+  "status": "open"
+ },
+ {
+  "id": "ALR-0178",
+  "start": "2018-02-18T04:10:00",
+  "end": "2018-02-18T08:20:00",
+  "span_hours": 4.2,
+  "primary_channel": "GearBearTemp",
+  "channels": {
+   "GearOilTemp": {
+    "peak_z": 6.06,
+    "peak_time": "2018-02-18T04:10:00"
+   },
+   "GearBearTemp": {
+    "peak_z": 5.48,
+    "peak_time": "2018-02-18T04:10:00"
+   }
+  },
+  "severity": "medium",
+  "evidence": {
+   "actual": 61.0,
+   "expected": 55.0,
+   "residual": 6.0,
+   "unit": "degC"
+  },
+  "status": "open"
+ },
+ {
+  "id": "ALR-0179",
+  "start": "2018-02-26T06:40:00",
+  "end": "2018-02-26T10:40:00",
+  "span_hours": 4.0,
+  "primary_channel": "GenWindingTemp",
+  "channels": {
+   "GenWindingTemp": {
+    "peak_z": -2.97,
+    "peak_time": "2018-02-26T09:30:00"
+   }
+  },
+  "severity": "low",
+  "evidence": {
+   "actual": 84.0,
+   "expected": 94.47,
+   "residual": -10.47,
+   "unit": "degC"
+  },
+  "status": "open"
+ },
+ {
+  "id": "ALR-0180",
+  "start": "2018-02-28T18:00:00",
+  "end": "2018-03-01T02:40:00",
+  "span_hours": 8.7,
+  "primary_channel": "GenWindingTemp",
+  "channels": {
+   "GenWindingTemp": {
+    "peak_z": -4.47,
+    "peak_time": "2018-03-01T02:40:00"
+   },
+   "GenBearTemp": {
+    "peak_z": -2.11,
+    "peak_time": "2018-03-01T02:40:00"
+   }
+  },
+  "severity": "medium",
+  "evidence": {
+   "actual": 84.0,
+   "expected": 100.19,
+   "residual": -16.19,
+   "unit": "degC"
+  },
+  "status": "open"
+ },
+ {
+  "id": "ALR-0181",
+  "start": "2018-03-18T13:30:00",
+  "end": "2018-03-19T01:00:00",
+  "span_hours": 11.5,
+  "primary_channel": "GenBearTemp",
+  "channels": {
+   "GenBearTemp": {
+    "peak_z": -1.94,
+    "peak_time": "2018-03-18T22:10:00"
+   }
+  },
+  "severity": "low",
+  "evidence": {
+   "actual": 30.0,
+   "expected": 44.09,
+   "residual": -14.09,
+   "unit": "degC"
+  },
+  "status": "open"
+ },
+ {
+  "id": "ALR-0182",
+  "start": "2018-04-03T08:50:00",
+  "end": "2018-04-03T11:50:00",
+  "span_hours": 3.0,
+  "primary_channel": "GearOilTemp",
+  "channels": {
+   "GearOilTemp": {
+    "peak_z": -5.67,
+    "peak_time": "2018-04-03T09:40:00"
+   }
+  },
+  "severity": "medium",
+  "evidence": {
+   "actual": 43.0,
+   "expected": 51.78,
+   "residual": -8.78,
+   "unit": "degC"
+  },
+  "status": "open"
+ },
+ {
+  "id": "ALR-0183",
+  "start": "2018-05-17T09:20:00",
+  "end": "2018-05-20T01:50:00",
+  "span_hours": 64.5,
+  "primary_channel": "GenBearTemp",
+  "channels": {
+   "GenBearTemp": {
+    "peak_z": 2.33,
+    "peak_time": "2018-05-17T18:40:00"
+   }
+  },
+  "severity": "medium",
+  "evidence": {
+   "actual": 50.0,
+   "expected": 38.79,
+   "residual": 11.21,
+   "unit": "degC"
+  },
+  "status": "open"
+ },
+ {
+  "id": "ALR-0184",
+  "start": "2018-05-22T03:10:00",
+  "end": "2018-05-23T18:30:00",
+  "span_hours": 39.3,
+  "primary_channel": "GearBearTemp",
+  "channels": {
+   "GenBearTemp": {
+    "peak_z": 2.05,
+    "peak_time": "2018-05-23T05:30:00"
+   },
+   "GearBearTemp": {
+    "peak_z": 7.54,
+    "peak_time": "2018-05-23T06:20:00"
+   }
+  },
+  "severity": "high",
+  "evidence": {
+   "actual": 61.0,
+   "expected": 58.82,
+   "residual": 2.18,
+   "unit": "degC"
+  },
+  "status": "open"
+ },
+ {
+  "id": "ALR-0185",
+  "start": "2018-06-13T07:30:00",
+  "end": "2018-06-13T11:10:00",
+  "span_hours": 3.7,
+  "primary_channel": "GearBearTemp",
+  "channels": {
+   "GearBearTemp": {
+    "peak_z": 8.03,
+    "peak_time": "2018-06-13T07:30:00"
+   }
+  },
+  "severity": "high",
+  "evidence": {
+   "actual": 65.0,
+   "expected": 58.33,
+   "residual": 6.67,
+   "unit": "degC"
+  },
+  "status": "open"
+ },
+ {
+  "id": "ALR-0186",
+  "start": "2018-07-16T15:10:00",
+  "end": "2018-07-16T20:00:00",
+  "span_hours": 4.8,
+  "primary_channel": "GearOilTemp",
+  "channels": {
+   "GearOilTemp": {
+    "peak_z": -13.94,
+    "peak_time": "2018-07-16T15:10:00"
+   },
+   "GearBearTemp": {
+    "peak_z": -8.15,
+    "peak_time": "2018-07-16T15:10:00"
+   }
+  },
+  "severity": "high",
+  "evidence": {
+   "actual": 38.0,
+   "expected": 54.38,
+   "residual": -16.38,
+   "unit": "degC"
+  },
+  "status": "open"
+ },
+ {
+  "id": "ALR-0187",
+  "start": "2018-09-20T18:20:00",
+  "end": "2018-09-20T22:50:00",
+  "span_hours": 4.5,
+  "primary_channel": "GearOilTemp",
+  "channels": {
+   "GearOilTemp": {
+    "peak_z": -9.95,
+    "peak_time": "2018-09-20T18:20:00"
+   }
+  },
+  "severity": "high",
+  "evidence": {
+   "actual": 37.0,
+   "expected": 47.35,
+   "residual": -10.35,
+   "unit": "degC"
+  },
+  "status": "open"
+ },
+ {
+  "id": "ALR-0188",
+  "start": "2018-09-22T21:30:00",
+  "end": "2018-09-23T05:00:00",
+  "span_hours": 7.5,
+  "primary_channel": "GearOilTemp",
+  "channels": {
+   "GearOilTemp": {
+    "peak_z": -6.45,
+    "peak_time": "2018-09-22T22:40:00"
+   }
+  },
+  "severity": "medium",
+  "evidence": {
+   "actual": 41.0,
+   "expected": 50.87,
+   "residual": -9.87,
+   "unit": "degC"
+  },
+  "status": "open"
+ },
+ {
+  "id": "ALR-0189",
+  "start": "2018-09-27T02:10:00",
+  "end": "2018-09-27T07:30:00",
+  "span_hours": 5.3,
+  "primary_channel": "GearBearTemp",
+  "channels": {
+   "GearBearTemp": {
+    "peak_z": 3.56,
+    "peak_time": "2018-09-27T04:50:00"
+   }
+  },
+  "severity": "low",
+  "evidence": {
+   "actual": 65.0,
+   "expected": 57.71,
+   "residual": 7.29,
+   "unit": "degC"
+  },
+  "status": "open"
+ },
+ {
+  "id": "ALR-0190",
+  "start": "2019-07-28T16:10:00",
+  "end": "2019-08-03T11:30:00",
+  "span_hours": 139.3,
+  "primary_channel": "GenBearTemp",
+  "channels": {
+   "GearOilTemp": {
+    "peak_z": -6.0,
+    "peak_time": "2019-08-02T10:20:00"
+   },
+   "GearBearTemp": {
+    "peak_z": -3.5,
+    "peak_time": "2019-08-01T06:10:00"
+   },
+   "GenBearTemp": {
+    "peak_z": 3.04,
+    "peak_time": "2019-07-29T10:40:00"
+   }
+  },
+  "severity": "high",
+  "evidence": {
+   "actual": 63.0,
+   "expected": 46.52,
+   "residual": 16.48,
+   "unit": "degC"
+  },
+  "status": "open"
+ },
+ {
+  "id": "ALR-0191",
+  "start": "2019-08-04T11:50:00",
+  "end": "2019-08-05T01:40:00",
+  "span_hours": 13.8,
+  "primary_channel": "GearOilTemp",
+  "channels": {
+   "GearOilTemp": {
+    "peak_z": -4.38,
+    "peak_time": "2019-08-05T00:50:00"
+   }
+  },
+  "severity": "low",
+  "evidence": {
+   "actual": 53.0,
+   "expected": 56.53,
+   "residual": -3.53,
+   "unit": "degC"
+  },
+  "status": "open"
+ },
+ {
+  "id": "ALR-0192",
+  "start": "2019-08-06T11:00:00",
+  "end": "2019-08-08T18:10:00",
+  "span_hours": 55.2,
+  "primary_channel": "GearOilTemp",
+  "channels": {
+   "GearOilTemp": {
+    "peak_z": -16.78,
+    "peak_time": "2019-08-06T11:00:00"
+   },
+   "GearBearTemp": {
+    "peak_z": -3.73,
+    "peak_time": "2019-08-07T09:30:00"
+   }
+  },
+  "severity": "high",
+  "evidence": {
+   "actual": 38.0,
+   "expected": 52.75,
+   "residual": -14.75,
+   "unit": "degC"
+  },
+  "status": "open"
+ },
+ {
+  "id": "ALR-0193",
+  "start": "2019-08-10T06:30:00",
+  "end": "2019-08-14T10:20:00",
+  "span_hours": 99.8,
+  "primary_channel": "GearOilTemp",
+  "channels": {
+   "GearOilTemp": {
+    "peak_z": -8.73,
+    "peak_time": "2019-08-13T20:30:00"
+   }
+  },
+  "severity": "high",
+  "evidence": {
+   "actual": 43.0,
+   "expected": 52.76,
+   "residual": -9.76,
+   "unit": "degC"
+  },
+  "status": "open"
+ },
+ {
+  "id": "ALR-0194",
+  "start": "2019-08-15T20:40:00",
+  "end": "2019-08-16T18:00:00",
+  "span_hours": 21.3,
+  "primary_channel": "GearOilTemp",
+  "channels": {
+   "GearOilTemp": {
+    "peak_z": -6.44,
+    "peak_time": "2019-08-16T16:50:00"
+   }
+  },
+  "severity": "medium",
+  "evidence": {
+   "actual": 54.0,
+   "expected": 57.81,
+   "residual": -3.81,
+   "unit": "degC"
+  },
+  "status": "open"
+ },
+ {
+  "id": "ALR-0195",
+  "start": "2019-08-19T09:10:00",
+  "end": "2019-08-24T05:10:00",
+  "span_hours": 116.0,
+  "primary_channel": "GearOilTemp",
+  "channels": {
+   "GearOilTemp": {
+    "peak_z": -18.81,
+    "peak_time": "2019-08-19T09:10:00"
+   },
+   "GearBearTemp": {
+    "peak_z": -4.04,
+    "peak_time": "2019-08-22T04:10:00"
+   }
+  },
+  "severity": "high",
+  "evidence": {
+   "actual": 37.0,
+   "expected": 56.51,
+   "residual": -19.51,
+   "unit": "degC"
+  },
+  "status": "open"
+ },
+ {
+  "id": "ALR-0196",
+  "start": "2019-08-26T11:00:00",
+  "end": "2019-08-29T10:00:00",
+  "span_hours": 71.0,
+  "primary_channel": "GearOilTemp",
+  "channels": {
+   "GearOilTemp": {
+    "peak_z": -6.51,
+    "peak_time": "2019-08-29T06:00:00"
+   }
+  },
+  "severity": "medium",
+  "evidence": {
+   "actual": 47.0,
+   "expected": 55.01,
+   "residual": -8.01,
+   "unit": "degC"
+  },
+  "status": "open"
+ },
+ {
+  "id": "ALR-0197",
+  "start": "2019-09-01T02:30:00",
+  "end": "2019-09-05T12:30:00",
+  "span_hours": 106.0,
+  "primary_channel": "GearOilTemp",
+  "channels": {
+   "GearOilTemp": {
+    "peak_z": -5.7,
+    "peak_time": "2019-09-05T10:30:00"
+   }
+  },
+  "severity": "high",
+  "evidence": {
+   "actual": 49.0,
+   "expected": 57.85,
+   "residual": -8.85,
+   "unit": "degC"
+  },
+  "status": "open"
+ },
+ {
+  "id": "ALR-0198",
+  "start": "2019-09-06T23:50:00",
+  "end": "2019-09-13T00:40:00",
+  "span_hours": 144.8,
+  "primary_channel": "GearOilTemp",
+  "channels": {
+   "GearOilTemp": {
+    "peak_z": -5.82,
+    "peak_time": "2019-09-12T06:20:00"
+   },
+   "GearBearTemp": {
+    "peak_z": -3.27,
+    "peak_time": "2019-09-07T04:30:00"
+   }
+  },
+  "severity": "high",
+  "evidence": {
+   "actual": 45.0,
+   "expected": 52.99,
+   "residual": -7.99,
+   "unit": "degC"
+  },
+  "status": "open"
+ },
+ {
+  "id": "ALR-0199",
+  "start": "2019-09-14T05:20:00",
+  "end": "2019-09-14T16:00:00",
+  "span_hours": 10.7,
+  "primary_channel": "GearOilTemp",
+  "channels": {
+   "GearOilTemp": {
+    "peak_z": -6.51,
+    "peak_time": "2019-09-14T12:40:00"
+   }
+  },
+  "severity": "medium",
+  "evidence": {
+   "actual": 48.0,
+   "expected": 55.55,
+   "residual": -7.55,
+   "unit": "degC"
+  },
+  "status": "open"
+ },
+ {
+  "id": "ALR-0200",
+  "start": "2019-09-17T03:00:00",
+  "end": "2019-09-17T07:20:00",
+  "span_hours": 4.3,
+  "primary_channel": "GearOilTemp",
+  "channels": {
+   "GearOilTemp": {
+    "peak_z": -6.39,
+    "peak_time": "2019-09-17T07:20:00"
+   }
+  },
+  "severity": "medium",
+  "evidence": {
+   "actual": 42.0,
+   "expected": 52.28,
+   "residual": -10.28,
+   "unit": "degC"
+  },
+  "status": "open"
+ },
+ {
+  "id": "ALR-0201",
+  "start": "2019-09-19T15:50:00",
+  "end": "2019-09-20T15:10:00",
+  "span_hours": 23.3,
+  "primary_channel": "GearOilTemp",
+  "channels": {
+   "GearOilTemp": {
+    "peak_z": -6.07,
+    "peak_time": "2019-09-20T00:40:00"
+   },
+   "GearBearTemp": {
+    "peak_z": -3.27,
+    "peak_time": "2019-09-19T23:30:00"
+   }
+  },
+  "severity": "medium",
+  "evidence": {
+   "actual": 44.0,
+   "expected": 52.06,
+   "residual": -8.06,
+   "unit": "degC"
+  },
+  "status": "open"
+ },
+ {
+  "id": "ALR-0202",
+  "start": "2019-09-22T14:30:00",
+  "end": "2019-10-01T08:30:00",
+  "span_hours": 210.0,
+  "primary_channel": "GearOilTemp",
+  "channels": {
+   "GearOilTemp": {
+    "peak_z": -7.13,
+    "peak_time": "2019-09-28T14:40:00"
+   }
+  },
+  "severity": "high",
+  "evidence": {
+   "actual": 45.0,
+   "expected": 53.41,
+   "residual": -8.41,
+   "unit": "degC"
+  },
+  "status": "open"
+ },
+ {
+  "id": "ALR-0203",
+  "start": "2019-10-04T09:40:00",
+  "end": "2019-10-08T01:10:00",
+  "span_hours": 87.5,
+  "primary_channel": "GearOilTemp",
+  "channels": {
+   "GearOilTemp": {
+    "peak_z": -7.18,
+    "peak_time": "2019-10-04T20:40:00"
+   },
+   "GearBearTemp": {
+    "peak_z": -3.45,
+    "peak_time": "2019-10-05T09:40:00"
+   }
+  },
+  "severity": "high",
+  "evidence": {
+   "actual": 44.0,
+   "expected": 52.16,
+   "residual": -8.16,
+   "unit": "degC"
+  },
+  "status": "open"
+ },
+ {
+  "id": "ALR-0204",
+  "start": "2019-10-10T05:10:00",
+  "end": "2019-10-12T19:50:00",
+  "span_hours": 62.7,
+  "primary_channel": "GearOilTemp",
+  "channels": {
+   "GearOilTemp": {
+    "peak_z": -6.39,
+    "peak_time": "2019-10-12T14:30:00"
+   }
+  },
+  "severity": "medium",
+  "evidence": {
+   "actual": 45.0,
+   "expected": 54.48,
+   "residual": -9.48,
+   "unit": "degC"
+  },
+  "status": "open"
+ },
+ {
+  "id": "ALR-0205",
+  "start": "2019-10-14T05:40:00",
+  "end": "2019-10-25T00:10:00",
+  "span_hours": 258.5,
+  "primary_channel": "GearOilTemp",
+  "channels": {
+   "GearOilTemp": {
+    "peak_z": -6.99,
+    "peak_time": "2019-10-24T22:50:00"
+   },
+   "GearBearTemp": {
+    "peak_z": -3.11,
+    "peak_time": "2019-10-24T22:50:00"
+   }
+  },
+  "severity": "high",
+  "evidence": {
+   "actual": 42.0,
+   "expected": 52.0,
+   "residual": -10.0,
+   "unit": "degC"
+  },
+  "status": "open"
+ },
+ {
+  "id": "ALR-0206",
+  "start": "2019-10-26T18:50:00",
+  "end": "2019-11-03T20:30:00",
+  "span_hours": 193.7,
+  "primary_channel": "GearOilTemp",
+  "channels": {
+   "GearOilTemp": {
+    "peak_z": -6.85,
+    "peak_time": "2019-11-03T08:00:00"
+   },
+   "GearBearTemp": {
+    "peak_z": -3.15,
+    "peak_time": "2019-11-01T02:00:00"
+   }
+  },
+  "severity": "high",
+  "evidence": {
+   "actual": 43.0,
+   "expected": 52.24,
+   "residual": -9.24,
+   "unit": "degC"
+  },
+  "status": "open"
+ },
+ {
+  "id": "ALR-0207",
+  "start": "2019-11-05T17:00:00",
+  "end": "2019-11-16T09:00:00",
+  "span_hours": 256.0,
+  "primary_channel": "GearOilTemp",
+  "channels": {
+   "GearOilTemp": {
+    "peak_z": -6.05,
+    "peak_time": "2019-11-16T09:00:00"
+   },
+   "GearBearTemp": {
+    "peak_z": 3.73,
+    "peak_time": "2019-11-15T07:10:00"
+   }
+  },
+  "severity": "high",
+  "evidence": {
+   "actual": 44.0,
+   "expected": 52.18,
+   "residual": -8.18,
+   "unit": "degC"
+  },
+  "status": "open"
+ },
+ {
+  "id": "ALR-0208",
+  "start": "2019-11-18T17:30:00",
+  "end": "2019-11-26T09:20:00",
+  "span_hours": 183.8,
+  "primary_channel": "GearOilTemp",
+  "channels": {
+   "GearOilTemp": {
+    "peak_z": -6.73,
+    "peak_time": "2019-11-25T19:10:00"
+   },
+   "GearBearTemp": {
+    "peak_z": -3.38,
+    "peak_time": "2019-11-23T19:30:00"
+   }
+  },
+  "severity": "high",
+  "evidence": {
+   "actual": 43.0,
+   "expected": 51.79,
+   "residual": -8.79,
+   "unit": "degC"
+  },
+  "status": "open"
+ },
+ {
+  "id": "ALR-0209",
+  "start": "2019-11-27T12:10:00",
+  "end": "2019-12-05T01:40:00",
+  "span_hours": 181.5,
+  "primary_channel": "GearOilTemp",
+  "channels": {
+   "GearOilTemp": {
+    "peak_z": -7.13,
+    "peak_time": "2019-12-03T13:50:00"
+   },
+   "GearBearTemp": {
+    "peak_z": -3.55,
+    "peak_time": "2019-12-01T04:30:00"
+   }
+  },
+  "severity": "high",
+  "evidence": {
+   "actual": 40.0,
+   "expected": 46.48,
+   "residual": -6.48,
+   "unit": "degC"
+  },
+  "status": "open"
+ },
+ {
+  "id": "ALR-0210",
+  "start": "2019-12-07T06:50:00",
+  "end": "2019-12-16T10:20:00",
+  "span_hours": 219.5,
+  "primary_channel": "GearOilTemp",
+  "channels": {
+   "GearOilTemp": {
+    "peak_z": -9.68,
+    "peak_time": "2019-12-15T01:40:00"
+   },
+   "GearBearTemp": {
+    "peak_z": 4.08,
+    "peak_time": "2019-12-14T13:30:00"
+   }
+  },
+  "severity": "high",
+  "evidence": {
+   "actual": 41.0,
+   "expected": 52.63,
+   "residual": -11.63,
+   "unit": "degC"
+  },
+  "status": "open"
+ },
+ {
+  "id": "ALR-0211",
+  "start": "2019-12-18T04:50:00",
+  "end": "2019-12-18T09:00:00",
+  "span_hours": 4.2,
+  "primary_channel": "GearOilTemp",
+  "channels": {
+   "GearOilTemp": {
+    "peak_z": -5.69,
+    "peak_time": "2019-12-18T05:20:00"
+   }
+  },
+  "severity": "medium",
+  "evidence": {
+   "actual": 42.0,
+   "expected": 50.88,
+   "residual": -8.88,
+   "unit": "degC"
+  },
+  "status": "open"
+ },
+ {
+  "id": "ALR-0212",
+  "start": "2019-12-19T11:00:00",
+  "end": "2020-01-07T09:00:00",
+  "span_hours": 454.0,
+  "primary_channel": "GearOilTemp",
+  "channels": {
+   "GearOilTemp": {
+    "peak_z": -4.66,
+    "peak_time": "2020-01-07T06:30:00"
+   },
+   "GearBearTemp": {
+    "peak_z": 3.17,
+    "peak_time": "2020-01-06T10:10:00"
+   }
+  },
+  "severity": "high",
+  "evidence": {
+   "actual": 49.0,
+   "expected": 55.59,
+   "residual": -6.59,
+   "unit": "degC"
+  },
+  "status": "open"
+ },
+ {
+  "id": "ALR-0213",
+  "start": "2020-01-08T12:30:00",
+  "end": "2020-01-10T18:00:00",
+  "span_hours": 53.5,
+  "primary_channel": "GearOilTemp",
+  "channels": {
+   "GearOilTemp": {
+    "peak_z": -8.15,
+    "peak_time": "2020-01-10T11:40:00"
+   }
+  },
+  "severity": "high",
+  "evidence": {
+   "actual": 41.0,
+   "expected": 51.45,
+   "residual": -10.45,
+   "unit": "degC"
+  },
+  "status": "open"
+ },
+ {
+  "id": "ALR-0214",
+  "start": "2020-01-12T00:50:00",
+  "end": "2020-01-18T01:50:00",
+  "span_hours": 145.0,
+  "primary_channel": "GearOilTemp",
+  "channels": {
+   "GearOilTemp": {
+    "peak_z": -7.51,
+    "peak_time": "2020-01-17T10:30:00"
+   },
+   "GearBearTemp": {
+    "peak_z": 3.48,
+    "peak_time": "2020-01-16T08:50:00"
+   }
+  },
+  "severity": "high",
+  "evidence": {
+   "actual": 44.0,
+   "expected": 52.65,
+   "residual": -8.65,
+   "unit": "degC"
+  },
+  "status": "open"
+ },
+ {
+  "id": "ALR-0215",
+  "start": "2020-01-19T21:00:00",
+  "end": "2020-01-31T06:50:00",
+  "span_hours": 273.8,
+  "primary_channel": "GearOilTemp",
+  "channels": {
+   "GearOilTemp": {
+    "peak_z": -6.91,
+    "peak_time": "2020-01-31T03:00:00"
+   },
+   "GearBearTemp": {
+    "peak_z": 3.68,
+    "peak_time": "2020-01-28T16:30:00"
+   }
+  },
+  "severity": "high",
+  "evidence": {
+   "actual": 47.0,
+   "expected": 55.59,
+   "residual": -8.59,
+   "unit": "degC"
+  },
+  "status": "open"
+ },
+ {
+  "id": "ALR-0216",
+  "start": "2020-02-01T08:10:00",
+  "end": "2020-02-06T21:30:00",
+  "span_hours": 133.3,
+  "primary_channel": "GearOilTemp",
+  "channels": {
+   "GearOilTemp": {
+    "peak_z": -5.49,
+    "peak_time": "2020-02-06T17:50:00"
+   },
+   "GearBearTemp": {
+    "peak_z": 3.87,
+    "peak_time": "2020-02-04T02:20:00"
+   }
+  },
+  "severity": "high",
+  "evidence": {
+   "actual": 48.0,
+   "expected": 55.7,
+   "residual": -7.7,
+   "unit": "degC"
+  },
+  "status": "open"
+ },
+ {
+  "id": "ALR-0217",
+  "start": "2020-02-08T16:30:00",
+  "end": "2020-02-08T23:30:00",
+  "span_hours": 7.0,
+  "primary_channel": "GearOilTemp",
+  "channels": {
+   "GearOilTemp": {
+    "peak_z": -14.51,
+    "peak_time": "2020-02-08T16:40:00"
+   },
+   "GenWindingTemp": {
+    "peak_z": -4.77,
+    "peak_time": "2020-02-08T17:00:00"
+   }
+  },
+  "severity": "high",
+  "evidence": {
+   "actual": 39.0,
+   "expected": 59.41,
+   "residual": -20.41,
+   "unit": "degC"
+  },
+  "status": "open"
+ },
+ {
+  "id": "ALR-0218",
+  "start": "2020-02-10T09:40:00",
+  "end": "2020-02-15T07:10:00",
+  "span_hours": 117.5,
+  "primary_channel": "GenWindingTemp",
+  "channels": {
+   "GearOilTemp": {
+    "peak_z": -6.87,
+    "peak_time": "2020-02-15T03:20:00"
+   },
+   "GenWindingTemp": {
+    "peak_z": -6.17,
+    "peak_time": "2020-02-11T09:50:00"
+   },
+   "GearBearTemp": {
+    "peak_z": 3.56,
+    "peak_time": "2020-02-12T03:10:00"
+   }
+  },
+  "severity": "high",
+  "evidence": {
+   "actual": 59.67,
+   "expected": 74.63,
+   "residual": -14.96,
+   "unit": "degC"
+  },
+  "status": "open"
+ },
+ {
+  "id": "ALR-0219",
+  "start": "2020-02-18T04:40:00",
+  "end": "2020-02-19T15:00:00",
+  "span_hours": 34.3,
+  "primary_channel": "GearOilTemp",
+  "channels": {
+   "GearBearTemp": {
+    "peak_z": 3.38,
+    "peak_time": "2020-02-18T16:40:00"
+   },
+   "GearOilTemp": {
+    "peak_z": -6.45,
+    "peak_time": "2020-02-19T11:50:00"
+   }
+  },
+  "severity": "medium",
+  "evidence": {
+   "actual": 48.0,
+   "expected": 55.96,
+   "residual": -7.96,
+   "unit": "degC"
+  },
+  "status": "open"
+ },
+ {
+  "id": "ALR-0220",
+  "start": "2020-02-21T04:00:00",
+  "end": "2020-02-22T01:30:00",
+  "span_hours": 21.5,
+  "primary_channel": "GearBearTemp",
+  "channels": {
+   "GearBearTemp": {
+    "peak_z": 3.53,
+    "peak_time": "2020-02-21T07:00:00"
+   },
+   "GearOilTemp": {
+    "peak_z": -4.16,
+    "peak_time": "2020-02-22T00:20:00"
+   }
+  },
+  "severity": "low",
+  "evidence": {
+   "actual": 70.0,
+   "expected": 65.46,
+   "residual": 4.54,
+   "unit": "degC"
+  },
+  "status": "open"
+ },
+ {
+  "id": "ALR-0221",
+  "start": "2020-02-23T05:30:00",
+  "end": "2020-02-24T10:40:00",
+  "span_hours": 29.2,
+  "primary_channel": "GearOilTemp",
+  "channels": {
+   "GearOilTemp": {
+    "peak_z": -8.21,
+    "peak_time": "2020-02-23T06:10:00"
+   }
+  },
+  "severity": "high",
+  "evidence": {
+   "actual": 43.0,
+   "expected": 51.66,
+   "residual": -8.66,
+   "unit": "degC"
+  },
+  "status": "open"
+ },
+ {
+  "id": "ALR-0222",
+  "start": "2020-02-25T15:00:00",
+  "end": "2020-03-02T13:20:00",
+  "span_hours": 142.3,
+  "primary_channel": "GearOilTemp",
+  "channels": {
+   "GearBearTemp": {
+    "peak_z": 3.44,
+    "peak_time": "2020-02-29T11:20:00"
+   },
+   "GearOilTemp": {
+    "peak_z": -6.99,
+    "peak_time": "2020-03-02T05:40:00"
+   }
+  },
+  "severity": "high",
+  "evidence": {
+   "actual": 45.0,
+   "expected": 53.44,
+   "residual": -8.44,
+   "unit": "degC"
+  },
+  "status": "open"
+ },
+ {
+  "id": "ALR-0223",
+  "start": "2020-03-05T22:10:00",
+  "end": "2020-03-07T11:20:00",
+  "span_hours": 37.2,
+  "primary_channel": "GearOilTemp",
+  "channels": {
+   "GearOilTemp": {
+    "peak_z": -7.54,
+    "peak_time": "2020-03-07T03:50:00"
+   },
+   "GearBearTemp": {
+    "peak_z": -3.31,
+    "peak_time": "2020-03-07T03:30:00"
+   }
+  },
+  "severity": "medium",
+  "evidence": {
+   "actual": 43.0,
+   "expected": 52.29,
+   "residual": -9.29,
+   "unit": "degC"
+  },
+  "status": "open"
+ },
+ {
+  "id": "ALR-0224",
+  "start": "2020-03-09T21:00:00",
+  "end": "2020-03-12T10:40:00",
+  "span_hours": 61.7,
+  "primary_channel": "GearOilTemp",
+  "channels": {
+   "GearBearTemp": {
+    "peak_z": 3.75,
+    "peak_time": "2020-03-12T08:30:00"
+   },
+   "GearOilTemp": {
+    "peak_z": -5.82,
+    "peak_time": "2020-03-11T04:30:00"
+   }
+  },
+  "severity": "medium",
+  "evidence": {
+   "actual": 50.0,
+   "expected": 56.31,
+   "residual": -6.31,
+   "unit": "degC"
+  },
+  "status": "open"
+ }
+]

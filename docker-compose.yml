@@ -1,0 +1,33 @@
+# Local:            docker compose up -d --build                  -> http://localhost:8000
+# Server + HTTPS:   docker compose --profile https up -d --build  -> https://$DOMAIN (ports 80 and 443 open)
+services:
+  aasef:
+    build: .
+    image: aasef:latest
+    restart: unless-stopped
+    ports: ["${AASEF_PORT:-8000}:8000"]
+    env_file: .env
+    volumes:
+      - ./input:/input:ro                    # the DkIT VestasV52 .xlsx/.csv (used if the image was built without it)
+      - aasef-data:/app/data                 # prepared SCADA, features, scores, alerts and metrics
+      - aasef-models:/app/backend/ml/artifacts
+      - aasef-var:/app/var                   # database, imported datasets, exports
+      - aasef-docs:/app/backend/rag/docs     # approved maintenance documents
+
+  caddy:
+    image: caddy:2
+    profiles: ["https"]
+    restart: unless-stopped
+    depends_on: [aasef]
+    ports: ["80:80", "443:443"]
+    environment: { DOMAIN: "${DOMAIN}" }
+    volumes:
+      - ./deploy/Caddyfile:/etc/caddy/Caddyfile:ro
+      - caddy-data:/data
+
+volumes:
+  aasef-data:
+  aasef-models:
+  aasef-var:
+  aasef-docs:
+  caddy-data:
