@@ -13,7 +13,7 @@ fetch() {   # AASEF_SCADA_URL: direct download link to the DkIT .xlsx/.csv (for 
   esac
   mkdir -p "$INPUT" 2>/dev/null || INPUT=/tmp/aasef-input && mkdir -p "$INPUT"
   echo "[aasef] Downloading the SCADA file from AASEF_SCADA_URL"
-  python -c "import sys,urllib.request; urllib.request.urlretrieve(sys.argv[1], sys.argv[2])" "$AASEF_SCADA_URL" "$INPUT/scada.$EXT"
+   python -c "import sys,shutil,urllib.request as u; r=u.urlopen(u.Request(sys.argv[1], headers={'User-Agent': 'Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 Chrome/120 Safari/537.36'})); shutil.copyfileobj(r, open(sys.argv[2], 'wb'))" "$AASEF_SCADA_URL" "$INPUT/scada.$EXT"
 }
 
 prepare() {
