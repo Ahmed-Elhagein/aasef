@@ -6,7 +6,8 @@ from fastapi.middleware.cors import CORSMiddleware
 from fastapi.responses import FileResponse
 from sqlalchemy import select, func
 from .core import Base, engine, SessionLocal, User, Alert, hash_pw, DATA, ROOT
-from . import routes_data, routes_work, routes_io
+from . import routes_data, routes_work, routes_io, routes_stream
+from .streaming import engine as live_engine
 
 
 @asynccontextmanager
@@ -31,6 +32,7 @@ async def lifespan(app):
                     db.add(User(email=email, name=name, role=role, password_hash=hash_pw(demo_pw)))
             db.commit()
     yield
+    await live_engine.stop(announce=False)
 
 
 app = FastAPI(title="AASEF API", version="0.1.0", lifespan=lifespan,
@@ -40,6 +42,7 @@ app.add_middleware(CORSMiddleware, allow_origins=os.getenv("AASEF_CORS", "http:/
 app.include_router(routes_data.router)
 app.include_router(routes_work.router)
 app.include_router(routes_io.router)
+app.include_router(routes_stream.router)
 
 
 @app.get("/api/health", tags=["meta"])

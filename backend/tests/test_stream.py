@@ -1,0 +1,58 @@
+"""Live monitoring: record-by-record scoring must match the offline pipeline, and the API must control the stream."""
+import os
+os.environ.setdefault("ADMIN_PASSWORD", "TestPass123!")
+import json
+import pandas as pd
+from fastapi.testclient import TestClient
+from backend.app import store
+from backend.app.main import app
+from backend.app.streaming import LiveEngine, RAW_FIELDS, BUFFER
+
+
+def test_live_scores_match_offline():
+    f, sc = store.features(), store.scored()
+    t0 = pd.Timestamp("2014-03-01")
+    e = LiveEngine(); e.reset("replay")
+    e.prime(f.loc[t0 - BUFFER: t0 - pd.Timedelta(minutes=1), RAW_FIELDS])         # vectorised warm-up, as a replay does
+    out = []
+    for ts, r in f.loc[t0: "2014-03-06", RAW_FIELDS].iterrows():
+        res, _ = e.process(ts, r.to_dict())
+        if res:
+            out.append(res)
+    assert len(out) > 300 and out[0]["channels"]["GearOilTemp"]["z_smooth"] is not None   # no warm-up gap after priming
+    for ch in ("Power", "GearOilTemp"):
+        live = pd.Series({pd.Timestamp(x["t"]): x["channels"][ch]["z_smooth"] for x in out}).dropna().astype(float)
+        assert len(live) > 100
+        assert (live - sc[f"{ch}__z_smooth"].reindex(live.index)).abs().max() < 0.01
+    assert e.process(out[0]["t"], {"WindSpeed": 8, "Power": 300})[0] is None          # out of order is rejected
+    assert e.process("2030-01-01", {"WindSpeed": None, "Power": 300})[0] is None       # wind and power are required
+
+
+def test_live_alert_matches_offline_alert():
+    off = json.load(open(store.DATA / "alerts.json"))[0]
+    t0 = pd.Timestamp(off["start"]) - pd.Timedelta(days=1)
+    e = LiveEngine(); e.reset("replay")
+    new = []
+    for ts, r in store.features().loc[t0 - BUFFER: pd.Timestamp(off["end"]), RAW_FIELDS].iterrows():
+        _, msgs = e.process(ts, r.to_dict())
+        new += [m["alert"] for m in msgs if m["event"] == "new" and ts >= t0]
+    assert any(a["start"] == off["start"] and a["primary_channel"] in off["channels"] for a in new)
+
+
+def test_stream_api():
+    with TestClient(app) as c:
+        H = {"Authorization": "Bearer " + c.post("/api/auth/login", data={"username": "admin@aasef.local", "password": "TestPass123!"}).json()["access_token"]}
+        assert c.get("/api/stream/status").status_code == 401
+        assert c.post("/api/stream/readings", headers=H, json={"readings": [{"timestamp": "2014-01-01", "values": {}}]}).status_code == 409
+        s = c.post("/api/stream/start", headers=H, json={"source": "ingest"}).json()
+        assert s["state"] == "running" and s["config"]["save_alerts"] is True
+        f = store.features().loc["2014-03-01":"2014-03-02", RAW_FIELDS]
+        rd = [{"timestamp": t.isoformat(), "values": {k: (None if v != v else float(v)) for k, v in r.items()}} for t, r in f.iterrows()]
+        j = c.post("/api/stream/readings", headers=H, json={"readings": rd}).json()
+        assert j["accepted"] == len(rd) and j["last"]["t"] == f.index[-1].isoformat()
+        assert c.post("/api/stream/readings", headers=H, json={"readings": rd[:3]}).json()["skipped"] == 3
+        lat = c.get("/api/stream/latest", headers=H, params={"limit": 10}).json()
+        assert len(lat["readings"]) == 10 and "GearOilTemp" in lat["readings"][-1]["channels"]
+        assert c.post("/api/stream/start", headers=H, json={"source": "replay", "start": "2031-01-01"}).status_code == 422
+        assert c.post("/api/stream/start", headers=H, json={"source": "import", "dataset_id": "nope"}).status_code == 404
+        assert c.post("/api/stream/stop", headers=H).json()["state"] == "stopped"

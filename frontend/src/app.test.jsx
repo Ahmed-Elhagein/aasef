@@ -41,6 +41,10 @@ describe("AASEF app against the live API", () => {
     go("Investigations");
     expect(await screen.findByText(/deviation \(ALR-/, {}, W)).toBeTruthy();
 
+    go("Live monitoring");
+    expect(await screen.findByText("Readings from", {}, W)).toBeTruthy();                // admin sees the stream controls
+    expect(await screen.findByText("Live alerts", {}, W)).toBeTruthy();
+
     go("Signal analysis");
     expect(await screen.findByText(/Gearbox oil temperature \(degC\)/, {}, W)).toBeTruthy();
 
