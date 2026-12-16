@@ -1725,6 +1725,216 @@
     }
    }
   },
+  "/api/stream/start": {
+   "post": {
+    "tags": [
+     "live"
+    ],
+    "summary": "Start",
+    "description": "Start a live stream. Replaces any stream that is running.",
+    "operationId": "start_api_stream_start_post",
+    "requestBody": {
+     "content": {
+      "application/json": {
+       "schema": {
+        "$ref": "#/components/schemas/StartIn"
+       }
+      }
+     },
+     "required": true
+    },
+    "responses": {
+     "200": {
+      "description": "Successful Response",
+      "content": {
+       "application/json": {
+        "schema": {}
+       }
+      }
+     },
+     "422": {
+      "description": "Validation Error",
+      "content": {
+       "application/json": {
+        "schema": {
+         "$ref": "#/components/schemas/HTTPValidationError"
+        }
+       }
+      }
+     }
+    },
+    "security": [
+     {
+      "OAuth2PasswordBearer": []
+     }
+    ]
+   }
+  },
+  "/api/stream/stop": {
+   "post": {
+    "tags": [
+     "live"
+    ],
+    "summary": "Stop",
+    "operationId": "stop_api_stream_stop_post",
+    "responses": {
+     "200": {
+      "description": "Successful Response",
+      "content": {
+       "application/json": {
+        "schema": {}
+       }
+      }
+     }
+    },
+    "security": [
+     {
+      "OAuth2PasswordBearer": []
+     }
+    ]
+   }
+  },
+  "/api/stream/status": {
+   "get": {
+    "tags": [
+     "live"
+    ],
+    "summary": "Status",
+    "operationId": "status_api_stream_status_get",
+    "responses": {
+     "200": {
+      "description": "Successful Response",
+      "content": {
+       "application/json": {
+        "schema": {}
+       }
+      }
+     }
+    },
+    "security": [
+     {
+      "OAuth2PasswordBearer": []
+     }
+    ]
+   }
+  },
+  "/api/stream/latest": {
+   "get": {
+    "tags": [
+     "live"
+    ],
+    "summary": "Latest",
+    "description": "The most recent scored readings and live alerts (for clients that poll instead of subscribing).",
+    "operationId": "latest_api_stream_latest_get",
+    "security": [
+     {
+      "OAuth2PasswordBearer": []
+     }
+    ],
+    "parameters": [
+     {
+      "name": "limit",
+      "in": "query",
+      "required": false,
+      "schema": {
+       "type": "integer",
+       "default": 144,
+       "title": "Limit"
+      }
+     }
+    ],
+    "responses": {
+     "200": {
+      "description": "Successful Response",
+      "content": {
+       "application/json": {
+        "schema": {}
+       }
+      }
+     },
+     "422": {
+      "description": "Validation Error",
+      "content": {
+       "application/json": {
+        "schema": {
+         "$ref": "#/components/schemas/HTTPValidationError"
+        }
+       }
+      }
+     }
+    }
+   }
+  },
+  "/api/stream/readings": {
+   "post": {
+    "tags": [
+     "live"
+    ],
+    "summary": "Push Readings",
+    "description": "Push real 10-minute readings (oldest first). Each one is scored at once and sent to all subscribers.",
+    "operationId": "push_readings_api_stream_readings_post",
+    "requestBody": {
+     "content": {
+      "application/json": {
+       "schema": {
+        "$ref": "#/components/schemas/ReadingsIn"
+       }
+      }
+     },
+     "required": true
+    },
+    "responses": {
+     "200": {
+      "description": "Successful Response",
+      "content": {
+       "application/json": {
+        "schema": {}
+       }
+      }
+     },
+     "422": {
+      "description": "Validation Error",
+      "content": {
+       "application/json": {
+        "schema": {
+         "$ref": "#/components/schemas/HTTPValidationError"
+        }
+       }
+      }
+     }
+    },
+    "security": [
+     {
+      "OAuth2PasswordBearer": []
+     }
+    ]
+   }
+  },
+  "/api/stream/events": {
+   "get": {
+    "tags": [
+     "live"
+    ],
+    "summary": "Events",
+    "description": "Server-Sent Events. First a `snapshot`, then a `reading` for every scored record, `alert` when a live\nalert opens, grows or closes, and `status` when the stream starts or stops. A comment line every 15 s keeps\nproxies from closing the connection.",
+    "operationId": "events_api_stream_events_get",
+    "responses": {
+     "200": {
+      "description": "Successful Response",
+      "content": {
+       "application/json": {
+        "schema": {}
+       }
+      }
+     }
+    },
+    "security": [
+     {
+      "OAuth2PasswordBearer": []
+     }
+    ]
+   }
+  },
   "/api/health": {
    "get": {
     "tags": [
@@ -2084,6 +2294,53 @@
     ],
     "title": "NoteIn"
    },
+   "Reading": {
+    "properties": {
+     "timestamp": {
+      "type": "string",
+      "title": "Timestamp"
+     },
+     "values": {
+      "additionalProperties": {
+       "anyOf": [
+        {
+         "type": "number"
+        },
+        {
+         "type": "null"
+        }
+       ]
+      },
+      "type": "object",
+      "title": "Values",
+      "description": "AASEF signal names, e.g. WindSpeed, Power, GearOilTemp, in kW / m/s / degC"
+     }
+    },
+    "type": "object",
+    "required": [
+     "timestamp",
+     "values"
+    ],
+    "title": "Reading"
+   },
+   "ReadingsIn": {
+    "properties": {
+     "readings": {
+      "items": {
+       "$ref": "#/components/schemas/Reading"
+      },
+      "type": "array",
+      "maxItems": 5000,
+      "minItems": 1,
+      "title": "Readings"
+     }
+    },
+    "type": "object",
+    "required": [
+     "readings"
+    ],
+    "title": "ReadingsIn"
+   },
    "RegisterIn": {
     "properties": {
      "email": {
@@ -2145,6 +2402,77 @@
      "end"
     ],
     "title": "RunIn"
+   },
+   "StartIn": {
+    "properties": {
+     "source": {
+      "type": "string",
+      "enum": [
+       "replay",
+       "import",
+       "ingest"
+      ],
+      "title": "Source",
+      "default": "replay"
+     },
+     "start": {
+      "anyOf": [
+       {
+        "type": "string"
+       },
+       {
+        "type": "null"
+       }
+      ],
+      "title": "Start",
+      "description": "First timestamp to play (replay/import). Default: start of the data."
+     },
+     "end": {
+      "anyOf": [
+       {
+        "type": "string"
+       },
+       {
+        "type": "null"
+       }
+      ],
+      "title": "End"
+     },
+     "dataset_id": {
+      "anyOf": [
+       {
+        "type": "string"
+       },
+       {
+        "type": "null"
+       }
+      ],
+      "title": "Dataset Id",
+      "description": "Imported dataset id, for source=import"
+     },
+     "interval_s": {
+      "type": "number",
+      "maximum": 600.0,
+      "minimum": 0.05,
+      "title": "Interval S",
+      "description": "Seconds between records (one record = 10 minutes)",
+      "default": 1.0
+     },
+     "save_alerts": {
+      "anyOf": [
+       {
+        "type": "boolean"
+       },
+       {
+        "type": "null"
+       }
+      ],
+      "title": "Save Alerts",
+      "description": "Write live alerts to the alert register. Default: only for ingest."
+     }
+    },
+    "type": "object",
+    "title": "StartIn"
    },
    "ValidationError": {
     "properties": {
