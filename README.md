@@ -191,7 +191,7 @@ These are general references, not Vestas V52 manuals.
 | [docs/MARKET.md](docs/MARKET.md) | Value proposition, competitors, business model, roadmap |
 | [docs/DEPLOYMENT.md](docs/DEPLOYMENT.md) | Docker, HTTPS on a VM, other platforms, checklist |
 | [docs/DEMO_SCRIPT.md](docs/DEMO_SCRIPT.md) | Final demo plan, questions, fallback |
-| [CONTRIBUTING.md](CONTRIBUTING.md) | Branches, commits, checks, code layout |
+| [Proposal/AASEF_Project_Proposal_v2.pdf](Proposal/AASEF_Project_Proposal_v2.pdf) | Academic project proposal: method, results, market readiness, Business Model Canvas |
 
 ## Project structure
 ```
