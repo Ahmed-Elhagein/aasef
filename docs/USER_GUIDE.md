@@ -29,6 +29,22 @@ flowchart LR
 Open alerts by severity, capacity factor and operating share for the last 12 months of the record, alerts per month
 and the high-severity alerts waiting for review. Click an alert to open it.
 
+### Live monitoring
+Each new 10-minute reading is scored by the healthy-turbine models the moment it arrives, and the screen updates
+without reloading. One tile per modelled signal shows the measured value, the healthy expectation and how close the
+smoothed deviation is to its alert threshold (**Normal**, **Watch** above 75% of the threshold, **Alert** once a live
+alert is open). Click a tile to chart its last 6 h, 24 h or 3 days. **Live alerts** lists alerts as they open, grow and end.
+
+Engineers and administrators control the stream:
+- **Stored history (replay)** or **An imported dataset (replay)** play data back as if it were live, from the chosen
+  date and at the chosen speed. Useful for demonstrations and to see when an alert would have been raised.
+  Tick **Add alerts to the alert register** to keep the alerts for review and investigation.
+- **An external system (live push)** waits for real readings sent to `POST /api/stream/readings` (see docs/API.md);
+  its alerts always go to the alert register.
+
+The models need recent history (up to 3 days) for their averages, so right after a push stream starts the tiles show
+**Warming up** for the first hour. A replay loads that history before its start date automatically.
+
 ### Signal analysis
 Pick up to four signals and a period. For modelled signals (power and four temperatures) the dashed line is what a
 healthy turbine would show in the same conditions, and the red chart below is the deviation in standard deviations.

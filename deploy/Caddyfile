@@ -1,10 +1,19 @@
 # Automatic HTTPS (Let's Encrypt) in front of AASEF. DOMAIN comes from .env, e.g. aasef-demo.westeurope.cloudapp.azure.com
 {$DOMAIN} {
-	encode gzip
-	reverse_proxy aasef:8000
 	header {
 		Strict-Transport-Security "max-age=31536000"
 		X-Content-Type-Options "nosniff"
 		Referrer-Policy "strict-origin-when-cross-origin"
+	}
+	# Live monitoring stream (Server-Sent Events): no compression, flush every message at once
+	@stream path /api/stream/events
+	handle @stream {
+		reverse_proxy aasef:8000 {
+			flush_interval -1
+		}
+	}
+	handle {
+		encode gzip
+		reverse_proxy aasef:8000
 	}
 }

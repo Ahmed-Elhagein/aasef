@@ -23,6 +23,9 @@ Regenerate them from a running instance: `python scripts/screenshots.py --passwo
 ## What it does
 - **Healthy-turbine models** for active power and four drivetrain temperatures; deviations become alerts with severity,
   plain-language explanation, operating context and the inputs the expectation depends on.
+- **Live monitoring (streaming)**: each new 10-minute reading is scored as it arrives and pushed to the browser
+  (Server-Sent Events); live alerts open, grow and close as the data comes in. Replay stored or imported data, or push
+  real readings from a SCADA gateway to `POST /api/stream/readings`.
 - **Investigations**: status, priority, outcome, notes, PDF report; closing an investigation updates its alert.
 - **Maintenance assistant** that answers only from approved documents and cites document and page.
 - **CSV import with column mapping** for data from any SCADA export (units, separators, date formats), scored with the trained models.
@@ -61,7 +64,7 @@ cd frontend && npm install && npm run dev                        # app at http:/
 
 ### Tests
 ```bash
-pytest backend/tests                                             # 7 tests, needs the trained artifacts
+pytest backend/tests                                             # 10 tests, needs the trained artifacts
 cd frontend && VITE_API_URL=http://127.0.0.1:8001 npm test       # against a fresh API on port 8001, admin password TestPass123!
 ```
 No DkIT file at hand (CI, a new laptop)? `python -m backend.ml.demo_data` writes a stand-in file with the same columns
@@ -90,8 +93,8 @@ matching passages with citations.
 ## Project structure
 ```
 backend/ml/      training pipeline: prepare_data, train, aasef_ml (models and evaluation), demo_data
-backend/app/     FastAPI app: core (auth, DB), routes_*, imports, exports, rag, store
-backend/tests/   API, import/export and assistant tests
+backend/app/     FastAPI app: core (auth, DB), routes_*, imports, exports, rag, store, streaming (live scoring)
+backend/tests/   API, import/export, assistant and live-stream tests
 frontend/src/    React app: pages/, ui.jsx, api.js, styles.css
 data/            alerts.json, metrics.json (results); parquet files are generated
 docs/            documentation and screenshots

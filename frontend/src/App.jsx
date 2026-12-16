@@ -8,9 +8,10 @@ import { Investigations, InvestigationDetail } from "./pages/p3.jsx";
 import { Assistant, Runs, Datasets, ModelPerformance } from "./pages/p4.jsx";
 import { Exports, ImportDetail, ImportWizard, Users } from "./pages/p5.jsx";
 import { Help } from "./pages/p6.jsx";
+import { Live } from "./pages/p7.jsx";
 
 const NAV = [
-  ["/", "Overview"], ["/signals", "Signal analysis"], ["/alerts", "Alerts"], ["/investigations", "Investigations"],
+  ["/", "Overview"], ["/live", "Live monitoring"], ["/signals", "Signal analysis"], ["/alerts", "Alerts"], ["/investigations", "Investigations"],
   ["/assistant", "Maintenance assistant"], ["/runs", "Analysis history"], ["/datasets", "Datasets and quality"], ["/models", "Model performance"],
   ["/exports", "Exports"], ["/help", "How AASEF works"],
 ];
@@ -49,6 +50,7 @@ export default function App() {
       <main className="main">
         <Routes>
           <Route path="/" element={<Overview />} />
+          <Route path="/live" element={<Live />} />
           <Route path="/signals" element={<Signals />} />
           <Route path="/alerts" element={<Alerts />} />
           <Route path="/alerts/:id" element={<AlertDetail />} />

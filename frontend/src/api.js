@@ -40,3 +40,44 @@ export async function download(path, filename) {
   a.href = url; a.download = filename; document.body.appendChild(a); a.click(); a.remove();
   setTimeout(() => URL.revokeObjectURL(url), 1000);
 }
+
+// Server-Sent Events over fetch, so the sign-in token travels in the Authorization header (EventSource
+// cannot send headers, and a token in the URL ends up in logs). Reconnects after a dropped connection.
+export function subscribe(path, onEvent, onState = () => {}) {
+  const ctl = new AbortController();
+  let retry = 3000;
+  (async function run() {
+    while (!ctl.signal.aborted) {
+      try {
+        onState("connecting");
+        const r = await fetch(`${BASE}/api${path}`, { headers: token ? { Authorization: `Bearer ${token}`, Accept: "text/event-stream" } : {}, signal: ctl.signal });
+        if (r.status === 401) { setToken(null); window.dispatchEvent(new Event("aasef-logout")); return; }
+        if (!r.ok || !r.body) throw new Error(`Stream failed (${r.status})`);
+        onState("open");
+        const reader = r.body.pipeThrough(new TextDecoderStream()).getReader();
+        let buf = "";
+        for (;;) {
+          const { value, done } = await reader.read();
+          if (done) break;
+          buf += value.replace(/\r\n/g, "\n");
+          let i;
+          while ((i = buf.indexOf("\n\n")) >= 0) {
+            const block = buf.slice(0, i); buf = buf.slice(i + 2);
+            let type = "message"; const data = [];
+            for (const line of block.split("\n")) {
+              if (line.startsWith("event:")) type = line.slice(6).trim();
+              else if (line.startsWith("data:")) data.push(line.slice(5).trimStart());
+              else if (line.startsWith("retry:")) retry = Number(line.slice(6)) || retry;
+            }
+            if (data.length) { try { onEvent(type, JSON.parse(data.join("\n"))); } catch { /* ignore a malformed message */ } }
+          }
+        }
+      } catch (e) {
+        if (ctl.signal.aborted) return;
+      }
+      onState("reconnecting");
+      await new Promise((res) => setTimeout(res, retry));
+    }
+  })();
+  return () => ctl.abort();
+}

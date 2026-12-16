@@ -44,6 +44,7 @@ flowchart LR
 | Services | `imports.py` | Delimiter/decimal detection, mapping suggestions, unit conversion, validation, quality report, scoring |
 | | `exports.py` | Background export jobs (CSV/PDF), retention, error handling |
 | | `rag.py` | Approved-document index, retrieval, optional LLM answer with citations |
+| | `streaming.py` + `routes_stream.py` | Live monitoring: scores one 10-minute record at a time over an 84 h rolling buffer with the same features, models, smoothing and event rule as training; fans results out to browsers over Server-Sent Events; sources are replay (history or imported dataset) or readings pushed over HTTP |
 | Frontend | `frontend/src` | React 18 + React Router + Recharts. `api.js` (fetch wrapper with token), `auth.jsx` (session), `ui.jsx` (shared components), `pages/p1-p6.jsx` (screens) |
 | Deployment | `Dockerfile`, `docker-compose.yml`, `deploy/entrypoint.sh` | Multi-stage image, build-time or first-start training, health check, volumes |
 
@@ -130,3 +131,28 @@ the database holds only workflow state and summaries.
 | SQLite + parquet | Zero-administration deployment for a single site; parquet keeps 14 years of 10-minute data fast to slice |
 | Retrieval-first assistant | Answers must be traceable to approved documents; without documents it answers nothing |
 | One container | Simplest reproducible deployment; scale-out would move to PostgreSQL and a job queue |
+
+## Live monitoring (streaming)
+
+```mermaid
+flowchart LR
+  G[SCADA gateway<br/>POST /api/stream/readings] --> E
+  H[(stored history /<br/>imported dataset)] -- replay --> E
+  E[LiveEngine<br/>84 h buffer -> features -> 5 models<br/>-> z -> smoothed z -> event rule] --> Q{{per-client queues}}
+  E -- save_alerts --> DB[(alerts table)]
+  Q -- text/event-stream --> B1[Browser: Live monitoring]
+  Q --> B2[Other subscribers]
+```
+
+- One engine per server process (the container runs a single uvicorn worker). A record is processed under a lock, so
+  replayed and pushed readings are scored strictly in time order; duplicate or older timestamps are skipped.
+- A replay first loads the 84 h before its start in one vectorised pass, so the first live reading already has its
+  power averages and smoothing window. Record-by-record scores match `scored.parquet` to within 0.01 standard
+  deviations and live alerts open at the same timestamps as the offline alerts (`backend/tests/test_stream.py`).
+- Alerts follow the training rule: flags at most 12 h apart, at least 12 flags over 3 h; channel events within 24 h
+  join one turbine-level alert (`LIVE-YYYYMMDDHHMM`). Updates are sent when a channel joins, the peak grows by a whole
+  standard deviation, the severity changes, or every 6 h of duration.
+- The browser reads the stream with `fetch` so the token stays in the `Authorization` header (EventSource cannot set
+  headers and a token in the URL ends up in logs); it reconnects after 3 s and receives a fresh snapshot.
+- Behind Caddy the stream route is proxied without compression and with immediate flushing (`deploy/Caddyfile`).
+

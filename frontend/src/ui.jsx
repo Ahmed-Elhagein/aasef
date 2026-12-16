@@ -60,13 +60,13 @@ export function mergeSeries(series, names) {
 
 const tick = (t) => (t ? t.slice(2, 10) : "");
 const compact = (v) => (Math.abs(v) >= 1000 ? `${Number((v / 1000).toFixed(1))}k` : Number(Number(v).toFixed(2)));
-export function TimeChart({ data, lines, unit, height = 260 }) {
+export function TimeChart({ data, lines, unit, height = 260, tickFmt = tick }) {
   if (!data.length) return <Empty title="No data in this range">Pick a different period. Models only score operating hours.</Empty>;
   return (
     <ResponsiveContainer width="100%" height={height}>
       <LineChart data={data} margin={{ top: 6, right: 12, left: 0, bottom: 0 }}>
         <CartesianGrid stroke="#e6ecf3" vertical={false} />
-        <XAxis dataKey="t" tickFormatter={tick} minTickGap={48} stroke="#5f6f82" fontSize={12} />
+        <XAxis dataKey="t" tickFormatter={tickFmt} minTickGap={48} stroke="#5f6f82" fontSize={12} />
         <YAxis stroke="#5f6f82" fontSize={12} width={unit ? 66 : 48} tickFormatter={(v) => `${compact(v)}${unit ? ` ${unit}` : ""}`} domain={["auto", "auto"]} />
         <Tooltip labelFormatter={fmt} formatter={(v) => (v == null ? "-" : Number(v).toFixed(2))} />
         {lines.length > 1 && <Legend />}
