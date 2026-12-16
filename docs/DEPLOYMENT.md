@@ -66,8 +66,9 @@ as the health check.
    Mendeley Data, or a file you host). The build downloads it and trains, so the service starts ready; if the variable
    is not passed to the build, the first start downloads and trains instead (about 3 minutes).
 4. Settings → Networking → Generate domain. That is your live URL (HTTPS included).
-5. Optional, to keep users and investigations across redeploys: add a Volume mounted at `/app/var`. If the service
-   then cannot write to it, add the variable `RAILWAY_RUN_UID=0`.
+5. Add a Volume mounted at `/app/var`, and set `RAILWAY_RUN_UID=0` (the image runs as a non-root user, which cannot
+   write to a Railway volume otherwise) and `AASEF_DOCS_DIR=/app/var/docs`. Without the volume, every deploy wipes the
+   users, investigations, notes, exports and assistant documents. The live demo runs this way.
 6. Before the demo, open the URL once and sign in.
 
 ## 5. Other options
