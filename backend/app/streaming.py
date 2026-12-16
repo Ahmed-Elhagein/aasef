@@ -314,8 +314,9 @@ class LiveEngine:
         self.task = None
         if self.state != "idle":
             self.state = "stopped"
-        if announce:
-            self.publish({"type": "status", "status": self.status()})
+        if not announce:                                       # internal use (restart, server shutdown): no status needed
+            return None
+        self.publish({"type": "status", "status": self.status()})
         return self.status()
 
 

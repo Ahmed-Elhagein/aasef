@@ -21,10 +21,15 @@ async def lifespan(app):
                              payload={"channels": a["channels"], "evidence": a["evidence"]}))
             db.commit()
         if not db.scalar(select(func.count()).select_from(User)):
-            pw = os.getenv("ADMIN_PASSWORD") or secrets.token_urlsafe(10)
-            db.add(User(email=os.getenv("ADMIN_EMAIL", "admin@aasef.local"), name="Administrator", role="admin", password_hash=hash_pw(pw)))
+            given = os.getenv("ADMIN_PASSWORD")
+            pw = given or secrets.token_urlsafe(10)
+            email = os.getenv("ADMIN_EMAIL", "admin@aasef.local")
+            db.add(User(email=email, name="Administrator", role="admin", password_hash=hash_pw(pw)))
             db.commit()
-            print(f"\n[AASEF] First run: admin user created -> {os.getenv('ADMIN_EMAIL', 'admin@aasef.local')} / {pw}\n")
+            # Never log a password that was configured: logs are readable by everyone with access to the host.
+            # A generated one is shown once, because otherwise nobody could sign in.
+            print(f"\n[AASEF] First run: admin user created -> {email}"
+                  + (" (password from ADMIN_PASSWORD)" if given else f" / generated password: {pw} (change it after signing in)") + "\n")
         demo_pw = os.getenv("AASEF_DEMO_PASSWORD")      # optional read-only and engineer accounts for evaluators
         if demo_pw:
             for email, name, role in (("engineer@aasef.local", "Demo Engineer", "engineer"), ("viewer@aasef.local", "Demo Viewer", "viewer")):
