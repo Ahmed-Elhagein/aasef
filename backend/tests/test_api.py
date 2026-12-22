@@ -69,3 +69,17 @@ def test_full_flow():
         assert "GenTemp" in ds["constant_columns"] and ds["duplicate_timestamps"] == 20
         mm = c.get("/api/models/metrics", headers=H).json()
         assert mm["nbm"]["Power"]["test_MAE"] < 15
+
+
+def test_report_accepts_markup_characters():
+    import io
+    from pypdf import PdfReader
+    with TestClient(app) as c:
+        H = auth(c)
+        iid = c.post("/api/investigations", headers=H, json={"title": "Oil <b & </para>"}).json()["id"]
+        c.patch(f"/api/investigations/{iid}", headers=H, json={"summary": "summary </para> end"})
+        c.post(f"/api/investigations/{iid}/notes", headers=H, json={"text": "temp <b 60 & rising </para>"})
+        r = c.get(f"/api/investigations/{iid}/report.pdf", headers=H)
+        assert r.status_code == 200
+        text = PdfReader(io.BytesIO(r.content)).pages[0].extract_text()
+        assert "temp <b 60 & rising </para>" in text and "summary </para> end" in text

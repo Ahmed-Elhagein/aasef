@@ -1,5 +1,6 @@
 """Investigations, notes, runs, PDF reports, assistant."""
 import io
+from xml.sax.saxutils import escape
 import pandas as pd
 from fastapi import APIRouter, Depends, File, HTTPException, Query, UploadFile
 from fastapi.responses import Response
@@ -118,7 +119,7 @@ def build_report(iid: int, db: Session) -> bytes:
     d = inv_out(i, db, True)
     ss = getSampleStyleSheet(); buf = io.BytesIO()
     doc = SimpleDocTemplate(buf, pagesize=A4, title=f"AASEF investigation {iid}", leftMargin=40, rightMargin=40, topMargin=40, bottomMargin=40)
-    el = [Paragraph(f"AASEF Investigation #{iid}: {i.title}", ss["Title"]),
+    el = [Paragraph(f"AASEF Investigation #{iid}: {escape(i.title)}", ss["Title"]),
           Paragraph(f"Status: {i.status} | Priority: {i.priority} | Outcome: {i.outcome} | Generated: {now():%Y-%m-%d %H:%M} UTC", ss["Normal"]), Spacer(1, 10)]
     if d["alert"]:
         a = d["alert"]; ev = a["evidence"]
@@ -127,11 +128,11 @@ def build_report(iid: int, db: Session) -> bytes:
                       ["Severity", a["severity"]], ["Actual / expected", f"{ev['actual']} / {ev['expected']} {ev['unit']}"],
                       ["Channels involved", ", ".join(a["channels"])]],
                      colWidths=[120, 380], style=TableStyle([("GRID", (0, 0), (-1, -1), .4, colors.grey), ("BACKGROUND", (0, 0), (0, -1), colors.whitesmoke)])),
-               Spacer(1, 8), Paragraph(a["explanation"]["summary"], ss["Normal"])]
+               Spacer(1, 8), Paragraph(escape(a["explanation"]["summary"]), ss["Normal"])]
     if i.summary and not d["alert"]:
-        el += [Paragraph(i.summary, ss["Normal"])]
+        el += [Paragraph(escape(i.summary), ss["Normal"])]
     el += [Paragraph("Investigation notes", ss["Heading2"])]
-    el += [Paragraph(f"<b>{n['author']}</b> ({n['created'][:16]}): {n['text']}", ss["Normal"]) for n in d["notes"]] or [Paragraph("No notes.", ss["Normal"])]
+    el += [Paragraph(f"<b>{escape(n['author'] or 'Unknown')}</b> ({n['created'][:16]}): {escape(n['text'])}", ss["Normal"]) for n in d["notes"]] or [Paragraph("No notes.", ss["Normal"])]
     el += [Spacer(1, 12), Paragraph("Disclaimer: AASEF is an academic decision-support prototype. Alerts are statistical deviations and do not confirm a physical fault. "
                                      "Maintenance decisions must follow official procedures and qualified engineers.", ss["Italic"])]
     doc.build(el)
