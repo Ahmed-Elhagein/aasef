@@ -201,7 +201,9 @@ class LiveEngine:
         a = next(x for x in self.alerts if x["id"] == e["alert_id"])
         a["state"] = "active"
         a["end"] = max(pd.Timestamp(a["end"]), e["last"]).isoformat()
-        a["channels"][ch] = {"peak_z": round(e["peak"], 2), "peak_time": e["peak_time"].isoformat(), "evidence": e["evidence"]}
+        old = a["channels"].get(ch)                           # an earlier event of this alert may hold the larger peak
+        if old is None or abs(e["peak"]) >= abs(old["peak_z"]):
+            a["channels"][ch] = {"peak_z": round(e["peak"], 2), "peak_time": e["peak_time"].isoformat(), "evidence": e["evidence"]}
         span_h = (pd.Timestamp(a["end"]) - pd.Timestamp(a["start"])) / pd.Timedelta(hours=1)
         ratio = {c: abs(v["peak_z"]) / b["thr"][c] for c, v in a["channels"].items()}
         a["primary_channel"] = max(ratio, key=ratio.get)

@@ -53,16 +53,7 @@ ch_events = []
 for ch, s in scores.items():
     for e in M.events_from_score(s["z_smooth"], thr[ch]):
         ch_events.append({**e, "channel": ch})
-ch_events.sort(key=lambda e: e["start"])
-alerts = []
-for e in ch_events:
-    if alerts and e["start"] <= alerts[-1]["end"] + pd.Timedelta(hours=24):
-        a = alerts[-1]
-        a["end"] = max(a["end"], e["end"])
-        a["channels"][e["channel"]] = {"peak_z": e["peak"], "peak_time": e["peak_time"]}
-    else:
-        alerts.append({"start": e["start"], "end": e["end"],
-                       "channels": {e["channel"]: {"peak_z": e["peak"], "peak_time": e["peak_time"]}}})
+alerts = M.merge_events(ch_events)
 out = []
 for i, a in enumerate(alerts, 1):
     span_h = (a["end"] - a["start"]) / pd.Timedelta(hours=1)
