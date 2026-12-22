@@ -56,3 +56,24 @@ def test_stream_api():
         assert c.post("/api/stream/start", headers=H, json={"source": "replay", "start": "2031-01-01"}).status_code == 422
         assert c.post("/api/stream/start", headers=H, json={"source": "import", "dataset_id": "nope"}).status_code == 404
         assert c.post("/api/stream/stop", headers=H).json()["state"] == "stopped"
+
+
+def test_ingest_survives_bad_clock_and_replay():
+    v = {"WindSpeed": 8.2, "Power": 410}
+    with TestClient(app) as c:
+        H = {"Authorization": "Bearer " + c.post("/api/auth/login", data={"username": "admin@aasef.local", "password": "TestPass123!"}).json()["access_token"]}
+        start = lambda **b: c.post("/api/stream/start", headers=H, json=b)
+        push = lambda *ts: c.post("/api/stream/readings", headers=H, json={"readings": [{"timestamp": t, "values": v} for t in ts]}).json()
+        assert start(source="ingest").status_code == 200
+        j = push("2020-01-01T10:00", "2099-01-01T00:00", "2099-01-01T00:00Z", "2020-01-01T10:10")
+        assert (j["accepted"], j["skipped"], j["skipped_future"]) == (2, 2, 2)              # the reading after the bad ones is scored
+        local = pd.Timestamp.now(tz="UTC").tz_localize(None) + pd.Timedelta(hours=14)       # local time at UTC+14, sent without an offset
+        assert push(local.isoformat())["accepted"] == 1
+
+        assert start(source="replay", start="2014-03-01").status_code == 409                # does not silently end real monitoring
+        assert start(source="ingest").status_code == 409
+        s = c.get("/api/stream/status", headers=H).json()
+        assert s["state"] == "running" and s["config"]["source"] == "ingest" and s["processed"] == 3
+        assert start(source="replay", start="2014-03-01", replace=True).json()["config"]["source"] == "replay"
+        assert start(source="replay", start="2014-03-02").status_code == 200                # a replay can still be restarted freely
+        c.post("/api/stream/stop", headers=H)

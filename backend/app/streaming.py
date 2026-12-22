@@ -23,11 +23,24 @@ from ..ml import aasef_ml as M
 RAW_FIELDS = [f[0] for f in imports.FIELDS if f[0] != "Timestamps"]
 BUFFER = pd.Timedelta(hours=84)          # 72 h longest smoothing window + 12 h longest power average
 MAX_GAP, MIN_SPAN, MIN_N, MERGE = pd.Timedelta("12h"), pd.Timedelta("3h"), 12, pd.Timedelta("24h")
+FUTURE_OFFSET, FUTURE_NAIVE = pd.Timedelta("1h"), pd.Timedelta("15h")   # clock error; no offset = may be local time (up to UTC+14)
 KEEP_RECENT = 432                        # 3 days of 10-minute results for clients that join late
 
 
 def _win(ch, smooth):
     return pd.Timedelta(smooth.get(ch, "6h") if isinstance(smooth, dict) else smooth)
+
+
+class StreamBusy(RuntimeError):
+    """Real readings are being received; replacing that stream must be asked for explicitly."""
+
+
+def in_future(ts) -> bool:
+    """True if a pushed reading is dated later than any plausible clock. Accepting one would make every
+    correct reading after it look out of order."""
+    ts = pd.Timestamp(ts)
+    utc = pd.Timestamp.now(tz="UTC")
+    return ts > utc + FUTURE_OFFSET if ts.tzinfo is not None else ts > utc.tz_localize(None) + FUTURE_NAIVE
 
 
 class LiveEngine:
@@ -72,6 +85,9 @@ class LiveEngine:
 
     def _process(self, ts, values: dict) -> tuple[dict | None, list[dict]]:
         ts = pd.Timestamp(ts)
+        if self.cfg["source"] == "ingest" and in_future(ts):
+            self.skipped += 1
+            return None, []
         if ts.tzinfo is not None:
             ts = ts.tz_convert("UTC").tz_localize(None)
         if self.last_ts is not None and ts <= self.last_ts:
@@ -201,7 +217,9 @@ class LiveEngine:
         a = next(x for x in self.alerts if x["id"] == e["alert_id"])
         a["state"] = "active"
         a["end"] = max(pd.Timestamp(a["end"]), e["last"]).isoformat()
-        a["channels"][ch] = {"peak_z": round(e["peak"], 2), "peak_time": e["peak_time"].isoformat(), "evidence": e["evidence"]}
+        old = a["channels"].get(ch)                           # an earlier event of this alert may hold the larger peak
+        if old is None or abs(e["peak"]) >= abs(old["peak_z"]):
+            a["channels"][ch] = {"peak_z": round(e["peak"], 2), "peak_time": e["peak_time"].isoformat(), "evidence": e["evidence"]}
         span_h = (pd.Timestamp(a["end"]) - pd.Timestamp(a["start"])) / pd.Timedelta(hours=1)
         ratio = {c: abs(v["peak_z"]) / b["thr"][c] for c, v in a["channels"].items()}
         a["primary_channel"] = max(ratio, key=ratio.get)
@@ -263,7 +281,8 @@ class LiveEngine:
         return result, msgs
 
     # ------------------------------------------------------------------ control
-    async def start(self, source: str, start=None, end=None, dataset_id=None, interval_s=1.0, save_alerts=False):
+    async def start(self, source: str, start=None, end=None, dataset_id=None, interval_s=1.0, save_alerts=False,
+                    replace=False):
         warm = play = None
         if source in ("replay", "import"):                    # check the period before touching a running stream
             if source == "replay":
@@ -276,6 +295,8 @@ class LiveEngine:
             play = frame.loc[t0:t1]
             if play.empty:
                 raise ValueError("No records in the chosen period.")
+        if self.cfg["source"] == "ingest" and self.state == "running" and not replace:
+            raise StreamBusy("The stream is receiving readings from an external system. Stop it first, or send replace=true to end it.")
         await self.stop(announce=False)
         self.reset(source, start=start, end=end, dataset_id=dataset_id, interval_s=interval_s, save_alerts=save_alerts)
         if play is None:                                      # ingest: readings arrive over HTTP

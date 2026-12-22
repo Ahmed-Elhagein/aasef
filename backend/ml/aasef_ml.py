@@ -144,6 +144,23 @@ def calibrate_threshold(score, val_mask_years=VAL_YEARS, max_events=12, grid=Non
     return float(grid[-1])
 
 
+def merge_events(ch_events, gap="24h"):
+    """Merge channel events at most `gap` apart into turbine-level alerts. When a channel has several events
+    in one alert, its largest deviation is kept, whichever event it came from."""
+    alerts = []
+    for e in sorted(ch_events, key=lambda e: e["start"]):
+        peak = {"peak_z": e["peak"], "peak_time": e["peak_time"]}
+        if alerts and e["start"] <= alerts[-1]["end"] + pd.Timedelta(gap):
+            a = alerts[-1]
+            a["end"] = max(a["end"], e["end"])
+            old = a["channels"].get(e["channel"])
+            if old is None or abs(peak["peak_z"]) > abs(old["peak_z"]):
+                a["channels"][e["channel"]] = peak
+        else:
+            alerts.append({"start": e["start"], "end": e["end"], "channels": {e["channel"]: peak}})
+    return alerts
+
+
 def severity(peak_z, thr, span_hours):
     r = abs(peak_z) / thr
     if r >= 2 or span_hours >= 72:

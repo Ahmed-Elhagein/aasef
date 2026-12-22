@@ -6,7 +6,7 @@ from fastapi.responses import StreamingResponse
 from pydantic import BaseModel, Field
 from sqlalchemy.orm import Session
 from .core import get_db, User, ImportedDataset, current_user, require
-from .streaming import engine, sse
+from .streaming import engine, in_future, sse, StreamBusy
 
 router = APIRouter(prefix="/api/stream", tags=["live"])
 ENG = require("admin", "engineer")
@@ -20,16 +20,19 @@ class StartIn(BaseModel):
     dataset_id: str | None = Field(None, description="Imported dataset id, for source=import")
     interval_s: float = Field(1.0, ge=0.05, le=600, description="Seconds between records (one record = 10 minutes)")
     save_alerts: bool | None = Field(None, description="Write live alerts to the alert register. Default: only for ingest.")
+    replace: bool = Field(False, description="End a running ingest stream. Without it, starting over one returns 409.")
 
 
 @router.post("/start")
 async def start(body: StartIn, db: Session = Depends(get_db), _: User = Depends(ENG)):
-    """Start a live stream. Replaces any stream that is running."""
+    """Start a live stream. Replaces a running replay; a running ingest stream is replaced only with replace=true."""
     if body.source == "import" and (not body.dataset_id or not db.get(ImportedDataset, body.dataset_id)):
         raise HTTPException(404, "Imported dataset not found")
     save = body.source == "ingest" if body.save_alerts is None else body.save_alerts
     try:
-        return await engine.start(body.source, body.start, body.end, body.dataset_id, body.interval_s, save)
+        return await engine.start(body.source, body.start, body.end, body.dataset_id, body.interval_s, save, body.replace)
+    except StreamBusy as e:
+        raise HTTPException(409, str(e))
     except (ValueError, KeyError) as e:
         raise HTTPException(422, str(e))
 
@@ -65,16 +68,18 @@ async def push_readings(body: ReadingsIn, _: User = Depends(ENG)):
     """Push real 10-minute readings (oldest first). Each one is scored at once and sent to all subscribers."""
     if engine.cfg["source"] != "ingest" or engine.state not in ("running",):
         raise HTTPException(409, "Start a stream with source 'ingest' first (POST /api/stream/start).")
-    accepted, alerts, last = 0, 0, None
+    accepted, alerts, future, last = 0, 0, 0, None
     for r in body.readings:
         try:
+            future += in_future(r.timestamp)
             res, msgs = await engine.feed(r.timestamp, r.values)
         except (ValueError, TypeError) as e:
             raise HTTPException(422, f"Reading {r.timestamp}: {e}")
         accepted += res is not None
         alerts += len(msgs)
         last = res or last
-    return {"accepted": accepted, "skipped": len(body.readings) - accepted, "alert_messages": alerts, "last": last}
+    return {"accepted": accepted, "skipped": len(body.readings) - accepted, "skipped_future": future,
+            "alert_messages": alerts, "last": last}
 
 
 @router.get("/events")

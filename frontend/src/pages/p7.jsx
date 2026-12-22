@@ -145,6 +145,10 @@ function Controls({ status }) {
     const body = { source: f.source, interval_s: f.interval_s, save_alerts: f.source === "ingest" ? true : f.save_alerts };
     if (f.source !== "ingest" && f.start) body.start = f.start;
     if (f.source === "import") body.dataset_id = f.dataset_id;
+    if (running && status.config?.source === "ingest") {
+      if (!window.confirm("The stream is receiving real readings from an external system. Starting a new stream stops receiving them. Continue?")) return;
+      body.replace = true;
+    }
     go("/stream/start", body);
   }
   return (

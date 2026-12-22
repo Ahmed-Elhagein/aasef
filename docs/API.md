@@ -53,11 +53,11 @@ Roles: **V** viewer, **E** engineer, **A** admin (each includes the ones before 
 ### Live monitoring (streaming)
 | Method | Path | Role | Description |
 |---|---|---|---|
-| POST | `/stream/start` | E | `{source: replay|import|ingest, start, end, dataset_id, interval_s (0.05-600 s per 10-minute record), save_alerts}`. Replaces a running stream. `save_alerts` defaults to true for `ingest` only |
+| POST | `/stream/start` | E | `{source: replay|import|ingest, start, end, dataset_id, interval_s (0.05-600 s per 10-minute record), save_alerts, replace}`. Replaces a running replay. While an `ingest` stream is running it returns 409 unless `replace` is true. `save_alerts` defaults to true for `ingest` only |
 | POST | `/stream/stop` | E | Stop the stream |
 | GET | `/stream/status` | V | State (`idle`, `warming_up`, `running`, `finished`, `stopped`, `failed`), configuration, readings scored, latest timestamp, thresholds |
 | GET | `/stream/latest` | V | `limit` (≤432) most recent scored readings and the live alerts, for clients that poll |
-| POST | `/stream/readings` | E | `{readings: [{timestamp, values: {WindSpeed, Power, GearOilTemp, ...}}]}` (≤5000, oldest first, kW / m/s / degC). Needs a running `ingest` stream (409 otherwise). Duplicate or older timestamps are skipped |
+| POST | `/stream/readings` | E | `{readings: [{timestamp, values: {WindSpeed, Power, GearOilTemp, ...}}]}` (≤5000, oldest first, kW / m/s / degC). Needs a running `ingest` stream (409 otherwise). Duplicate or older timestamps are skipped, and so are timestamps in the future (over 1 h ahead, or 15 h if the timestamp has no UTC offset); `skipped_future` counts those |
 | GET | `/stream/events` | V | Server-Sent Events (`text/event-stream`, send the token in the `Authorization` header): `snapshot` on connect, `reading` per scored record (per channel: actual, expected, residual, z, z_smooth, threshold, status `ok|watch|alert|warming_up|not_scored`), `alert` (`event: new|updated|closed`), `status`. A `: ping` comment every 15 s |
 
 ```bash

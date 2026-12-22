@@ -42,6 +42,8 @@ Engineers and administrators control the stream:
 - **An external system (live push)** waits for real readings sent to `POST /api/stream/readings` (see docs/API.md);
   its alerts always go to the alert register.
 
+While an external system is sending readings, starting a replay asks for confirmation first, because it stops receiving them.
+
 The models need recent history (up to 3 days) for their averages, so right after a push stream starts the tiles show
 **Warming up** for the first hour. A replay loads that history before its start date automatically.
 
