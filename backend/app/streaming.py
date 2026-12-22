@@ -286,11 +286,14 @@ class LiveEngine:
         warm = play = None
         if source in ("replay", "import"):                    # check the period before touching a running stream
             if source == "replay":
-                frame = store.features()[[c for c in RAW_FIELDS if c in store.features().columns]]
+                index = store.features().index
             else:
                 frame = imports.load(dataset_id)[0]
-            t0 = pd.Timestamp(start) if start else frame.index.min()
-            t1 = pd.Timestamp(end) if end else frame.index.max()
+                index = frame.index
+            t0 = pd.Timestamp(start) if start else index.min()
+            t1 = pd.Timestamp(end) if end else index.max()
+            if source == "replay":
+                frame = await asyncio.to_thread(store.raw_period, RAW_FIELDS, t0 - BUFFER, t1)
             warm = frame.loc[t0 - BUFFER: t0 - pd.Timedelta(minutes=1)]
             play = frame.loc[t0:t1]
             if play.empty:

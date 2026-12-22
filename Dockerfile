@@ -11,9 +11,11 @@ COPY frontend/ ./
 RUN npm run build
 
 # ---- runtime
+# MALLOC_ARENA_MAX and ARROW_DEFAULT_MEMORY_POOL make the process return freed memory, so it fits in a 1 GB container.
 FROM public.ecr.aws/docker/library/python:3.12-slim
 ENV PYTHONDONTWRITEBYTECODE=1 PYTHONUNBUFFERED=1 PIP_NO_CACHE_DIR=1 \
-    AASEF_VAR_DIR=/app/var AASEF_FRONTEND_DIR=/app/frontend/dist AASEF_ENV=production
+    AASEF_VAR_DIR=/app/var AASEF_FRONTEND_DIR=/app/frontend/dist AASEF_ENV=production \
+    MALLOC_ARENA_MAX=2 ARROW_DEFAULT_MEMORY_POOL=system
 WORKDIR /app
 COPY requirements.txt ./
 RUN pip install -r requirements.txt

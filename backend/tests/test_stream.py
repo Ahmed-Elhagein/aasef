@@ -10,8 +10,8 @@ from backend.app.streaming import LiveEngine, RAW_FIELDS, BUFFER
 
 
 def test_live_scores_match_offline():
-    f, sc = store.features(), store.scored()
-    t0 = pd.Timestamp("2014-03-01")
+    sc, t0 = store.scored(), pd.Timestamp("2014-03-01")
+    f = store.raw_period(RAW_FIELDS, t0 - BUFFER, pd.Timestamp("2014-03-07"))          # what a replay reads
     e = LiveEngine(); e.reset("replay")
     e.prime(f.loc[t0 - BUFFER: t0 - pd.Timedelta(minutes=1), RAW_FIELDS])         # vectorised warm-up, as a replay does
     out = []
@@ -33,10 +33,19 @@ def test_live_alert_matches_offline_alert():
     t0 = pd.Timestamp(off["start"]) - pd.Timedelta(days=1)
     e = LiveEngine(); e.reset("replay")
     new = []
-    for ts, r in store.features().loc[t0 - BUFFER: pd.Timestamp(off["end"]), RAW_FIELDS].iterrows():
+    for ts, r in store.raw_period(RAW_FIELDS, t0 - BUFFER, pd.Timestamp(off["end"])).iterrows():
         _, msgs = e.process(ts, r.to_dict())
         new += [m["alert"] for m in msgs if m["event"] == "new" and ts >= t0]
     assert any(a["start"] == off["start"] and a["primary_channel"] in off["channels"] for a in new)
+
+
+def test_frames_kept_in_memory_are_compact():
+    """The whole record stays loaded, so 64-bit floats here would not fit in a 1 GB container."""
+    exact = pd.read_parquet(store.DATA / "features.parquet", columns=["GearOilTemp"]).GearOilTemp
+    for df in (store.features(), store.scored()):
+        assert not (df.dtypes == "float64").any() and isinstance(df.index, pd.DatetimeIndex)
+    assert store.features().index.equals(exact.index)
+    assert (store.features().GearOilTemp - exact).abs().max() < 1e-4
 
 
 def test_stream_api():
