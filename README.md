@@ -7,6 +7,8 @@ scores every new 10-minute reading against that baseline as it arrives, and turn
 alerts that engineers can investigate, document and act on.
 
 **Live demo:** https://aasef-production.up.railway.app &nbsp;·&nbsp;
+**Presentation:** [PDF](Presentation/AASEF_Project_Presentation.pdf) &nbsp;·&nbsp;
+**Proposal:** [PDF](Proposal/AASEF_Project_Proposal_v2.pdf) &nbsp;·&nbsp;
 **Data:** DkIT Vestas V52, 10-minute SCADA 2006-2020 ([doi:10.17632/tm988rs48k.2](https://doi.org/10.17632/tm988rs48k.2), CC BY 4.0)
 
 ![Live monitoring: each reading scored as it arrives](docs/screenshots/03-live-monitoring.png)
@@ -174,10 +176,10 @@ cd frontend && VITE_API_URL=http://127.0.0.1:8001 npm test       # against a fre
 ### Maintenance assistant documents
 Admins upload approved documents (.pdf, .md or .txt, up to 25 MB) on the Maintenance assistant screen. Some
 open-access starting points from NREL (free of charge; check each file's terms):
-- [Gearbox diagnostics from SCADA temperatures](https://www.nrel.gov/docs/fy18osti/71166.pdf)
-- [Condition monitoring and O&M](https://www.nrel.gov/docs/fy13osti/58774.pdf)
-- [Reliability database and O&M update](https://www.nrel.gov/docs/fy16osti/66028.pdf)
-- [Revised gearbox standard, including lubrication](https://www.nrel.gov/docs/fy23osti/85224.pdf)
+- [Gearbox diagnostics from SCADA temperatures](https://docs.nlr.gov/docs/fy18osti/71166.pdf)
+- [Condition monitoring and O&M](https://docs.nlr.gov/docs/fy13osti/58774.pdf)
+- [Reliability database and O&M update](https://docs.nlr.gov/docs/fy16osti/66028.pdf)
+- [Revised gearbox standard, including lubrication](https://docs.nlr.gov/docs/fy23osti/85224.pdf)
 
 These are general references, not Vestas V52 manuals.
 
@@ -190,8 +192,8 @@ These are general references, not Vestas V52 manuals.
 | [docs/RESULTS.md](docs/RESULTS.md) | Model accuracy, fault-injection evaluation, gearbox case study |
 | [docs/MARKET.md](docs/MARKET.md) | Value proposition, competitors, business model, roadmap |
 | [docs/DEPLOYMENT.md](docs/DEPLOYMENT.md) | Docker, HTTPS on a VM, other platforms, checklist |
-| [docs/DEMO_SCRIPT.md](docs/DEMO_SCRIPT.md) | Final demo plan, questions, fallback |
 | [Proposal/AASEF_Project_Proposal_v2.pdf](Proposal/AASEF_Project_Proposal_v2.pdf) | Academic project proposal: method, results, market readiness, Business Model Canvas |
+| [Presentation/AASEF_Project_Presentation.pdf](Presentation/AASEF_Project_Presentation.pdf) | Project presentation, 15 slides ([PowerPoint](Presentation/AASEF_Project_Presentation.pptx)) |
 
 ## Project structure
 ```
