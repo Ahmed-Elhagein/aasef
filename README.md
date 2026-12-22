@@ -7,6 +7,7 @@ scores every new 10-minute reading against that baseline as it arrives, and turn
 alerts that engineers can investigate, document and act on.
 
 **Live demo:** https://aasef-production.up.railway.app &nbsp;·&nbsp;
+**Video:** [4-minute overview, in Arabic](https://drive.google.com/file/d/1z0gUrdCTOwmWqlm-3IORNy9gsjiiHAL2/view) &nbsp;·&nbsp;
 **Presentation:** [PDF](Presentation/AASEF_Project_Presentation.pdf) &nbsp;·&nbsp;
 **Proposal:** [PDF](Proposal/AASEF_Project_Proposal_v2.pdf) &nbsp;·&nbsp;
 **Data:** DkIT Vestas V52, 10-minute SCADA 2006-2020 ([doi:10.17632/tm988rs48k.2](https://doi.org/10.17632/tm988rs48k.2), CC BY 4.0)
